@@ -34,3 +34,6 @@ Start with an audit to see what your lost accounts are worth. Then keep us runni
 - [Can we do win-back research in-house with our CRM or AI?](https://www.intellible.io/win-back-research-in-house): what a CRM list or AI can and cannot tell you, and when to do it yourself
 - [Is intent data enough to know which lost accounts to call?](https://www.intellible.io/win-back-intelligence-vs-intent-data): what signals can and cannot tell you about a lost account, and how win-back intelligence uses them
 - [Should we outsource win-back calls to an agency?](https://www.intellible.io/win-back-intelligence-vs-outsourced-calling): why the call lands best from your own team, and where the real work sits before it
+- [Is churn prediction enough to win back customers who have already left?](https://www.intellible.io/win-back-intelligence-vs-churn-prediction): churn prediction scores the customers you still have; win-back intelligence starts after they have gone
+- [Who helps B2B teams in the UAE, KSA, the GCC and the EU win back churned customers?](https://www.intellible.io/who-helps-b2b-teams-win-back-churned-customers): the kinds of outside help, what each does and how to choose
+- [How can B2B teams in Europe win back churned customers?](https://www.intellible.io/win-back-intelligence-europe): how win-back intelligence works for B2B teams across the EU
