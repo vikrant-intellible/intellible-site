@@ -257,6 +257,7 @@ body.menu-open .menu-veil{opacity:1;visibility:visible;transition:opacity .4s}
   .steps-grid,.desk{grid-template-columns:1fr}
   .dossier-col{top:68px;z-index:3;background:linear-gradient(var(--void) 78%,rgba(1,0,1,0));padding:12px 0 18px}
   .dossier{gap:8px}
+  .dossier::before{inset:-18% 0}
   .dossier-rows{display:none}
   .dossier-name{font-size:24px}
   .stamp{font-size:16px}
