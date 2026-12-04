@@ -1,0 +1,157 @@
+{
+ "slug": "win-back-intelligence-vs-intent-data",
+ "title": "Win-back intelligence vs intent data | Intellible",
+ "description": "Intent and signal data shows something changed at a lost account. It cannot say why the account left, whether that reason has expired or how to open the call.",
+ "canonical": "https://www.intellible.io/win-back-intelligence-vs-intent-data",
+ "ogType": "article",
+ "ogTitle": "Win-back intelligence vs intent data | Intellible",
+ "ogDescription": "Intent and signal data shows something changed at a lost account. It cannot say why the account left, whether that reason has expired or how to open the call.",
+ "ogImage": "https://www.intellible.io/og.jpg",
+ "h1": "Is intent data enough to know which lost accounts to call?",
+ "jsonld": [
+  {
+   "@type": "WebPage",
+   "@id": "https://www.intellible.io/win-back-intelligence-vs-intent-data#page",
+   "url": "https://www.intellible.io/win-back-intelligence-vs-intent-data",
+   "name": "Is intent data enough to know which lost accounts to call?",
+   "description": "Intent and signal data shows something changed at a lost account. It cannot say why the account left, whether that reason has expired or how to open the call.",
+   "inLanguage": "en-GB",
+   "datePublished": "2026-11-10",
+   "dateModified": "2026-12-01",
+   "isPartOf": {
+    "@id": "https://www.intellible.io/#site"
+   },
+   "about": {
+    "@id": "https://www.intellible.io/#service"
+   },
+   "mentions": {
+    "@id": "https://www.intellible.io/win-back-intelligence#term"
+   },
+   "breadcrumb": {
+    "@id": "https://www.intellible.io/win-back-intelligence-vs-intent-data#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://www.intellible.io/win-back-intelligence-vs-intent-data#faq"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.intellible.io/#org",
+    "name": "Intellible",
+    "url": "https://www.intellible.io/"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://www.intellible.io/og.jpg",
+    "width": 1200,
+    "height": 630
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://www.intellible.io/win-back-intelligence-vs-intent-data#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.intellible.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Win-back intelligence vs intent data",
+     "item": "https://www.intellible.io/win-back-intelligence-vs-intent-data"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.intellible.io/win-back-intelligence-vs-intent-data#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Does a signal alert mean a lost account is ready to talk?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not by itself, because an alert says something happened at the company and nothing about why the account left. A funding round is a reason to call an account that left over budget, and far less of one for an account that left after a dispute."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which signals matter most for a lost account?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The ones that bear on the reason it left. Leadership changes, new funding, launches, hiring and new offices all count, and so do changes on your side, such as a feature the account asked for or a plan that now fits it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can we keep using our intent data alongside win-back intelligence?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, and the feed becomes more useful once each alert can be read against the reason the account left. Signals are one piece of the evidence we read, along with what the account said on the way out and how it used what it bought."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do you contact our customers?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No, your team makes the call. We never contact your customers; we tell you who to call, why now and how to open."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "@id": "https://www.intellible.io/win-back-intelligence-vs-intent-data#article",
+   "headline": "Is intent data enough to know which lost accounts to call?",
+   "description": "Intent and signal data shows something changed at a lost account. It cannot say why the account left, whether that reason has expired or how to open the call.",
+   "inLanguage": "en-GB",
+   "datePublished": "2026-11-10",
+   "dateModified": "2026-12-01",
+   "author": {
+    "@id": "https://www.intellible.io/#founder"
+   },
+   "publisher": {
+    "@id": "https://www.intellible.io/#org"
+   },
+   "mainEntityOfPage": {
+    "@id": "https://www.intellible.io/win-back-intelligence-vs-intent-data#page"
+   },
+   "image": "https://www.intellible.io/og.jpg",
+   "isPartOf": {
+    "@id": "https://www.intellible.io/#site"
+   },
+   "citation": [
+    {
+     "@type": "ScholarlyArticle",
+     "name": "Regaining “Lost” Customers: The Predictive Power of First-Lifetime Behavior, the Reason for Defection, and the Nature of the Win-Back Offer",
+     "author": "V. Kumar, Yashoda Bhagwat, Xi (Alan) Zhang",
+     "datePublished": "2015",
+     "isPartOf": "Journal of Marketing",
+     "url": "https://journals.sagepub.com/doi/10.1509/jm.14.0107"
+    },
+    {
+     "@type": "ScholarlyArticle",
+     "name": "How B2B Companies Can Win Back Customers They've Lost",
+     "author": "Frank V. Cespedes, León Poblete",
+     "publisher": "Harvard Business School",
+     "url": "https://www.hbs.edu/faculty/Pages/item.aspx?num=56597"
+    }
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://www.intellible.io/#founder",
+   "name": "Vikrant Sharma",
+   "jobTitle": "Founder",
+   "url": "https://www.intellible.io/founder",
+   "sameAs": [
+    "https://www.linkedin.com/in/vikrantsharma10/"
+   ]
+  }
+ ],
+ "faqCount": 4,
+ "bodyHtml": "<nav aria-label=\"Breadcrumb\" class=\"crumbs\"><a href=\"/\">Home</a><span aria-hidden=\"true\">/</span><span aria-current=\"page\">Win-back intelligence vs intent data</span></nav>\n<header class=\"q-head\">\n<span class=\"eyebrow\">Questions we get asked</span>\n<h1 class=\"q-title\">Is intent data enough to know which lost accounts to call?</h1>\n<p class=\"q-answer\">Intent and signal data can tell you that something changed at a lost account, such as hiring, funding or research on a topic. It cannot tell you why the account really left, whether that reason has expired or how your team should open the call. Win-back intelligence answers those questions and treats signals as one piece of evidence.</p>\n<p class=\"q-byline\">By <a href=\"/founder\">Vikrant Sharma, founder</a>. Published <time datetime=\"2026-11-10\">10 November 2026</time>. Updated <time datetime=\"2026-12-01\">1 December 2026</time>.</p>\n</header>\n<div class=\"q-body\">\n<section class=\"q-sec\">\n<h2>What intent and signal data does well</h2>\n<p>Intent data tracks which companies are reading about a topic, often across many websites, and turns that activity into a score. Signal data watches for events in the open: a new leader, a funding round, a burst of hiring, a new office or a change in the systems a company uses. Both usually arrive as alerts or scores inside the CRM.</p>\n<p>For winning new business, that is useful. It tells a sales team which companies might be in the market this quarter and gives a rep a reason to reach out to a stranger.</p>\n<p>It can help with lost accounts too. An account that went quiet two years ago and is now hiring a finance team has changed in some way, and a signal is often how you hear about it.</p>\n</section>\n<section class=\"q-sec\">\n<h2>What a signal cannot tell you about a lost account</h2>\n<p>A signal describes a company from the outside. A lost account comes with history that no outside feed can see, and that history decides whether the call is worth making.</p>\n<ul>\n<li><strong>Why the account really left:</strong> the reason sits in your exit emails, support tickets, usage logs and the notes from the last call. A signal feed has never read any of them.</li>\n<li><strong>Whether that reason has expired:</strong> a funding round matters if the account left over budget. It means far less if the account left after a rollout went badly and the person who ran it is still there.</li>\n<li><strong>Whether you should call at all:</strong> customers you terminated, accounts suspended for non-payment and live customers trading under another name all produce signals as well. None of them should get a win-back call.</li>\n<li><strong>Who the account is today:</strong> companies rename, merge and get acquired. An alert matched to an old name or web address can miss the change, or attach news to the wrong record.</li>\n<li><strong>How to open the call:</strong> an alert names a company and an event. It does not say who will decide, which objections they will raise or what your rep should say in the opening minute.</li>\n</ul>\n</section>\n<section class=\"q-sec\">\n<h2>Why more alerts can make the list harder to work</h2>\n<p>Point a signal feed at a long list of lost accounts and the alerts pile up quickly. Most companies hire, launch and change leaders all the time, so almost every account looks active in some way.</p>\n<p>Without the reason each account left, every alert looks equally important. A rep sees that a former customer has opened a new office and calls, with no idea that the account left after a billing dispute that was never settled. That call can close a door that a better-timed one would have opened.</p>\n<p>Topic intent has the same problem. A lost account reading about your category might be looking for a replacement for the supplier it moved to, or checking that it chose well. The score looks the same either way.</p>\n<p>The result is a busy feed and a team that still does not know who to call this week.</p>\n</section>\n<section class=\"q-sec\">\n<h2>How win-back intelligence uses signals</h2>\n<p>Win-back intelligence works the other way round. It starts with the reason each account left, then looks for the change that matters to that reason.</p>\n<p>Take an account that left because you had no invoicing API. You have since shipped one, and the account is now hiring finance roles and has opened a second branch. The reason has expired, the timing is right and there is a clear way to open the call. That account goes near the top of the list.</p>\n<p>Now take an account that left after a serious failure, which is also hiring. The same signal carries a different meaning, and the right advice may be to leave it alone.</p>\n<p>Signals stay in the work as evidence. They are read alongside what the account said when it left and how it actually used what it bought. An account goes forward when there is real and recent proof that it is worth a call, and stays off the list when there is not.</p>\n<p>Each account on the finished list comes with the reason it left, whether that reason still holds, what has changed, why now, who to contact and how to open the call. Before anyone calls, the pitch is tested against the people who will decide, so the likely objections already have answers.</p>\n</section>\n<section class=\"q-sec\">\n<h2>When signal data is enough, and when it is not</h2>\n<p>If you have lost a handful of customers and remember exactly why each one walked, a signal alert plus your own memory may be all you need. When the alert lands, call them.</p>\n<p>If the list is long, the reasons vary and the CRM notes are thin, the alerts need something to be read against. That is research, account by account, and it is the part most teams never get to. Our guide on <a href=\"/how-to-win-back-lost-b2b-customers\">how to win back lost B2B customers</a> sets out the steps, and <a href=\"/why-lost-b2b-customers-come-back\">why lost B2B customers come back</a> explains how reasons expire.</p>\n<p>If you already buy intent or signal data, keep it. It is one more source worth reading alongside the CRM, billing, the support inbox and usage data.</p>\n<p>Intellible is a <a href=\"/win-back-intelligence\">win-back intelligence</a> service for B2B teams. We work through your lost accounts and hand back a ranked list of the ones worth winning back, each with the reason it left, what has changed, why now, who to contact and how to open the call. Your team makes the call. We never contact your customers.</p>\n</section>\n<section class=\"q-sec\" id=\"research\">\n<h2>What the research says</h2>\n<p>A signal tells you something changed. It does not tell you why the account left. In <a href=\"https://csl.wpcarey.asu.edu/what-you-need-know-about-customer-win-back\" rel=\"noopener\" target=\"_blank\">the authors' own summary</a>, the reason a customer left predicted both whether they came back and how long they stayed: price leavers returned more readily and stayed longer than service leavers, and those who left over both were least likely to return.</p>\n<p>Change at former customers is constant. Writing for Harvard Business School, <a href=\"https://www.hbs.edu/faculty/Pages/item.aspx?num=56597\" rel=\"noopener\" target=\"_blank\">Cespedes and Poblete</a> note that mergers, wider supply chain choice and uncertainty about trade wars keep B2B customers re-evaluating their suppliers. That is a lot of signals. The value is in matching each one to the reason the account left.</p>\n</section>\n</div>\n<section aria-labelledby=\"faq-title\" class=\"q-faq\">\n<h2 class=\"q-faq-title\" id=\"faq-title\">Questions on this topic</h2>\n<div class=\"faq-panel\">\n<details class=\"qa\"><summary>Does a signal alert mean a lost account is ready to talk?</summary><p>Not by itself, because an alert says something happened at the company and nothing about why the account left. A funding round is a reason to call an account that left over budget, and far less of one for an account that left after a dispute.</p></details>\n<details class=\"qa\"><summary>Which signals matter most for a lost account?</summary><p>The ones that bear on the reason it left. Leadership changes, new funding, launches, hiring and new offices all count, and so do changes on your side, such as a feature the account asked for or a plan that now fits it.</p></details>\n<details class=\"qa\"><summary>Can we keep using our intent data alongside win-back intelligence?</summary><p>Yes, and the feed becomes more useful once each alert can be read against the reason the account left. Signals are one piece of the evidence we read, along with what the account said on the way out and how it used what it bought.</p></details>\n<details class=\"qa\"><summary>Do you contact our customers?</summary><p>No, your team makes the call. We never contact your customers; we tell you who to call, why now and how to open.</p></details>\n</div>\n</section>\n<nav aria-label=\"Related questions\" class=\"q-related\">\n<span class=\"eyebrow\">Related questions</span>\n<ul>\n<li><a href=\"/why-lost-b2b-customers-come-back\">Why lost B2B customers come back</a></li>\n<li><a href=\"/how-to-win-back-lost-b2b-customers\">How to win back lost B2B customers</a></li>\n<li><a href=\"/win-back-intelligence\">What is win-back intelligence?</a></li>\n</ul>\n</nav>"
+}

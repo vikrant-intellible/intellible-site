@@ -1,0 +1,55 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import CtaBand from "../components/CtaBand.astro";
+import { SITE, RESOURCES, website, breadcrumb } from "../data/site";
+
+const title = "Win-back resources: guides, comparisons and glossary | Intellible";
+const description =
+  "Guides and comparisons on winning back churned B2B customers and closed-lost deals, plus the Intellible glossary, FAQ and the lost accounts self-check.";
+const url = `${SITE}/resources`;
+const groups = [
+  { title: "Guides", items: RESOURCES.guides },
+  { title: "Comparisons", items: RESOURCES.comparisons },
+  { title: "Reference", items: RESOURCES.reference },
+];
+const all = groups.flatMap((g) => g.items);
+const jsonld = [
+  website,
+  {
+    "@type": "CollectionPage",
+    "@id": `${url}#page`,
+    url,
+    name: title,
+    description,
+    inLanguage: "en-GB",
+    isPartOf: { "@id": `${SITE}/#site` },
+    breadcrumb: { "@id": `${url}#breadcrumb` },
+    mainEntity: {
+      "@type": "ItemList",
+      itemListElement: all.map((x, i) => ({ "@type": "ListItem", position: i + 1, name: x.label, url: `${SITE}${x.href}` })),
+    },
+    dateModified: "2026-12-04",
+  },
+  breadcrumb(url, "Resources"),
+];
+---
+<BaseLayout title={title} description={description} path="/resources" jsonld={jsonld}>
+  <section class="page-head" aria-labelledby="page-title">
+    <div class="container">
+      <p class="label eyebrow">Resources</p>
+      <h1 id="page-title">Win-back resources</h1>
+      <p class="lead">Plain answers on winning back churned B2B customers and closed-lost deals: how the work is done, how it compares with nearby approaches, and the terms we use.</p>
+    </div>
+  </section>
+  <section class="block rule-top" aria-label="All resources">
+    <div class="container res-grid">
+      {groups.map((g) => (
+        <div>
+          <h2>{g.title}</h2>
+          <ul>{g.items.map((x) => <li><a href={x.href}>{x.label}</a></li>)}</ul>
+        </div>
+      ))}
+    </div>
+  </section>
+  <CtaBand dark />
+</BaseLayout>

@@ -1,0 +1,161 @@
+{
+ "slug": "win-back-research-in-house",
+ "title": "Win-back research in-house with your CRM or AI? | Intellible",
+ "description": "You can pull a list of lost accounts from your CRM, but a list is not the work. What a CRM report or AI can and cannot do, and when to do it yourself.",
+ "canonical": "https://www.intellible.io/win-back-research-in-house",
+ "ogType": "article",
+ "ogTitle": "Win-back research in-house with your CRM or AI? | Intellible",
+ "ogDescription": "You can pull a list of lost accounts from your CRM, but a list is not the work. What a CRM report or AI can and cannot do, and when to do it yourself.",
+ "ogImage": "https://www.intellible.io/og.jpg",
+ "h1": "Can we do win-back research in-house with our CRM or AI?",
+ "jsonld": [
+  {
+   "@type": "WebPage",
+   "@id": "https://www.intellible.io/win-back-research-in-house#page",
+   "url": "https://www.intellible.io/win-back-research-in-house",
+   "name": "Can we do win-back research in-house with our CRM or AI?",
+   "description": "You can pull a list of lost accounts from your CRM, but a list is not the work. What a CRM report or AI can and cannot do, and when to do it yourself.",
+   "inLanguage": "en-GB",
+   "isPartOf": {
+    "@id": "https://www.intellible.io/#site"
+   },
+   "about": {
+    "@id": "https://www.intellible.io/#service"
+   },
+   "breadcrumb": {
+    "@id": "https://www.intellible.io/win-back-research-in-house#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://www.intellible.io/win-back-research-in-house#faq"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.intellible.io/#org",
+    "name": "Intellible",
+    "url": "https://www.intellible.io/"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://www.intellible.io/og.jpg",
+    "width": 1200,
+    "height": 630
+   },
+   "datePublished": "2026-10-19",
+   "dateModified": "2026-12-01"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://www.intellible.io/win-back-research-in-house#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.intellible.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Win-back research in-house",
+     "item": "https://www.intellible.io/win-back-research-in-house"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.intellible.io/win-back-research-in-house#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Can't we build this internally, or with our CRM or AI?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You can pull a list from your CRM, but a list is not the work. Every account needs checking: who they are today, why they really left, whether that reason has expired and who should take the call. That is research most teams never get to, and it is the work we do."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What data do you need, and how is it handled?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A read-only export of the accounts you have lost, in whatever state it's in (half-empty notes included). Send it over and we do the rest. Your data is used only for your work."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do you know why they left if the notes are thin?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Notes are only one source. We check what your records say against the account's public signals since they left, such as leadership changes, funding, launches and hiring. Where we cannot back a reason, we say so rather than guess."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who should own lost accounts?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Someone with time set aside to work them. If nobody owns lost accounts, nobody calls them. Decide who does."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "@id": "https://www.intellible.io/win-back-research-in-house#article",
+   "headline": "Can we do win-back research in-house with our CRM or AI?",
+   "description": "You can pull a list of lost accounts from your CRM, but a list is not the work. What a CRM report or AI can and cannot do, and when to do it yourself.",
+   "inLanguage": "en-GB",
+   "datePublished": "2026-10-19",
+   "dateModified": "2026-12-01",
+   "author": {
+    "@id": "https://www.intellible.io/#founder"
+   },
+   "publisher": {
+    "@id": "https://www.intellible.io/#org"
+   },
+   "mainEntityOfPage": {
+    "@id": "https://www.intellible.io/win-back-research-in-house#page"
+   },
+   "image": "https://www.intellible.io/og.jpg",
+   "isPartOf": {
+    "@id": "https://www.intellible.io/#site"
+   },
+   "citation": [
+    {
+     "@type": "ScholarlyArticle",
+     "name": "A sales process framework to regain B2B customers",
+     "author": "Annie Liu, Mark Leach, Richa Chugh",
+     "datePublished": "2015",
+     "isPartOf": "Journal of Business & Industrial Marketing",
+     "url": "https://doi.org/10.1108/jbim-02-2014-0026"
+    },
+    {
+     "@type": "ScholarlyArticle",
+     "name": "Regaining “Lost” Customers: The Predictive Power of First-Lifetime Behavior, the Reason for Defection, and the Nature of the Win-Back Offer",
+     "author": "V. Kumar, Yashoda Bhagwat, Xi (Alan) Zhang",
+     "datePublished": "2015",
+     "isPartOf": "Journal of Marketing",
+     "url": "https://journals.sagepub.com/doi/10.1509/jm.14.0107"
+    },
+    {
+     "@type": "Report",
+     "name": "5 Ways the Future of B2B Buying Will Rewrite the Rules of Effective Selling",
+     "publisher": "Gartner",
+     "url": "https://emt.gartnerweb.com/ngw/globalassets/en/sales-service/documents/trends/5-ways-the-future-of-b2b-buying.pdf"
+    }
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://www.intellible.io/#founder",
+   "name": "Vikrant Sharma",
+   "jobTitle": "Founder",
+   "url": "https://www.intellible.io/founder",
+   "sameAs": [
+    "https://www.linkedin.com/in/vikrantsharma10/"
+   ]
+  }
+ ],
+ "faqCount": 4,
+ "bodyHtml": "<nav aria-label=\"Breadcrumb\" class=\"crumbs\"><a href=\"/\">Home</a><span aria-hidden=\"true\">/</span><span aria-current=\"page\">Win-back research in-house</span></nav>\n<header class=\"q-head\">\n<span class=\"eyebrow\">Questions we get asked</span>\n<h1 class=\"q-title\">Can we do win-back research in-house with our CRM or AI?</h1>\n<p class=\"q-answer\">You can pull a list from your CRM, but a list is not the work. Every account needs checking: who they are today, why they really left, whether that reason has expired and who should take the call. With a short list, do it yourself this week. With a long one, it needs a real owner.</p>\n<p class=\"q-byline\">By <a href=\"/founder\">Vikrant Sharma, founder</a>. Published <time datetime=\"2026-10-19\">19 October 2026</time>. Updated <time datetime=\"2026-12-01\">1 December 2026</time>.</p>\n</header>\n<div class=\"q-body\">\n<section class=\"q-sec\">\n<h2>What your CRM can tell you</h2>\n<p>A CRM report is a good place to start. It tells you which accounts left, when, what they were worth and the reason someone picked from a dropdown. You can sort by value, filter by date and export the lot in minutes. Billing and product data add which renewals quietly failed and how usage faded week by week.</p>\n<p>If your CRM is tidy, this takes an afternoon. If it is not, with missing reasons, duplicate records and accounts closed under the wrong owner, the clean-up alone can take longer than expected. Either way, you end up with a list.</p>\n<p>That list answers the question \"who left?\". It does not answer \"who would come back?\"</p>\n</section>\n<section class=\"q-sec\">\n<h2>What a list does not tell you</h2>\n<ul>\n<li><strong>Who they are today.</strong> Companies rename, merge and get acquired. A CRM record does not update itself when the company it describes changes.</li>\n<li><strong>Why they really left.</strong> The dropdown reason is picked in a hurry and is often incomplete. If it says price, check their last login.</li>\n<li><strong>Whether that reason has expired.</strong> That depends on what has happened since, such as new leadership, funding, launches or hiring. None of it is in your CRM.</li>\n<li><strong>Who should take the call.</strong> The person who signed may have moved on. The person who holds the budget now may never have heard of you.</li>\n</ul>\n<p>Answering these for one account takes time. Answering them for every lost account, and keeping the answers current, is the part that usually does not happen.</p>\n<p>Each question also has a different source. Who they are today comes from company records and news. Why they left comes from your own emails, tickets and usage. What has changed comes from their public signals. Who to call draws on all of them. That is four kinds of research for every account on the list.</p>\n</section>\n<section class=\"q-sec\">\n<h2>Can AI do the research for you?</h2>\n<p>AI can help. It can summarise notes, sort a long list and gather public information about a company quickly. Used well, it saves hours.</p>\n<p>It also needs the right inputs. AI working from a thin CRM export gives thin answers, and it cannot read the support inbox or the call notes unless someone gathers them first.</p>\n<p>What it cannot do on its own is judge. It will offer a reason even when the evidence is thin, and it will not know that the account in your CRM was acquired last spring unless someone checks. Win-back depends on getting the reason right and on being willing to say \"we do not know\". A confident wrong answer leads to the wrong call, or to a call that should never have been made.</p>\n<p>Use AI to speed up the research. Someone still has to check each account, decide whether it is worth a call and stand behind that decision.</p>\n</section>\n<section class=\"q-sec\">\n<h2>Why it usually does not happen in-house</h2>\n<p>Most teams have the skills to do this. What they lack is time and an owner. Sales is measured on new pipeline. Customer success is measured on the accounts it still has. Marketing runs campaigns rather than working individual accounts. Lost accounts sit between all three, so nobody is asked to look at them again. When someone is given the job, it usually sits on top of their existing work, so it slips the moment the quarter gets busy.</p>\n<p>Doing nothing has a cost as well. Accounts whose reason for leaving has expired stay quiet, and when they are ready to buy again, they may not come back to you. A single email to the whole list feels like action, but it rarely does the account-level work; see <a href=\"/win-back-campaign-vs-account-by-account\">whether a win-back email campaign is enough</a>.</p>\n</section>\n<section class=\"q-sec\">\n<h2>When to do it yourself, and when to bring us in</h2>\n<p>If you have lost twelve customers and remember exactly why each one walked, call them this afternoon. You do not need us for that. Our guide on <a href=\"/how-to-win-back-lost-b2b-customers\">how to win back lost B2B customers</a> sets out the steps.</p>\n<p>If the list is long enough that guessing has become expensive, the research needs someone whose job it is. That can be an internal owner with time set aside every week, or it can be us. If you keep it in-house, give the work a named owner, a fixed slot in the week and a simple format for each account: the reason it left, what has changed, why now, who to contact and how to open.</p>\n<p>Intellible is a <a href=\"/win-back-intelligence\">win-back intelligence</a> service for B2B teams. We work through your lost accounts and hand back a ranked list of the ones worth winning back, each with the reason it left, what has changed, why now, who to contact and how to open the call. Your team makes the call. We never contact your customers.</p>\n</section>\n<section class=\"q-sec\" id=\"research\">\n<h2>What the research says</h2>\n<p>A dedicated process helps more than a one-off list pull. The B2B framework from <a href=\"https://doi.org/10.1108/jbim-02-2014-0026\" rel=\"noopener\" target=\"_blank\">Liu, Leach and Chugh</a> starts with sorting who was lost and assessing why they left, which is research before it is outreach.</p>\n<p>Much of the evidence already sits in your own systems. In <a href=\"https://csl.wpcarey.asu.edu/what-you-need-know-about-customer-win-back\" rel=\"noopener\" target=\"_blank\">the authors' own summary</a>, how a customer behaved the first time round predicted whether they came back: those who had recommended the company were more likely to return, and those who had complained a lot were less likely. That history lives in your CRM, support desk and account notes, but someone has to read it account by account.</p>\n<p>The call itself has little room for error. <a href=\"https://emt.gartnerweb.com/ngw/globalassets/en/sales-service/documents/trends/5-ways-the-future-of-b2b-buying.pdf\" rel=\"noopener\" target=\"_blank\">Gartner</a> found that B2B buyers spend just 17% of the purchase journey meeting potential suppliers, roughly 5% for any one supplier, so the research needs to be done before anyone dials.</p>\n</section>\n</div>\n<section aria-labelledby=\"faq-title\" class=\"q-faq\">\n<h2 class=\"q-faq-title\" id=\"faq-title\">Questions on this topic</h2>\n<div class=\"faq-panel\">\n<details class=\"qa\"><summary>Can't we build this internally, or with our CRM or AI?</summary><p>You can pull a list from your CRM, but a list is not the work. Every account needs checking: who they are today, why they really left, whether that reason has expired and who should take the call. That is research most teams never get to, and it is the work we do.</p></details>\n<details class=\"qa\"><summary>What data do you need, and how is it handled?</summary><p>A read-only export of the accounts you have lost, in whatever state it's in (half-empty notes included). Send it over and we do the rest. Your data is used only for your work.</p></details>\n<details class=\"qa\"><summary>How do you know why they left if the notes are thin?</summary><p>Notes are only one source. We check what your records say against the account's public signals since they left, such as leadership changes, funding, launches and hiring. Where we cannot back a reason, we say so rather than guess.</p></details>\n<details class=\"qa\"><summary>Who should own lost accounts?</summary><p>Someone with time set aside to work them. If nobody owns lost accounts, nobody calls them. Decide who does.</p></details>\n</div>\n</section>\n<nav aria-label=\"Related questions\" class=\"q-related\">\n<span class=\"eyebrow\">Related questions</span>\n<ul>\n<li><a href=\"/how-to-win-back-lost-b2b-customers\">How to win back lost B2B customers</a></li>\n<li><a href=\"/win-back-campaign-vs-account-by-account\">Is a win-back email campaign enough?</a></li>\n<li><a href=\"/\">Intellible: win-back intelligence for B2B teams</a></li>\n</ul>\n</nav>"
+}
