@@ -1,0 +1,129 @@
+{
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "total": 118.312,
+  "note": "Scene length = VO duration + breathing room. VO starts vo_offset s into each scene; the rest of the breathing room is a tail hold.",
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 9.352,
+      "duration": 9.352,
+      "vo_file": "vo/scene01.mp3",
+      "vo_duration": 8.352,
+      "vo_offset": 0.25,
+      "breathing_room": 1.0
+    },
+    {
+      "scene": 2,
+      "start": 9.352,
+      "end": 16.084,
+      "duration": 6.732,
+      "vo_file": "vo/scene02.mp3",
+      "vo_duration": 5.832,
+      "vo_offset": 0.25,
+      "breathing_room": 0.9
+    },
+    {
+      "scene": 3,
+      "start": 16.084,
+      "end": 26.228,
+      "duration": 10.144,
+      "vo_file": "vo/scene03.mp3",
+      "vo_duration": 9.144,
+      "vo_offset": 0.25,
+      "breathing_room": 1.0
+    },
+    {
+      "scene": 4,
+      "start": 26.228,
+      "end": 33.56,
+      "duration": 7.332,
+      "vo_file": "vo/scene04.mp3",
+      "vo_duration": 6.432,
+      "vo_offset": 0.25,
+      "breathing_room": 0.9
+    },
+    {
+      "scene": 5,
+      "start": 33.56,
+      "end": 45.868,
+      "duration": 12.308,
+      "vo_file": "vo/scene05.mp3",
+      "vo_duration": 11.208,
+      "vo_offset": 0.25,
+      "breathing_room": 1.1
+    },
+    {
+      "scene": 6,
+      "start": 45.868,
+      "end": 61.876,
+      "duration": 16.008,
+      "vo_file": "vo/scene06.mp3",
+      "vo_duration": 14.808,
+      "vo_offset": 0.25,
+      "breathing_room": 1.2
+    },
+    {
+      "scene": 7,
+      "start": 61.876,
+      "end": 70.408,
+      "duration": 8.532,
+      "vo_file": "vo/scene07.mp3",
+      "vo_duration": 7.632,
+      "vo_offset": 0.25,
+      "breathing_room": 0.9
+    },
+    {
+      "scene": 8,
+      "start": 70.408,
+      "end": 78.44,
+      "duration": 8.032,
+      "vo_file": "vo/scene08.mp3",
+      "vo_duration": 7.032,
+      "vo_offset": 0.25,
+      "breathing_room": 1.0
+    },
+    {
+      "scene": 9,
+      "start": 78.44,
+      "end": 88.368,
+      "duration": 9.928,
+      "vo_file": "vo/scene09.mp3",
+      "vo_duration": 8.928,
+      "vo_offset": 0.25,
+      "breathing_room": 1.0
+    },
+    {
+      "scene": 10,
+      "start": 88.368,
+      "end": 105.432,
+      "duration": 17.064,
+      "vo_file": "vo/scene10.mp3",
+      "vo_duration": 15.864,
+      "vo_offset": 0.25,
+      "breathing_room": 1.2
+    },
+    {
+      "scene": 11,
+      "start": 105.432,
+      "end": 113.344,
+      "duration": 7.912,
+      "vo_file": "vo/scene11.mp3",
+      "vo_duration": 6.912,
+      "vo_offset": 0.25,
+      "breathing_room": 1.0
+    },
+    {
+      "scene": 12,
+      "start": 113.344,
+      "end": 118.312,
+      "duration": 4.968,
+      "vo_file": "vo/scene12.mp3",
+      "vo_duration": 3.768,
+      "vo_offset": 0.25,
+      "breathing_room": 1.2
+    }
+  ]
+}
