@@ -1,0 +1,335 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PlanCards from "../components/PlanCards.astro";
+import Faq from "../components/Faq.astro";
+import CtaBand from "../components/CtaBand.astro";
+import {
+  SITE, CALENDLY, OFFER_LINE, person, website, service, auditOffer, faqPage, type QA,
+} from "../data/site";
+
+const title = "Intellible: win-back intelligence for B2B teams";
+const description =
+  "Intellible is a win-back intelligence service for B2B teams. We find which churned accounts and closed-lost deals are worth winning back, why they were lost, what has changed and how to open the call.";
+
+const steps = [
+  { name: "Share your list", text: "Send a CSV or Excel export of your churned accounts or closed-lost deals. Connecting your CRM directly is coming soon." },
+  { name: "We clean the data first", text: "Duplicates, test records and accounts you should not contact come off the list before any research starts." },
+  { name: "We confirm who each company is today", text: "Renames, mergers and acquisitions are checked, so every account is matched to the right company, not a namesake." },
+  { name: "We find the real reason, from two witnesses", text: "What the notes say, and how the deal or account actually behaved. When both agree, the reason is confirmed. When they do not, we say so." },
+  { name: "We check what has changed since", text: "A signal counts only if it is dated after the loss, is about the right company and answers the reason they left." },
+  { name: "Every account goes in one pile", text: "Each account lands in one pile, with an owner on your team and a date for the next check." },
+  { name: "We rehearse the first call", text: "For the accounts worth calling, we run the pitch past a simulated buying committee and list the likely objections with starting answers." },
+  { name: "Bonus insights for your other teams", text: "Patterns for customer success, product and marketing: why accounts leave, what was missing and where deals stall." },
+];
+
+const faq: QA[] = [
+  {
+    q: "Why would a lost account come back?",
+    a: "Most accounts leave for a reason that does not last. The person who pushed to drop you leaves, the missing feature ships, the budget resets. When that reason expires, they already know you, which makes them a warmer conversation than any stranger.",
+  },
+  {
+    q: "Is this the same as Gainsight or another customer success platform?",
+    a: "No. Customer success platforms predict churn and work to prevent it, so their work stops once the customer has gone. Intellible starts there, with the accounts you have already lost and the deals that never closed.",
+  },
+  {
+    q: "Can we do win-back research in-house with our CRM or AI?",
+    a: "You can pull a list from your CRM, but a list is not the work. Every account needs checking: who they are today, why they really left, whether that reason has expired and who should take the call. With a short list, do it yourself this week. With a long one, it needs a real owner.",
+  },
+  {
+    q: "Do you contact our customers?",
+    a: "No. We never contact your customers or your lost prospects. You get the research and the rehearsed first call, and your team makes the call.",
+  },
+  {
+    q: "What data do you need from us?",
+    a: "A CSV or Excel export of your churned accounts or closed-lost deals, with whatever history you hold: the reason recorded at the time, notes, dates and, for customers, usage and billing history. Connecting your CRM directly is coming soon.",
+  },
+  {
+    q: "Can you leave out accounts we're glad to lose?",
+    a: "Yes. Blacklisted accounts, payment-suspended accounts, live customers, open deals and anyone else you name are taken off the list before any work starts.",
+  },
+  {
+    q: "What is the difference between the audit and the ongoing plan?",
+    a: "The Win-back audit is a one-off review of your lost list, at US$1,200 excluding VAT. Ongoing win-back intelligence, coming soon, runs the same work continuously, scoring new lost accounts as they appear and refreshing the list quarterly.",
+  },
+];
+
+const howTo = {
+  "@type": "HowTo",
+  "@id": `${SITE}/#how`,
+  name: "How Intellible wins back churned accounts and closed-lost deals",
+  description: "The steps Intellible follows on every lost list, from a CSV export to a rehearsed first call.",
+  step: steps.map((s, i) => ({ "@type": "HowToStep", position: i + 1, name: s.name, text: s.text })),
+};
+
+const jsonld = [
+  website,
+  person,
+  service(true),
+  auditOffer,
+  {
+    "@type": "WebPage",
+    "@id": `${SITE}/#page`,
+    url: `${SITE}/`,
+    name: title,
+    description,
+    inLanguage: "en-GB",
+    isPartOf: { "@id": `${SITE}/#site` },
+    about: { "@id": `${SITE}/#service` },
+    primaryImageOfPage: { "@type": "ImageObject", url: `${SITE}/og.jpg`, width: 1200, height: 630 },
+    video: { "@id": `${SITE}/#demo-video` },
+    dateModified: "2026-12-04",
+  },
+  {
+    "@type": "VideoObject",
+    "@id": `${SITE}/#demo-video`,
+    name: "Intellible demo: a win-back review of the sample account Meridian Pay",
+    description:
+      "A two-minute walk through a win-back review on fictional sample data: lost deals and churned customers, the real reason each was lost, what has changed since, one pile per account and a rehearsed first call.",
+    thumbnailUrl: `${SITE}/video/intellible-demo-poster.jpg`,
+    contentUrl: `${SITE}/video/intellible-demo.mp4`,
+    uploadDate: "2026-12-04",
+    duration: "PT1M58S",
+    inLanguage: "en-GB",
+  },
+  howTo,
+  faqPage(`${SITE}/#faq`, faq),
+];
+---
+<BaseLayout title={title} description={description} path="/" jsonld={jsonld}>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <p class="label eyebrow">Win-back intelligence</p>
+          <h1 id="hero-title">Some of the revenue you lost would come back now. We find which.</h1>
+          <p class="offer">{OFFER_LINE}</p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href={CALENDLY} target="_blank" rel="noopener">Book a 30-minute call</a>
+            <a class="btn btn-ghost" href="#demo"><span class="play" aria-hidden="true"></span>Watch the 2-minute demo</a>
+          </div>
+          <p class="hero-note">For B2B teams in the UAE, KSA, the GCC and the EU. We never contact your customers.</p>
+        </div>
+        <figure class="media">
+          <video autoplay muted loop playsinline preload="auto" poster="/video/intellible-demo-poster.jpg" width="1280" height="720" aria-label="20-second cut of the demo on the fictional sample account Meridian Pay">
+            <source src="/video/intellible-demo-20s.mp4" type="video/mp4">
+          </video>
+          <figcaption><span>Sample account: Meridian Pay. Fictional data.</span><a class="text-link" href="#demo">Full demo with sound</a></figcaption>
+        </figure>
+      </div>
+      <div class="answer">
+        <p class="label">In short</p>
+        <p>Intellible is a win-back intelligence service for B2B teams. We find which of your churned customers and closed-lost deals are worth going after, why each one was really lost, what has changed since and how to open the first call. Your team makes the call. We never contact your customers.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="strip" aria-label="Who is behind Intellible">
+    <div class="container">
+      <ul>
+        <li><b>Built by an operator</b>Nine years in operations at Uber Eats, Careem, Zomato and CloudKitchens.</li>
+        <li><b>Markets</b>B2B teams in the UAE, KSA, the GCC and the EU.</li>
+        <li><b>Two lists, one method</b>Churned customers and closed-lost deals, account by account.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block" id="problem" aria-labelledby="problem-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="label">The problem</p>
+        <h2 id="problem-title">Why do lost accounts stay lost?</h2>
+        <p>Most B2B teams can say how many customers left and how many deals slipped. Few can say which of them would take a call today.</p>
+      </div>
+      <ul class="cols">
+        <li><h3>Nobody owns them</h3><p>Sales has moved on to new pipeline, customer success looks after live accounts, and the lost list sits in the CRM with no owner and no next date.</p></li>
+        <li><h3>The CRM reason is rarely the real one</h3><p>The loss reason is one line from a dropdown, picked on the day. "Price" often means something else, and nobody checks whether it still holds.</p></li>
+        <li><h3>"Just checking in" gets ignored</h3><p>A generic follow-up to the whole list gives the buyer no reason to reply. A call that starts from what has changed at their company does.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block rule-top" id="offers" aria-labelledby="offers-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="label">Two offers</p>
+        <h2 id="offers-title">What can Intellible win back for you?</h2>
+        <p>Two lists, read the same careful way. Send one or both.</p>
+      </div>
+      <div class="offers">
+        <div class="offer-col" id="churned">
+          <p class="label">Churned accounts</p>
+          <h3>Win back churned customers</h3>
+          <p class="lede">Customers who paid you and then left. We find which are worth a second conversation and why now.</p>
+          <dl>
+            <div><dt>What we read</dt><dd>The reason recorded at the time, account notes, and how the account behaved: usage, tenure, support history and how it cancelled.</dd></div>
+            <div><dt>What you get</dt><dd>Each account in one pile with an owner and a next check date, the confirmed or likely reason it left, dated changes since and a rehearsed first call.</dd></div>
+            <div><dt>Leave out</dt><dd>Live customers, payment-suspended accounts and anyone you chose to stop working with.</dd></div>
+          </dl>
+        </div>
+        <div class="offer-col" id="lost-deals">
+          <p class="label">Closed-lost deals</p>
+          <h3>Win back lost deals</h3>
+          <p class="lede">Prospects who went quiet or chose someone else. We find which deals are worth reopening and how to open the call.</p>
+          <dl>
+            <div><dt>What we read</dt><dd>The stage the deal reached, the reason given, the rival chosen, the notes, and how the deal moved before it stalled.</dd></div>
+            <div><dt>What you get</dt><dd>Each deal in one pile with an owner and a next check date, the real reason they said no, what has changed since and a rehearsed first call.</dd></div>
+            <div><dt>Leave out</dt><dd>Anyone who asked not to be contacted, current customers and deals already open again.</dd></div>
+          </dl>
+        </div>
+      </div>
+      <p class="offers-note">Send a CSV or Excel export today. Connecting your CRM directly is coming soon.</p>
+    </div>
+  </section>
+
+  <section class="block dark" id="how" aria-labelledby="how-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="label">How it works</p>
+        <h2 id="how-title">How does Intellible work?</h2>
+        <p>From an export to a ranked, rehearsed call list. Every account goes through the same steps.</p>
+      </div>
+      <ol class="steps">
+        {steps.map((s, i) => (
+          <li class:list={{ bonus: i === steps.length - 1 }}>
+            <span class="num">{String(i + 1).padStart(2, "0")}</span>
+            <h3>{s.name}</h3>
+            <p>{s.text}</p>
+          </li>
+        ))}
+      </ol>
+      <p class="two-tone">A signal counts only if it is dated after the loss, about the right company and answers the reason they left. <span>If we cannot back a reason, we say so.</span></p>
+    </div>
+  </section>
+
+  <section class="block" id="desk" aria-labelledby="desk-title">
+    <div class="container desk">
+      <div class="desk-copy">
+        <p class="label">The deliverable</p>
+        <h2 id="desk-title" class="section-title">What lands on your desk?</h2>
+        <p class="lead-muted">One page per account worth calling, built so the first call does not start cold.</p>
+        <ul>
+          <li><b>Why they left</b>, from two witnesses, with how sure we are</li>
+          <li><b>What has changed</b>, dated and sourced</li>
+          <li><b>Who to call</b>, and who owns the account on your side</li>
+          <li><b>How to open</b>, with likely objections and starting answers</li>
+          <li><b>A next check date</b> for accounts that are not ready yet</li>
+        </ul>
+      </div>
+      <div class="frame" role="group" aria-label="Sample account dossier, fictional data">
+        <div class="frame-top">
+          <span class="co">Tamrah Logistics</span>
+          <span class="meta">Closed-lost deal. Lost 14 Mar 2026.</span>
+          <span class="sample label">Sample: Meridian Pay review</span>
+        </div>
+        <div class="dossier">
+          <div class="wide">
+            <h3>Why they said no <span class="chip ok">Confirmed</span></h3>
+            <p class="witness"><b>The notes say</b><span>Price. Went with a cheaper rival.</span></p>
+            <p class="witness"><b>The deal shows</b><span>Asked twice for a revised quote, then went quiet the week the rival signed.</span></p>
+          </div>
+          <div class="wide">
+            <h3>What has changed since</h3>
+            <table class="signals">
+              <caption class="sr-only">Dated signals since the loss, sample data</caption>
+              <thead><tr><th scope="col">Date</th><th scope="col">Signal</th><th scope="col">Source</th></tr></thead>
+              <tbody>
+                <tr><td>2 Dec 2026</td><td>New head of sales joined</td><td>Professional profile</td></tr>
+                <tr><td>18 Nov 2026</td><td>Their chosen rival raised its fee for logistics merchants</td><td>Rival pricing page</td></tr>
+                <tr><td>6 Nov 2026</td><td>Series B funding round</td><td>Press release</td></tr>
+                <tr><td>2 Sep 2026</td><td>You shipped multi-currency settlement, which they asked for in the demo</td><td>Your release notes</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div>
+            <h3>Pile</h3>
+            <p><span class="chip ember">Winnable now</span></p>
+            <p>Owner: Layla Mansour. Next check: 16 Dec 2026.</p>
+          </div>
+          <div>
+            <h3>Who to call</h3>
+            <p>The new head of sales, with the finance lead who ran the original evaluation.</p>
+          </div>
+          <div class="wide">
+            <h3>How to open</h3>
+            <p>"When we last spoke, price decided it. Since then your rival's fee has gone up and we now settle in more than one currency, which you asked for in the demo. Worth twenty minutes to compare?"</p>
+          </div>
+          <div class="wide">
+            <h3>Rehearsed objections</h3>
+            <ul>
+              <li><b>"We are locked in with the rival."</b> Ask when their term ends, and offer a side by side comparison before then.</li>
+              <li><b>"Price is still the issue."</b> Start from the fee change, then show the cost of the workaround they run today.</li>
+            </ul>
+          </div>
+        </div>
+        <p class="frame-foot">Sample data. Meridian Pay and every company here are fictional.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block rule-top" id="guardrails" aria-labelledby="guardrails-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="label">Guardrails</p>
+        <h2 id="guardrails-title">What won't we do?</h2>
+      </div>
+      <ul class="cols">
+        <li><h3>We never contact your customers</h3><p>The research comes to you. Your team decides who is called, when and by whom, and keeps the relationship.</p></li>
+        <li><h3>We don't invent reasons</h3><p>When the notes and the behaviour disagree, or the trail is too thin, we mark the reason as unknown and say what would settle it.</p></li>
+        <li><h3>We don't touch accounts you exclude</h3><p>Live customers, open deals, opt-outs and anyone you chose to stop working with come off the list before any work starts.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block rule-top" id="demo" aria-labelledby="demo-title">
+    <div class="container demo-grid">
+      <div>
+        <p class="label">Demo</p>
+        <h2 id="demo-title" class="section-title">What does a win-back review look like?</h2>
+        <p class="lead-muted">Two minutes on the sample account Meridian Pay: from the lost list to the reason, what changed, one pile per account and a rehearsed first call. Captions are on screen.</p>
+        <p class="lead-muted">All data in the demo is fictional.</p>
+      </div>
+      <video controls preload="none" playsinline poster="/video/intellible-demo-poster.jpg" width="1280" height="720" aria-label="Intellible demo, two minutes, captioned, fictional sample data">
+        <source src="/video/intellible-demo.mp4" type="video/mp4">
+        <a href="/video/intellible-demo.mp4">Download the demo video</a>
+      </video>
+    </div>
+  </section>
+
+  <section class="block rule-top" id="pricing" aria-labelledby="pricing-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="label">Plans</p>
+        <h2 id="pricing-title">What does it cost?</h2>
+        <p>Start with one audit. The other plans are coming soon.</p>
+      </div>
+      <PlanCards />
+    </div>
+  </section>
+
+  <section class="block rule-top" id="data" aria-labelledby="data-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="label">Security and data</p>
+        <h2 id="data-title">What data do you need, and what happens to it?</h2>
+      </div>
+      <div class="data-facts">
+        <div><h3>What you send</h3><p>A CSV or Excel export of your churned accounts or closed-lost deals. Connecting your CRM directly is coming soon.</p></div>
+        <div><h3>What we leave out</h3><p>Anyone you name before we start: live customers, open deals, opt-outs and accounts you chose to lose.</p></div>
+        <div><h3>Who sees the output</h3><p>Your team. The review is delivered to you and handed over in a session. We never contact your customers.</p></div>
+        <div><h3>Questions on handling</h3><p>Ask on the call about where your data is processed and how long it is kept, and we will answer for your case in writing.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <Faq items={faq} />
+
+  <CtaBand title="See which of your lost accounts are worth a second call." />
+
+</BaseLayout>
+
+<style>
+  .section-title { margin-top: 14px; font-size: 40px; line-height: 1.1; }
+  .lead-muted { margin-top: 16px; color: var(--muted); font-size: 18px; }
+  @media (max-width: 700px) { .section-title { font-size: 30px; } }
+</style>
