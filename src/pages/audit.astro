@@ -1,0 +1,113 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PlanCards from "../components/PlanCards.astro";
+import Faq from "../components/Faq.astro";
+import CtaBand from "../components/CtaBand.astro";
+import { SITE, CALENDLY, AUDIT, website, service, auditOffer, faqPage, breadcrumb } from "../data/site";
+import { pricingFaq } from "../data/pricing-faq";
+
+const title = "The win-back audit and the lost accounts self-check | Intellible";
+const description =
+  "The Win-back audit is a one-off US$1,200 pilot, excluding VAT, on your lost and churned accounts and deals. Or run the lost accounts self-check yourself: ten minutes, five questions, one churned list.";
+const url = `${SITE}/audit`;
+
+// The self-check from the original /audit page, kept word for word.
+const questions = [
+  { q: "Why did they really leave?", a: "Not the dropdown reason; if it says price, check their last login." },
+  { q: "Has that reason expired?", a: "The person who pushed to drop you has left, the missing feature shipped, the budget reset." },
+  { q: "What has happened to them since?", a: "New funding, new leadership, hiring or expansion." },
+  { q: "Who would you call, and would they take it?", a: "Name the person, not the company, and be honest about whether they would pick up for you today." },
+  { q: "Whose job is this?", a: "If nobody owns lost accounts, nobody calls them. Decide who does." },
+];
+const faq = pricingFaq.filter((x) => !x.q.startsWith("Why pay again"));
+
+const jsonld = [
+  website,
+  service(true),
+  auditOffer,
+  {
+    "@type": "WebPage",
+    "@id": `${url}#page`,
+    url,
+    name: title,
+    description,
+    inLanguage: "en-GB",
+    isPartOf: { "@id": `${SITE}/#site` },
+    about: { "@id": `${SITE}/#service` },
+    breadcrumb: { "@id": `${url}#breadcrumb` },
+    primaryImageOfPage: { "@type": "ImageObject", url: `${SITE}/audit/og.jpg`, width: 1200, height: 630 },
+    dateModified: "2026-12-04",
+  },
+  breadcrumb(url, "The win-back audit"),
+  {
+    "@type": "HowTo",
+    "@id": `${url}#self-check`,
+    name: "The lost accounts audit: a ten-minute self-check",
+    description: "Ten minutes, five questions, one churned list. Pull your churned accounts from your CRM, pick five, and run each through the questions below.",
+    totalTime: "PT10M",
+    step: questions.map((x, i) => ({ "@type": "HowToStep", position: i + 1, name: x.q, text: x.a })),
+  },
+  faqPage(`${url}#faq`, faq),
+];
+---
+<BaseLayout
+  title={title}
+  description={description}
+  path="/audit"
+  ogTitle="The lost accounts audit"
+  ogDescription="Ten minutes, five questions, one churned list."
+  ogImage={`${SITE}/audit/og.jpg`}
+  jsonld={jsonld}
+>
+  <section class="page-head" aria-labelledby="page-title">
+    <div class="container">
+      <p class="label eyebrow">The win-back audit</p>
+      <h1 id="page-title">The win-back audit</h1>
+      <p class="lead">The Win-back audit is a one-off pilot, at US$1,200 excluding VAT, that shows which of your lost and churned accounts and deals are worth winning back, why they left and how to open the call. Your team makes the call. Not ready yet? Run the lost accounts self-check below first: ten minutes, five questions, one churned list.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href={CALENDLY} target="_blank" rel="noopener">{AUDIT.cta}</a>
+        <a class="btn btn-ghost" href="#self-check">Take the self-check</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block rule-top" id="offer" aria-labelledby="offer-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="label">The pilot</p>
+        <h2 id="offer-title">What does the audit include, and what does it cost?</h2>
+        <p>Intellible is a <a href="/win-back-intelligence">win-back intelligence</a> service for B2B teams. We find which lost accounts are worth winning back, why they left, what has changed and who to call, then rehearse the first conversation with the people who will decide before your team picks up the phone.</p>
+      </div>
+      <PlanCards />
+    </div>
+  </section>
+
+  <section class="block rule-top" id="self-check" aria-labelledby="check-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="label">A ten-minute exercise</p>
+        <h2 id="check-title">The lost accounts audit: can you answer these five questions?</h2>
+        <p>Ten minutes, five questions, one churned list. Pull your churned accounts from your CRM, pick five, and run each through the questions below. For lost deals, pick five deals and use the same questions.</p>
+      </div>
+      <ol class="check">
+        {questions.map((x, i) => (
+          <li>
+            <span class="n"><b>{String(i + 1).padStart(2, "0")}</b> / 05</span>
+            <div><h3>{x.q}</h3><p>{x.a}</p></div>
+          </li>
+        ))}
+      </ol>
+      <div class="score">
+        <span class="label">How did you do</span>
+        <div>
+          <h3>Stuck on three or more?</h3>
+          <p>If you got stuck on three or more, the list is worth a proper look.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <Faq items={faq} title="Questions about the audit" />
+
+  <CtaBand dark title="Book a call to scope your audit." secondary={{ href: "/pricing", label: "See all plans" }} />
+</BaseLayout>

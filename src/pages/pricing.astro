@@ -1,0 +1,85 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PlanCards from "../components/PlanCards.astro";
+import Faq from "../components/Faq.astro";
+import CtaBand from "../components/CtaBand.astro";
+import { SITE, CALENDLY, AUDIT, website, service, auditOffer, faqPage, breadcrumb } from "../data/site";
+import { pricingFaq } from "../data/pricing-faq";
+
+const title = "Pricing: start with a Win-back audit | Intellible";
+const description =
+  "The Win-back audit is a one-off pilot at US$1,200, excluding VAT, fully credited toward an ongoing plan if you continue within 60 days. Ongoing win-back intelligence and Win-back calling are coming soon.";
+const url = `${SITE}/pricing`;
+
+const jsonld = [
+  website,
+  service(true),
+  auditOffer,
+  {
+    "@type": "WebPage",
+    "@id": `${url}#page`,
+    url,
+    name: title,
+    description,
+    inLanguage: "en-GB",
+    isPartOf: { "@id": `${SITE}/#site` },
+    about: { "@id": `${SITE}/#service` },
+    breadcrumb: { "@id": `${url}#breadcrumb` },
+    datePublished: "2026-12-04",
+    dateModified: "2026-12-04",
+  },
+  breadcrumb(url, "Pricing"),
+  faqPage(`${url}#faq`, pricingFaq),
+];
+---
+<BaseLayout title={title} description={description} path="/pricing" jsonld={jsonld}>
+  <section class="page-head" aria-labelledby="page-title">
+    <div class="container">
+      <p class="label eyebrow">Pricing</p>
+      <h1 id="page-title">Start with one audit.</h1>
+      <p class="lead">The Win-back audit is a one-off pilot at US$1,200, excluding VAT. We clean your lost and churned accounts and deals, score which are worth winning back and why they left, and hand the result to your team. The fee is fully credited toward an ongoing plan if you continue within 60 days.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href={CALENDLY} target="_blank" rel="noopener">{AUDIT.cta}</a>
+        <a class="btn btn-ghost" href="/#demo"><span class="play" aria-hidden="true"></span>Watch the 2-minute demo</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block rule-top" id="plans" aria-labelledby="plans-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="label">Plans</p>
+        <h2 id="plans-title">What are the plans?</h2>
+        <p>One plan has a price today. The other two are coming soon: contact us and we will tell you when they open.</p>
+      </div>
+      <PlanCards />
+    </div>
+  </section>
+
+  <section class="block rule-top" id="includes" aria-labelledby="includes-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="label">The Win-back audit</p>
+        <h2 id="includes-title">What does the audit include?</h2>
+        <p>Five parts, in this order.</p>
+      </div>
+      <ol class="cols five">
+        {AUDIT.includes.map((x, i) => (
+          <li><span class="num">{String(i + 1).padStart(2, "0")}</span><h3>{x}</h3></li>
+        ))}
+      </ol>
+      <p class="more"><a class="text-link" href="/audit">More on the win-back audit</a></p>
+    </div>
+  </section>
+
+  <Faq items={pricingFaq} title="Questions about pricing" intro="If yours is not here, ask on the call." />
+
+  <CtaBand dark title="Book a call to scope your audit." secondary={{ href: "/audit", label: "Try the lost accounts self-check" }} />
+</BaseLayout>
+
+<style>
+  .five { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 24px; }
+  .five h3 { font-size: 19px; }
+  .more { margin-top: 32px; }
+  @media (max-width: 900px) { .five { grid-template-columns: minmax(0, 1fr); } }
+</style>
