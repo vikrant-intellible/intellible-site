@@ -16,7 +16,7 @@ Heads, VPs and directors of sales, revenue, customer success, marketing and grow
 3. We confirm who each company is today, after renames, mergers and acquisitions.
 4. We find the real reason from two witnesses: what the notes say, and how the deal or account behaved. When both agree, the reason is confirmed.
 5. We check what has changed since. A signal counts only if it is dated after the loss, about the right company and answers the reason they left.
-6. Every account goes in one pile, with an owner and a next check date.
+6. Every account goes in one pile, with an owner and a next check date: Winnable now, Find out first, Watch, Waiting for the date they gave, Rival likely locked in, or Not enough signal. The confidence level is how sure we are about the reading, not the chance of winning.
 7. We rehearse the first call: a simulated buying committee, likely objections and starting answers.
 Bonus insights go to customer success, product and marketing.
 
@@ -35,11 +35,14 @@ Book a call to scope it: https://calendly.com/vikrant-intellible/30min
 
 ## Pages
 - [Home](https://www.intellible.io/): what Intellible does, the two offers, how it works, the demo, plans and FAQs
+- [How it works](https://www.intellible.io/how-it-works): from a CSV or Excel export to a ranked, rehearsed call list, step by step, with the full demo
+- [Win back churned customers](https://www.intellible.io/churned-accounts): the churned accounts offer, what you send, what you get back for each account and the piles
+- [Win back lost deals](https://www.intellible.io/win-back-lost-deals): the closed-lost deals offer, sample ranked deals, the piles, a rehearsed call and the limits
 - [Pricing](https://www.intellible.io/pricing): the Win-back audit pilot and the two plans coming soon
 - [The win-back audit](https://www.intellible.io/audit): what the audit includes, its price, and the five-question lost accounts self-check
 - [About Intellible](https://www.intellible.io/about): key facts, how it works, who it is for and who runs Intellible
 - [Vikrant Sharma, founder](https://www.intellible.io/founder): the founder's background and why he started Intellible
-- [Resources](https://www.intellible.io/resources): every guide, comparison and reference page
+- [Resources](https://www.intellible.io/resources): every page on the site, grouped: the service, guides, comparisons, glossary, FAQ and company
 - [What is win-back intelligence?](https://www.intellible.io/win-back-intelligence): the definition, how it differs from nearby approaches, the six steps, sample output and FAQs
 - [Questions about Intellible](https://www.intellible.io/faq): every question we get asked about Intellible, with answers
 - [Win-back glossary](https://www.intellible.io/glossary): plain definitions of the terms behind win-back intelligence, as Intellible uses them

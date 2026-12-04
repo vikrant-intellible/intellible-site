@@ -3,6 +3,9 @@ import { SITE, CHANGED } from "../data/site";
 
 const urls: [string, string][] = [
   ["/", CHANGED],
+  ["/how-it-works", CHANGED],
+  ["/churned-accounts", CHANGED],
+  ["/win-back-lost-deals", CHANGED],
   ["/pricing", CHANGED],
   ["/audit", CHANGED],
   ["/about", CHANGED],

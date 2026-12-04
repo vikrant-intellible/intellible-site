@@ -1,0 +1,184 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Faq from "../components/Faq.astro";
+import CtaBand from "../components/CtaBand.astro";
+import { SITE, CALENDLY, website, service, faqPage, breadcrumb, offerService, webPage, type QA } from "../data/site";
+
+const url = `${SITE}/churned-accounts`;
+const title = "Win back churned customers: which are worth a second call | Intellible";
+const description =
+  "Intellible reviews your churned B2B customers and ranks the ones worth winning back, with why they really left, what has changed since and how to open the call. Your team makes the call.";
+
+const rows = [
+  { rank: 1, account: "Falcon Freight Services", why: "Missing feature, confirmed", changed: "You shipped the reporting they asked for; new operations director", pile: "Winnable now", hot: true },
+  { rank: 2, account: "Oryx Workspace", why: "Champion left, likely", changed: "Hired a new head of finance from a team that used you", pile: "Winnable now", hot: true },
+  { rank: 3, account: "Lumen Clinics", why: "Price, probable", changed: "Expanded to two new cities; reason not yet answered", pile: "Find out first" },
+  { rank: 4, account: "Dune Media House", why: "Poor onboarding, confirmed", changed: "Nothing dated since they left", pile: "Watch" },
+];
+
+const piles = [
+  { name: "Winnable now", text: "Something dated has changed since they left and it answers the reason they went. Worth a call this month." },
+  { name: "Find out first", text: "Promising, but one fact is missing. We name the fact and the question that settles it." },
+  { name: "Watch", text: "Not yet. Parked with a date to look again, and an owner." },
+  { name: "Not enough signal", text: "We found nothing we can stand behind. We say so rather than guess." },
+];
+
+const faq: QA[] = [
+  {
+    q: "Why would a churned customer come back?",
+    a: "Most customers leave for a reason that does not last. The person who pushed to drop you leaves, the missing feature ships, the budget resets. When that reason expires, they already know you, which makes them a warmer conversation than any stranger.",
+  },
+  {
+    q: "How is this different from churn prevention?",
+    a: "Churn prevention works while the customer is still with you. Intellible starts after they have gone, with the accounts you have already lost.",
+  },
+  {
+    q: "What data do you need?",
+    a: "A CSV or Excel export of your churned accounts, with whatever history you hold: the reason recorded at the time, notes, dates, usage and billing. Connecting your CRM directly is coming soon.",
+  },
+  {
+    q: "Do you contact our former customers?",
+    a: "No. We never contact your customers. Your team makes the call.",
+  },
+  {
+    q: "Can you leave out accounts we are glad to lose?",
+    a: "Yes. Blacklisted accounts, payment-suspended accounts, live customers and anyone else you name are taken off the list before any work starts.",
+  },
+  {
+    q: "What do we do first?",
+    a: "Book a 30-minute call to scope it. Most teams start with a Win-back audit.",
+  },
+];
+
+const jsonld = [
+  website,
+  service(true),
+  offerService(url, "Win back churned customers", "Intellible reviews churned B2B customers and ranks the ones worth winning back, with why they really left, what has changed since and a rehearsed first call. Your team makes the call."),
+  webPage(url, title, description, { about: { "@id": `${url}#service` } }),
+  breadcrumb(url, "Churned accounts"),
+  faqPage(`${url}#faq`, faq),
+];
+---
+<BaseLayout title={title} description={description} path="/churned-accounts" jsonld={jsonld}>
+
+  <section class="page-head" aria-labelledby="page-title">
+    <div class="container">
+      <p class="label eyebrow">Churned accounts</p>
+      <h1 id="page-title">Win back churned customers</h1>
+      <p class="lead">Some of the customers who left you would take a call now. Intellible reviews your churned accounts, the customers who paid and then left, and finds which are worth a second conversation, why each one really left, what has changed since and how your team should open the call. Your team makes the call. We never contact your customers.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href={CALENDLY} target="_blank" rel="noopener">Book a 30-minute call</a>
+        <a class="btn btn-ghost" href="/how-it-works#demo"><span class="play" aria-hidden="true"></span>Watch the 2-minute demo</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block-tight" aria-labelledby="sample-title">
+    <div class="container">
+      <div class="frame">
+        <div class="frame-top">
+          <h2 id="sample-title" class="co">Churned accounts, ranked</h2>
+          <span class="meta">Sample: Meridian Pay review</span>
+          <span class="sample label">Fictional data</span>
+        </div>
+        <div class="table-scroll">
+          <table class="signals ranked">
+            <caption class="sr-only">Sample churned accounts ranked by who is worth a second call. Fictional companies.</caption>
+            <thead><tr><th scope="col">Rank</th><th scope="col">Account</th><th scope="col">Left because</th><th scope="col">What changed</th><th scope="col">Pile</th></tr></thead>
+            <tbody>
+              {rows.map((r) => (
+                <tr><td>{r.rank}</td><th scope="row">{r.account}</th><td>{r.why}</td><td>{r.changed}</td><td><span class:list={["chip", { ember: r.hot }]}>{r.pile}</span></td></tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p class="frame-foot">Sample data. Meridian Pay and every company here are fictional.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block rule-top" id="why" aria-labelledby="why-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="label">The problem</p>
+        <h2 id="why-title">Why do churned customers stay lost?</h2>
+      </div>
+      <ul class="cols">
+        <li><h3>Nobody owns them</h3><p>Customer success looks after live accounts and sales chases new pipeline. The churned list has no owner and no next date.</p></li>
+        <li><h3>The recorded reason is rarely the real one</h3><p>A cancellation reason is picked from a dropdown on the way out. How the account behaved before it left often tells a different story.</p></li>
+        <li><h3>"We miss you" emails get ignored</h3><p>A generic message to the whole list gives a former customer no reason to reply. A call that starts from what has changed at their company does.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block rule-top" id="send" aria-labelledby="send-title">
+    <div class="container two-col">
+      <div>
+        <p class="label">What you send</p>
+        <h2 id="send-title" class="section-title">What do we need from you?</h2>
+      </div>
+      <div class="prose">
+        <p>A CSV or Excel export of your churned accounts. Connecting your CRM directly is coming soon.</p>
+        <p>For each account: company and website, the date they left, the reason recorded at the time, account notes, and whatever you hold on usage, tenure, billing, support tickets and how they cancelled.</p>
+        <p>Tell us who to leave out: live customers, payment-suspended accounts and anyone you chose to stop working with. We need only the company name and one date to start. Everything else sharpens the result.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block rule-top" id="get" aria-labelledby="get-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="label">What you get back</p>
+        <h2 id="get-title">What do you get for each account?</h2>
+        <p>The reason the customer left, from two witnesses: what the notes say and how the account behaved before it went. How sure we are, as confirmed, likely, probable or unknown. What has changed since, dated and sourced. Who to call, how to open and the objections to expect. And one pile, with an owner and a next check date.</p>
+      </div>
+      <ol class="piles piles-4">
+        {piles.map((p) => (
+          <li><h3>{p.name}</h3><p>{p.text}</p></li>
+        ))}
+      </ol>
+      <p class="offers-note">Bonus insights go to customer success, product and marketing: where accounts start to slip, what was missing and which promises did not hold. The full method is on <a href="/how-it-works">how it works</a>.</p>
+    </div>
+  </section>
+
+  <section class="block rule-top" id="evidence" aria-labelledby="evidence-title">
+    <div class="container two-col">
+      <div>
+        <p class="label">Two witnesses</p>
+        <h2 id="evidence-title" class="section-title">How do we tell why a customer really left?</h2>
+      </div>
+      <div class="frame">
+        <div class="frame-top">
+          <span class="co">Falcon Freight Services</span>
+          <span class="sample label">Fictional example</span>
+        </div>
+        <div class="transcript">
+          <p><b>The notes say</b>"Moving to an in-house build."</p>
+          <p><b>The account shows</b>Usage held steady, two support tickets asked for custom reporting, and the cancellation came a week after the second ticket was closed without a fix.</p>
+          <p><b>Reason</b>Missing reporting, confirmed. The in-house build was the answer to the gap, not the cause.</p>
+          <p><b>What changed</b>You shipped custom reporting, dated and in your release notes. A new operations director joined.</p>
+        </div>
+        <p class="frame-foot">Sample data. Meridian Pay and every company here are fictional.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block rule-top" id="limits" aria-labelledby="limits-title">
+    <div class="container two-col">
+      <div>
+        <p class="label">Guardrails</p>
+        <h2 id="limits-title" class="section-title">What won't we do?</h2>
+      </div>
+      <div class="prose">
+        <p>We never contact your customers. We do not touch accounts you exclude. When the notes and the behaviour disagree, or the trail is too thin, we mark the reason as unknown and say what would settle it. The confidence level is how sure we are about our reading, not the chance of winning the account back.</p>
+        <p>Looking for lost prospects instead? See <a class="text-link" href="/win-back-lost-deals">Win back lost deals</a></p>
+        <p>Related reading: <a href="/why-lost-b2b-customers-come-back">why lost B2B customers come back</a>, <a href="/win-back-vs-churn-prevention">churn prevention vs win-back</a> and <a href="/pricing">pricing</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <Faq items={faq} />
+
+  <CtaBand dark title="Book a 30-minute call." copy="Tell us about your churned accounts and we will tell you whether an audit is worth it. Your team makes the call. We never contact your customers." />
+
+</BaseLayout>

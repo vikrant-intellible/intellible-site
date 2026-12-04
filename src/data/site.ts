@@ -15,9 +15,9 @@ export const SHORT_DESCRIPTION =
 export const MARKETS = "UAE, KSA, the GCC and the EU";
 
 export const NAV = [
-  { href: "/#how", label: "How it works" },
-  { href: "/#churned", label: "Churned accounts" },
-  { href: "/#lost-deals", label: "Win back lost deals" },
+  { href: "/how-it-works", label: "How it works" },
+  { href: "/churned-accounts", label: "Churned accounts" },
+  { href: "/win-back-lost-deals", label: "Win back lost deals" },
   { href: "/pricing", label: "Pricing" },
   { href: "/resources", label: "Resources" },
   { href: "/about", label: "About" },
@@ -148,7 +148,43 @@ export function service(withOffer = false) {
   };
 }
 
-export type QA = { q: string; a: string; html?: string };
+// A page-level Service for an offer page, linked to the main service and the audit Offer by @id.
+export function offerService(url: string, name: string, description: string) {
+  return {
+    "@type": "Service",
+    "@id": `${url}#service`,
+    name,
+    serviceType: "Win-back intelligence",
+    url,
+    description,
+    provider: { "@id": ORG_ID },
+    areaServed: AREA_SERVED,
+    audience: {
+      "@type": "BusinessAudience",
+      name: "B2B teams in sales, revenue, customer success, marketing and growth",
+    },
+    isRelatedTo: { "@id": SERVICE_ID },
+    offers: { "@id": OFFER_ID },
+  };
+}
+
+export function webPage(url: string, name: string, description: string, extra: Record<string, unknown> = {}) {
+  return {
+    "@type": "WebPage",
+    "@id": `${url}#page`,
+    url,
+    name,
+    description,
+    inLanguage: "en-GB",
+    isPartOf: { "@id": `${SITE}/#site` },
+    breadcrumb: { "@id": `${url}#breadcrumb` },
+    datePublished: "2026-12-04",
+    dateModified: "2026-12-04",
+    ...extra,
+  };
+}
+
+export type QA ={ q: string; a: string; html?: string };
 
 export function faqPage(id: string, items: QA[]) {
   return {
@@ -176,6 +212,17 @@ export function breadcrumb(url: string, name: string) {
 // Sitemap order and lastmod. 2026-12-04 marks pages changed in the Astro rebuild.
 export const CHANGED = "2026-12-04";
 export const RESOURCES = {
+  service: [
+    { href: "/how-it-works", label: "How it works: from an export to a ranked call list" },
+    { href: "/churned-accounts", label: "Win back churned customers" },
+    { href: "/win-back-lost-deals", label: "Win back lost deals" },
+    { href: "/pricing", label: "Pricing" },
+  ],
+  company: [
+    { href: "/", label: "Intellible home" },
+    { href: "/about", label: "About Intellible" },
+    { href: "/founder", label: "Vikrant Sharma, founder" },
+  ],
   guides: [
     { href: "/win-back-intelligence", label: "What is win-back intelligence?" },
     { href: "/how-to-win-back-lost-b2b-customers", label: "How do you win back lost B2B customers?" },

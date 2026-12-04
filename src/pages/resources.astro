@@ -1,34 +1,31 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import CtaBand from "../components/CtaBand.astro";
-import { SITE, RESOURCES, website, breadcrumb } from "../data/site";
+import { SITE, RESOURCES, CHANGED, website, breadcrumb, webPage } from "../data/site";
 
 const title = "Win-back resources: guides, comparisons and glossary | Intellible";
 const description =
-  "Guides and comparisons on winning back churned B2B customers and closed-lost deals, plus the Intellible glossary, FAQ and the lost accounts self-check.";
+  "Guides and comparisons on winning back churned B2B customers and closed-lost deals, plus how Intellible works, the glossary, the FAQ and the lost accounts self-check.";
 const url = `${SITE}/resources`;
+// Every page on the site was rebuilt and last updated on CHANGED (matches sitemap.xml lastmod).
+const updated = new Date(CHANGED).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
 const groups = [
-  { title: "Guides", items: RESOURCES.guides },
-  { title: "Comparisons", items: RESOURCES.comparisons },
-  { title: "Reference", items: RESOURCES.reference },
+  { id: "service", title: "The service", items: RESOURCES.service },
+  { id: "guides", title: "Guides", items: RESOURCES.guides },
+  { id: "comparisons", title: "Comparisons", items: RESOURCES.comparisons },
+  { id: "reference", title: "Glossary, FAQ and self-check", items: RESOURCES.reference },
+  { id: "company", title: "Company", items: RESOURCES.company },
 ];
 const all = groups.flatMap((g) => g.items);
 const jsonld = [
   website,
   {
+    ...webPage(url, title, description),
     "@type": "CollectionPage",
-    "@id": `${url}#page`,
-    url,
-    name: title,
-    description,
-    inLanguage: "en-GB",
-    isPartOf: { "@id": `${SITE}/#site` },
-    breadcrumb: { "@id": `${url}#breadcrumb` },
     mainEntity: {
       "@type": "ItemList",
-      itemListElement: all.map((x, i) => ({ "@type": "ListItem", position: i + 1, name: x.label, url: `${SITE}${x.href}` })),
+      itemListElement: all.map((x, i) => ({ "@type": "ListItem", position: i + 1, name: x.label, url: x.href === "/" ? `${SITE}/` : `${SITE}${x.href}` })),
     },
-    dateModified: "2026-12-04",
   },
   breadcrumb(url, "Resources"),
 ];
@@ -38,15 +35,22 @@ const jsonld = [
     <div class="container">
       <p class="label eyebrow">Resources</p>
       <h1 id="page-title">Win-back resources</h1>
-      <p class="lead">Plain answers on winning back churned B2B customers and closed-lost deals: how the work is done, how it compares with nearby approaches, and the terms we use.</p>
+      <p class="lead">Plain answers on winning back churned B2B customers and closed-lost deals: how Intellible works, how win-back compares with nearby approaches, and the terms we use. Every page below was last updated on {updated}.</p>
+      <nav class="chips" aria-label="Jump to a group">
+        {groups.map((g) => <a href={`#${g.id}`}>{g.title}</a>)}
+      </nav>
     </div>
   </section>
   <section class="block rule-top" aria-label="All resources">
-    <div class="container res-grid">
+    <div class="container res-list">
       {groups.map((g) => (
-        <div>
+        <div class="res-group" id={g.id}>
           <h2>{g.title}</h2>
-          <ul>{g.items.map((x) => <li><a href={x.href}>{x.label}</a></li>)}</ul>
+          <ul>
+            {g.items.map((x) => (
+              <li><a href={x.href}>{x.label}</a><span class="res-date">Updated <time datetime={CHANGED}>{updated}</time></span></li>
+            ))}
+          </ul>
         </div>
       ))}
     </div>
