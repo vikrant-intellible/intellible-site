@@ -1,0 +1,19 @@
+{
+  "voice": "en-GB-RyanNeural",
+  "engine": "edge-tts 7.4.2",
+  "seconds": {
+    "scene01": 8.352,
+    "scene02": 5.832,
+    "scene03": 9.144,
+    "scene04": 6.432,
+    "scene05": 11.208,
+    "scene06": 14.808,
+    "scene07": 7.632,
+    "scene08": 7.032,
+    "scene09": 8.928,
+    "scene10": 15.864,
+    "scene11": 6.912,
+    "scene12": 3.768
+  },
+  "total": 105.912
+}

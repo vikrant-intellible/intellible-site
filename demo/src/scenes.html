@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1920, height=1080">
+<title>Intellible demo v3: scene designs</title>
+<link rel="stylesheet" href="scenes.css">
+</head>
+<body>
+
+<!-- 1 Funnel -->
+<section class="scene s1" data-scene="1">
+  <header class="bar"><span class="wordmark">Intellible</span><span class="ctx"><b>Meridian Pay</b> &nbsp;Win-back review</span><span class="step"><b>01</b>Overview</span></header>
+  <div class="stage">
+    <div>
+      <div class="kicker">Lost deals and churned customers</div>
+      <h1 class="title">13 to call this week, and why</h1>
+      <div class="funnel">
+        <div class="fstep"><span class="n">181</span><div class="bar-w"><div class="fill" style="width:840px"></div><span class="t">Lost deals in</span></div></div>
+        <div class="fstep"><span class="n">154</span><div class="bar-w"><div class="fill" style="width:715px"></div><span class="t">After clean-up</span></div></div>
+        <div class="fstep"><span class="n">149</span><div class="bar-w"><div class="fill" style="width:692px"></div><span class="t">Still trading</span></div></div>
+        <div class="fstep win"><span class="n">13</span><div class="bar-w"><div class="fill" style="width:60px"></div><span class="t"><b>Winnable now</b></span></div></div>
+      </div>
+      <div class="total"><span class="v">AED 776,700</span><span class="k">annual value, 13 winnable accounts</span></div>
+    </div>
+    <div class="piles">
+      <div class="lab" style="margin-bottom:14px">Every deal has a pile</div>
+      <div class="pile"><span>Winnable now</span><span class="c">13</span></div>
+      <div class="pile"><span>Find out first</span><span class="c">24</span></div>
+      <div class="pile"><span>Watch</span><span class="c">41</span></div>
+      <div class="pile"><span>Waiting for the date they gave</span><span class="c">19</span></div>
+      <div class="pile"><span>Rival likely locked in</span><span class="c">52</span></div>
+      <div class="pile sub2"><span>Closed companies</span><span class="c">5</span></div>
+      <div class="pile sub2"><span>Removed in clean-up</span><span class="c">27</span></div>
+      <div class="pile sum"><span>Total</span><span class="c">181</span></div>
+    </div>
+  </div>
+  <div class="sample">Sample account</div>
+</section>
+
+<!-- 2 Connect -->
+<section class="scene s2" data-scene="2">
+  <header class="bar"><span class="wordmark">Intellible</span><span class="ctx"><b>Meridian Pay</b> &nbsp;Win-back review</span><span class="step"><b>02</b>Connect</span></header>
+  <div class="stage">
+    <div class="kicker">Step 1</div>
+    <h1 class="title">Connect your CRM or send an export</h1>
+    <div class="cols">
+      <div class="col">
+        <div class="opt"><span class="mark">CRM</span><div><div class="h">Your CRM</div><div class="d">Read-only sign-in</div></div><span class="btn">Sign in</span></div>
+        <div class="or">or</div>
+        <div class="opt" style="border-top:1px solid var(--rule)"><span class="mark file">CSV</span><div><div class="h">Send an export</div><div class="d">CSV or XLSX, any column names</div></div><span class="btn ghost">Upload</span></div>
+        <div class="upl"><div style="flex:1"><div>meridian-pay-lost-deals.csv</div><div class="p"></div></div><span class="muted" style="margin-left:24px">2.4 MB, received</span></div>
+      </div>
+      <div class="col">
+        <div class="mapped-h"><span class="st ember">Mapped</span><span class="muted">181 lost deals, 7 fields</span></div>
+        <table class="ledger map" style="margin-top:24px">
+          <tr><th>Your column</th><th></th><th>Read as</th></tr>
+          <tr><td>Account name</td><td class="arr">to</td><td>Company</td></tr>
+          <tr><td>Stage</td><td class="arr">to</td><td>Deal stage</td></tr>
+          <tr><td>Closed lost reason</td><td class="arr">to</td><td>Reason on file</td></tr>
+          <tr><td>Notes</td><td class="arr">to</td><td>Call and email notes</td></tr>
+          <tr><td>Amount (AED)</td><td class="arr">to</td><td>Annual value</td></tr>
+          <tr><td>Deal owner</td><td class="arr">to</td><td>Owner</td></tr>
+          <tr><td>Close date</td><td class="arr">to</td><td>Lost on</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 Clean -->
+<section class="scene s3" data-scene="3">
+  <header class="bar"><span class="wordmark">Intellible</span><span class="ctx"><b>Meridian Pay</b> &nbsp;Win-back review</span><span class="step"><b>03</b>Clean</span></header>
+  <div class="stage">
+    <div class="kicker">Step 2</div>
+    <h1 class="title">First we clean</h1>
+    <div class="wrap">
+      <table class="ledger clean">
+        <tr><th>Check</th><th class="act">Action</th><th class="r">Deals</th></tr>
+        <tr><td>Duplicates<span class="ex">Tamrah Logistics LLC and Tamrah Logistics, one company</span></td><td class="act">Merged</td><td class="cnt">16</td></tr>
+        <tr><td>Already back in play<span class="ex">Corvane Media has an open deal again</span></td><td class="act">Removed</td><td class="cnt">6</td></tr>
+        <tr><td>Live customers<span class="ex">Halden Clinics renewed in October</span></td><td class="act">Removed</td><td class="cnt">4</td></tr>
+        <tr><td>Twin of a live customer<span class="ex">Nuvola Dental JLT looks like live customer Nuvola Dental</span></td><td class="act">Held for review</td><td class="cnt">1</td></tr>
+      </table>
+      <div>
+        <div class="side-sum">
+          <div class="row"><span>Lost deals in</span><span>181</span></div>
+          <div class="row"><span>Taken out</span><span>27</span></div>
+          <div class="big ember">154</div>
+          <div class="muted" style="font-size:24px">go forward</div>
+        </div>
+        <div class="note"><b>Note.</b> 2 contacts opted out of contact. They will not be called; their accounts still count towards the insights.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 Identity -->
+<section class="scene s4" data-scene="4">
+  <header class="bar"><span class="wordmark">Intellible</span><span class="ctx"><b>Meridian Pay</b> &nbsp;Win-back review</span><span class="step"><b>04</b>Identity</span></header>
+  <div class="stage">
+    <div class="kicker">Step 3</div>
+    <h1 class="title">Who each company is today</h1>
+    <div class="idgrid">
+      <div class="idc">
+        <span class="tag solid">Renamed</span>
+        <div class="was" style="margin-top:22px">Kestrel Couriers</div>
+        <div class="now">Velado Couriers</div>
+        <div class="kv"><div><span>Since</span><span>June 2026</span></div><div><span>Source</span><span>Company website</span></div><div><span>Status</span><span>Trading</span></div></div>
+      </div>
+      <div class="idc">
+        <span class="tag solid">Acquired</span>
+        <div class="was" style="margin-top:22px;text-decoration:none">Falconridge Clinics</div>
+        <div class="now">Now part of a group</div>
+        <div class="parent"><span class="muted">Parent company</span><b>Ardent Care Holdings</b></div>
+        <div class="kv"><div><span>Since</span><span>August 2026</span></div><div><span>Source</span><span>Press release</span></div></div>
+      </div>
+      <div class="idc">
+        <span class="tag">Closed</span>
+        <div class="was" style="margin-top:22px">Bluefen Trading</div>
+        <div class="now gone">No longer trading</div>
+        <div class="kv"><div><span>Since</span><span>May 2026</span></div><div><span>Source</span><span>Trade licence register</span></div><div><span>Status</span><span>Taken off the list</span></div></div>
+      </div>
+    </div>
+    <div class="idsum">
+      <div><b>141</b>unchanged</div>
+      <div><b>6</b>renamed</div>
+      <div><b>2</b>acquired</div>
+      <div><b>5</b>closed</div>
+      <div><b class="ember">149</b>still trading</div>
+    </div>
+  </div>
+</section>
+
+<!-- 5 Two witnesses -->
+<section class="scene s5" data-scene="5">
+  <header class="bar"><span class="wordmark">Intellible</span><span class="ctx"><b>Meridian Pay</b> &nbsp;Win-back review</span><span class="step"><b>05</b>Why they left</span></header>
+  <div class="stage">
+    <div class="acct-h"><span class="nm">Tamrah Logistics</span><span class="meta">Lost 14 Mar 2026 &nbsp;AED 96,000 a year &nbsp;Owner Layla Mansour</span></div>
+    <div class="wit">
+      <div>
+        <div class="lab">Your CRM says</div>
+        <div class="field-l">Closed lost reason</div>
+        <div class="field">No budget</div>
+      </div>
+      <div>
+        <div class="lab">Witness 1: the notes</div>
+        <div class="quote">“We went with a cheaper rival. Corvexa came in lower per transaction.”</div>
+        <div class="cite">Call note, 11 Mar 2026, finance lead</div>
+      </div>
+      <div>
+        <div class="lab">Witness 2: the deal path</div>
+        <div class="path">
+          <div class="stp"><i class="dot"></i><span>Discovery</span><span class="d">22 Jan</span></div>
+          <div class="stp"><i class="dot"></i><span>Demo</span><span class="d">5 Feb</span></div>
+          <div class="stp stall"><i class="dot"></i><span>Stalled after demo, 29 days</span><span class="d">6 Feb</span></div>
+          <div class="stp"><i class="dot"></i><span>Price sheet re-sent</span><span class="d">7 Mar</span></div>
+          <div class="stp lost"><i class="dot"></i><span>Lost</span><span class="d">14 Mar</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="verdict">
+      <span class="badge">Confirmed</span>
+      <span class="rs">Price. Went with a cheaper rival.</span>
+      <span class="why">Both witnesses agree</span>
+    </div>
+  </div>
+</section>
+
+<!-- 6 Live signals -->
+<section class="scene s6" data-scene="6">
+  <header class="bar"><span class="wordmark">Intellible</span><span class="ctx"><b>Meridian Pay</b> &nbsp;Win-back review</span><span class="step"><b>06</b>What has changed</span></header>
+  <div class="stage">
+    <div class="acct-h"><span class="nm">Tamrah Logistics</span><span class="meta">Lost 14 Mar 2026 &nbsp;Reason: price, went with a cheaper rival</span></div>
+    <div class="wrap">
+      <div>
+        <div class="feed-h"><span class="live"><i></i>Tracking</span><span class="upd">Updated 2 minutes ago</span></div>
+        <div class="sig new"><span class="dt">2 Dec 2026</span><div><div class="ty">Leadership move</div><div class="tx">New head of sales joined: Rana Haddad</div></div><div class="mt"><span>Professional profile</span><span class="tag">Matched to this company</span></div></div>
+        <div class="sig "><span class="dt">27 Nov 2026</span><div><div class="ty">Contact moved company</div><div class="tx">Omar Saleh, finance lead on the lost deal, moved to Dunewell Foods</div></div><div class="mt"><span>Professional profile</span><span class="tag">Matched to this company</span></div></div>
+        <div class="sig "><span class="dt">18 Nov 2026</span><div><div class="ty">Rival news</div><div class="tx">Corvexa raises its fee for logistics merchants</div></div><div class="mt"><span>Corvexa pricing page</span><span class="tag">Matched to this company</span></div></div>
+        <div class="sig "><span class="dt">6 Nov 2026</span><div><div class="ty">Funding round</div><div class="tx">Series B raised, AED 55 million</div></div><div class="mt"><span>Press release</span><span class="tag">Matched to this company</span></div></div>
+        <div class="sig "><span class="dt">21 Oct 2026</span><div><div class="ty">Hiring</div><div class="tx">4 new job posts in payments operations</div></div><div class="mt"><span>Careers page</span><span class="tag">Matched to this company</span></div></div>
+        <div class="sig "><span class="dt">2 Sep 2026</span><div><div class="ty">Feature shipped</div><div class="tx">You shipped multi-currency settlement, asked for in their demo</div></div><div class="mt"><span>Your release notes</span><span class="tag">Matched to this company</span></div></div>
+        <div class="sig out"><span class="dt">9 Feb 2026</span><div><div class="ty">Not counted</div><div class="tx">Job post dated before the loss</div></div><div class="mt"><span>Careers page</span></div></div>
+      </div>
+      <div>
+        <div class="lab" style="margin-bottom:14px">A signal counts only if</div>
+        <div class="rules">
+          <div class="rw"><span>Dated after the loss</span><span>Yes</span></div>
+          <div class="rw"><span>About the right company</span><span>Yes</span></div>
+          <div class="rw"><span>Answers why they left</span><span>Yes</span></div>
+        </div>
+        <div class="trk">
+          <div class="lab" style="margin-bottom:8px">Tracking across 149 accounts</div>
+          <div class="row"><span>Funding</span><span>11</span></div>
+          <div class="row"><span>Hiring</span><span>37</span></div>
+          <div class="row"><span>Leadership moves</span><span>23</span></div>
+          <div class="row"><span>Rival news</span><span>18</span></div>
+          <div class="row"><span>Features you shipped</span><span>9</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7 Ranked list -->
+<section class="scene s7" data-scene="7">
+  <header class="bar"><span class="wordmark">Intellible</span><span class="ctx"><b>Meridian Pay</b> &nbsp;Win-back review</span><span class="step"><b>07</b>Ranked list</span></header>
+  <div class="stage">
+    <div class="kicker">149 accounts</div>
+    <h1 class="title">Every account in one pile, with an owner</h1>
+    <div class="wrap">
+      <table class="ledger rank">
+        <tr><th></th><th>Account</th><th>Pile</th><th class="r">Score</th><th class="r">AED a year</th><th>Owner</th><th>Next check</th></tr>
+        <tr><td class="rk">1</td><td class="ac">Tamrah Logistics</td><td class="pile-t p-win"><i></i>Winnable now</td><td class="sc r">91</td><td class="r">96,000</td><td>Layla Mansour</td><td>Call this week</td></tr>
+        <tr><td class="rk">2</td><td class="ac">Falconridge Clinics</td><td class="pile-t p-win"><i></i>Winnable now</td><td class="sc r">88</td><td class="r">84,600</td><td>Daniel Okafor</td><td>Call this week</td></tr>
+        <tr><td class="rk">3</td><td class="ac">Sandline Retail</td><td class="pile-t p-win"><i></i>Winnable now</td><td class="sc r">86</td><td class="r">78,000</td><td>Priya Nair</td><td>Call this week</td></tr>
+        <tr><td class="rk">4</td><td class="ac">Orvex Home Services</td><td class="pile-t p-win"><i></i>Winnable now</td><td class="sc r">83</td><td class="r">72,500</td><td>Layla Mansour</td><td>Call this week</td></tr>
+        <tr class="gap"><td></td><td colspan="6">9 more winnable now</td></tr>
+        <tr><td class="rk">14</td><td class="ac">Harbourline Pharma</td><td class="pile-t p-find"><i></i>Find out first</td><td class="sc r">72</td><td class="r">63,000</td><td>Sami Aziz</td><td>11 Dec 2026</td></tr>
+        <tr><td class="rk">38</td><td class="ac">Cedarway Schools</td><td class="pile-t p-watch"><i></i>Watch</td><td class="sc r">58</td><td class="r">41,500</td><td>Priya Nair</td><td>8 Jan 2027</td></tr>
+        <tr><td class="rk">79</td><td class="ac">Maison Tala</td><td class="pile-t p-wait"><i></i>Waiting for the date they gave</td><td class="sc r">54</td><td class="r">38,400</td><td>Daniel Okafor</td><td>1 Mar 2027</td></tr>
+        <tr><td class="rk">98</td><td class="ac">Gulfline Freight</td><td class="pile-t p-lock"><i></i>Rival likely locked in</td><td class="sc r">21</td><td class="r">110,000</td><td>Sami Aziz</td><td>1 Sep 2027</td></tr>
+      </table>
+      <div class="pl-side">
+        <div class="lab" style="margin-bottom:14px">Piles</div>
+        <div class="pile"><span>Winnable now</span><span class="c ember">13</span></div>
+        <div class="pile"><span>Find out first</span><span class="c">24</span></div>
+        <div class="pile"><span>Watch</span><span class="c">41</span></div>
+        <div class="pile"><span>Waiting for the date they gave</span><span class="c">19</span></div>
+        <div class="pile"><span>Rival likely locked in</span><span class="c">52</span></div>
+        <p class="back">Accounts not ready yet come back on their next check date, or sooner if a signal lands.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8 Account brief -->
+<section class="scene s8" data-scene="8">
+  <header class="bar"><span class="wordmark">Intellible</span><span class="ctx"><b>Meridian Pay</b> &nbsp;Win-back review</span><span class="step"><b>08</b>Account brief</span></header>
+  <div class="stage">
+    <div class="acct-h"><span class="nm">Tamrah Logistics</span><span class="meta">Winnable now &nbsp;Score 91 &nbsp;AED 96,000 a year &nbsp;Owner Layla Mansour</span></div>
+    <div class="wrap">
+      <div>
+        <div class="blk"><div class="lab">Why they were lost</div><p>Price. They went with a cheaper rival.</p><div class="q">“We went with a cheaper rival. Corvexa came in lower per transaction.”</div><div class="src">Call note, 11 Mar 2026</div></div>
+        <div class="blk"><div class="lab">Why now</div><ul><li>Corvexa raised its fee for logistics merchants, 18 Nov</li><li>New head of sales joined, 2 Dec</li><li>Series B raised, hiring in payments operations</li></ul></div>
+        <div class="blk" style="border-bottom:none"><div class="lab">Contact note</div><p>Start with Rana Haddad, new head of sales. Omar Saleh, your old contact, has moved to Dunewell Foods, also on your list.</p></div>
+      </div>
+      <div>
+        <div class="blk angle"><div class="lab">Opening angle</div><p>“Since they said no, Corvexa has put its price up for logistics merchants, and you are hiring to grow payments. Worth a fresh look at the numbers?”</p></div>
+        <div class="blk" style="margin-top:12px"><div class="lab">What to ask</div><ol><li>What are you paying per transaction now, after the change?</li><li>What does the new sales team need from payments this year?</li><li>Who signs off on a switch, and by when?</li></ol></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 9 Rehearsal -->
+<section class="scene s9" data-scene="9">
+  <header class="bar"><span class="wordmark">Intellible</span><span class="ctx"><b>Meridian Pay</b> &nbsp;Tamrah Logistics</span><span class="step"><b>09</b>Rehearsal</span></header>
+  <div class="stage">
+    <div class="kicker">Simulated buying committee</div>
+    <h1 class="title">The call, rehearsed</h1>
+    <div class="seats">
+      <div class="seat"><div class="r1">Owner</div><div class="r2">Managing director</div><div class="r3">Signs the contract</div></div>
+      <div class="seat"><div class="r1">Finance</div><div class="r2">Finance director</div><div class="r3">Owns the fee line</div></div>
+      <div class="seat"><div class="r1">New leader</div><div class="r2">Head of sales</div><div class="r3">Joined 2 Dec</div></div>
+      <div class="seat"><div class="r1">Devil’s advocate</div><div class="r2">Sceptic</div><div class="r3">Argues to stay put</div></div>
+    </div>
+    <table class="ledger obj" style="margin-top:40px">
+      <tr><th>Seat</th><th>Objection</th><th>Starting answer</th></tr>
+      <tr><td class="who">Finance</td><td class="o">“Switching costs more than we save.”</td><td>Show the saving at their volume after the rival’s rise, net of setup.</td></tr>
+      <tr><td class="who">Devil’s advocate</td><td class="o">“Corvexa works. Why take the risk?”</td><td>Offer a parallel run on one route for 30 days before any switch.</td></tr>
+      <tr><td class="who">New leader</td><td class="o">“I’ve only just joined. Not now.”</td><td>Frame it as a quick win for the new team, live within six weeks.</td></tr>
+    </table>
+    <div class="decide"><span class="h">Decide before the call</span><ol><li>The lowest rate you can offer for a year</li><li>Who from Meridian Pay joins a second meeting</li></ol></div>
+  </div>
+</section>
+
+<!-- 10 Bonus insights -->
+<section class="scene s10" data-scene="10">
+  <header class="bar"><span class="wordmark">Intellible</span><span class="ctx"><b>Meridian Pay</b> &nbsp;Win-back review</span><span class="step"><b>10</b>Bonus insights</span></header>
+  <div class="stage">
+    <div class="kicker">The bigger picture</div>
+    <h1 class="title">Bonus insights</h1>
+    <div class="ins">
+      <div class="ip">
+        <div class="for">For CS</div>
+        <div class="what">Why customers really leave</div>
+        <div class="hb">
+          <div class="row"><div class="top"><span>Slow settlement</span><span>31%</span></div><div class="b" style="width:100%"></div></div>
+          <div class="row"><div class="top"><span>Price on cross-border</span><span>24%</span></div><div class="b" style="width:77%"></div></div>
+          <div class="row"><div class="top"><span>Support response time</span><span>18%</span></div><div class="b" style="width:58%"></div></div>
+          <div class="row"><div class="top"><span>Onboarding took too long</span><span>12%</span></div><div class="b" style="width:39%"></div></div>
+          <div class="row"><div class="sm">Your CRM said “No budget” for most of these</div></div>
+        </div>
+      </div>
+      <div class="ip">
+        <div class="for">For product</div>
+        <div class="what">Missing features, with revenue at stake</div>
+        <div class="hb">
+          <div class="row"><div class="top"><span>Multi-currency settlement</span><span class="ember">AED 412,000</span></div><div class="sm">11 accounts</div></div>
+          <div class="row"><div class="top"><span>Recurring billing</span><span>AED 268,500</span></div><div class="sm">7 accounts</div></div>
+          <div class="row"><div class="top"><span>Arabic invoice templates</span><span>AED 133,200</span></div><div class="sm">5 accounts</div></div>
+          <div class="row"><div class="top"><span>Split payouts</span><span>AED 86,400</span></div><div class="sm">3 accounts</div></div>
+        </div>
+      </div>
+      <div class="ip">
+        <div class="for">For marketing</div>
+        <div class="what">Reasons and segments for win-back campaigns</div>
+        <div style="margin-top:18px">
+          <div class="seg"><div class="t">Lost on price</div><div class="d">Logistics and travel, 22 accounts</div></div>
+          <div class="seg"><div class="t">Left over settlement speed</div><div class="d">Clinics and retail, 14 accounts</div></div>
+          <div class="seg"><div class="t">Asked to revisit later</div><div class="d">19 accounts, each with a date</div></div>
+          <div class="seg"><div class="t">New leadership since the loss</div><div class="d">23 accounts</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 11 CRM, calls, calendar -->
+<section class="scene s11" data-scene="11">
+  <header class="bar"><span class="wordmark">Intellible</span><span class="ctx"><b>Meridian Pay</b> &nbsp;Win-back review</span><span class="step"><b>11</b>Calls and meetings</span></header>
+  <div class="stage">
+    <div class="kicker">Done for you</div>
+    <h1 class="title">Into your CRM, then onto the calendar</h1>
+    <div class="wrap">
+      <div class="sent">
+        <div class="lab">Sent to your CRM</div>
+        <div class="hd">13 accounts, briefs attached</div>
+        <div class="row"><span>Tamrah Logistics</span><span class="ok">Added</span></div>
+        <div class="row"><span>Falconridge Clinics</span><span class="ok">Added</span></div>
+        <div class="row"><span>Sandline Retail</span><span class="ok">Added</span></div>
+        <div class="row"><span>Orvex Home Services</span><span class="ok">Added</span></div>
+        <div class="row"><span>Corlune Travel</span><span class="ok">Added</span></div>
+        <div class="row"><span class="muted">8 more</span><span class="ok">Added</span></div>
+      </div>
+      <div class="calls">
+        <div class="lab">Calls</div>
+        <div class="as"><i></i>Calling as Meridian Pay</div>
+        <div class="row"><span>Tamrah Logistics</span><span class="s b">Meeting booked</span></div>
+        <div class="row"><span>Falconridge Clinics</span><span class="s b">Meeting booked</span></div>
+        <div class="row"><span>Sandline Retail</span><span class="s">Call back Tue</span></div>
+        <div class="row"><span>Orvex Home Services</span><span class="s b">Meeting booked</span></div>
+        <div class="row"><span>Corlune Travel</span><span class="s b">Meeting booked</span></div>
+        <div class="row"><span>Dunewell Foods</span><span class="s">Dialling</span></div>
+      </div>
+      <div>
+        <div class="lab">Week of 7 Dec 2026</div>
+        <div class="cal">
+          <div><div class="dh">&nbsp;<span>&nbsp;</span></div><div class="tm">10:00</div><div class="tm">11:00</div><div class="tm">12:00</div><div class="tm">13:00</div><div class="tm">14:00</div></div>
+          <div class="cl"><div class="dh">Mon<span>7</span></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div>
+            <div class="ev" style="top:62px"><b>Tamrah Logistics</b>Layla Mansour</div></div>
+          <div class="cl"><div class="dh">Tue<span>8</span></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div>
+            <div class="ev old" style="top:254px"><b>Team sync</b>Internal</div></div>
+          <div class="cl"><div class="dh">Wed<span>9</span></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div>
+            <div class="ev" style="top:158px"><b>Falconridge Clinics</b>Daniel Okafor</div></div>
+          <div class="cl"><div class="dh">Thu<span>10</span></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div>
+            <div class="ev" style="top:350px"><b>Orvex Home Services</b>Layla Mansour</div></div>
+          <div class="cl"><div class="dh">Fri<span>11</span></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div>
+            <div class="ev" style="top:62px"><b>Corlune Travel</b>Priya Nair</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 12 End card -->
+<section class="scene s12" data-scene="12">
+  <div class="end">
+    <span class="wordmark">Intellible</span>
+    <p class="line">Win back what left.</p>
+    <span class="cta">Book a strategy call</span>
+    <p class="url">intellible.io</p>
+  </div>
+</section>
+
+<script>
+  const n = new URLSearchParams(location.search).get("s") || "1";
+  document.querySelector(`.scene[data-scene="${n}"]`).classList.add("on");
+  document.fonts.ready.then(() => { window.READY = true; });
+</script>
+</body>
+</html>
