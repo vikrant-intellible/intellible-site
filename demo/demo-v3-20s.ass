@@ -1,0 +1,23 @@
+[Script Info]
+; Intellible demo v3, 20 s cut. Burned-in captions, same style as demo-v3-captioned.ass. Source: demo-v3-20s.srt.
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+; Ink box #2C2B2C (solid), text #F6F6F1. BorderStyle 3 = opaque box; Outline = padding.
+Style: Cap,Inter Tight,44,&H00F1F6F6,&H00F1F6F6,&H002C2B2C,&H002C2B2C,0,0,0,0,100,100,0,0,3,11,0,2,200,200,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.22,0:00:01.88,Cap,,0,0,0,,Intellible tells you which lost deals
+Dialogue: 0,0:00:01.92,0:00:03.99,Cap,,0,0,0,,to call this week, and why.
+Dialogue: 0,0:00:04.72,0:00:06.95,Cap,,0,0,0,,Why they left, in their own words.
+Dialogue: 0,0:00:08.32,0:00:09.65,Cap,,0,0,0,,What has changed since.
+Dialogue: 0,0:00:11.92,0:00:13.74,Cap,,0,0,0,,Every account lands in one pile,
+Dialogue: 0,0:00:13.78,0:00:14.65,Cap,,0,0,0,,with an owner.
+Dialogue: 0,0:00:15.92,0:00:17.13,Cap,,0,0,0,,Intellible.
+Dialogue: 0,0:00:17.32,0:00:19.39,Cap,,0,0,0,,Win back what left.
