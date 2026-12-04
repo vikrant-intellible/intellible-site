@@ -1,0 +1,53 @@
+---
+import { NAV, EMAIL, LINKEDIN, CALENDLY, RESOURCES } from "../data/site";
+const company = [
+  { href: "/about", label: "About" },
+  { href: "/founder", label: "Founder" },
+  { href: "/pricing", label: "Pricing" },
+  { href: "/audit", label: "The win-back audit" },
+];
+---
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="mark" href="/" aria-label="Intellible home">INTELLIBLE</a>
+        <p>Win-back intelligence for B2B teams in the UAE, KSA, the GCC and the EU. Your team makes the call. We never contact your customers.</p>
+        <p class="footer-contact">
+          <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
+          <a href={LINKEDIN} target="_blank" rel="noopener">LinkedIn</a>
+          <a href={CALENDLY} target="_blank" rel="noopener">Book a 30-minute call</a>
+        </p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <div>
+          <p class="label">Service</p>
+          <ul>{NAV.slice(0, 4).map((n) => <li><a href={n.href}>{n.label}</a></li>)}</ul>
+        </div>
+        <div>
+          <p class="label">Company</p>
+          <ul>{company.map((n) => <li><a href={n.href}>{n.label}</a></li>)}</ul>
+        </div>
+        <div>
+          <p class="label">Guides</p>
+          <ul>{RESOURCES.guides.map((n) => <li><a href={n.href}>{n.label}</a></li>)}</ul>
+        </div>
+        <div>
+          <p class="label">Comparisons</p>
+          <ul>{RESOURCES.comparisons.map((n) => <li><a href={n.href}>{n.label}</a></li>)}</ul>
+        </div>
+        <div>
+          <p class="label">Reference</p>
+          <ul>
+            <li><a href="/resources">All resources</a></li>
+            {RESOURCES.reference.slice(0, 2).map((n) => <li><a href={n.href}>{n.label}</a></li>)}
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Intellible, Dubai, United Arab Emirates. Founded by <a href="/founder">Vikrant Sharma</a>.</span>
+      <span>This site uses cookieless analytics. No tracking cookies are set.</span>
+    </div>
+  </div>
+</footer>

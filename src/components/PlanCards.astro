@@ -1,0 +1,28 @@
+---
+import { AUDIT, COMING_SOON_PLANS, CALENDLY, EMAIL } from "../data/site";
+interface Props { headingLevel?: "h2" | "h3" | "h4" }
+const { headingLevel = "h3" } = Astro.props;
+const H = headingLevel;
+const contact = `mailto:${EMAIL}?subject=`;
+---
+<div class="plans">
+  <article class="plan plan-primary">
+    <p class="tag tag-start">{AUDIT.tag}</p>
+    <H class="plan-name">{AUDIT.name}</H>
+    <p class="price">{AUDIT.price}</p>
+    <ul class="ticks">
+      {AUDIT.includes.map((i) => <li>{i}</li>)}
+    </ul>
+    <p class="credit">{AUDIT.credit}</p>
+    <div class="plan-cta"><a class="btn btn-primary" href={CALENDLY} target="_blank" rel="noopener">{AUDIT.cta}</a></div>
+  </article>
+  {COMING_SOON_PLANS.map((p) => (
+    <article class="plan">
+      <p class="tag">{p.tag}</p>
+      <H class="plan-name">{p.name}</H>
+      {p.line && <p class="desc">{p.line}</p>}
+      <div class="plan-cta"><a class="text-link" href={contact + encodeURIComponent(p.name)}>Contact us</a></div>
+    </article>
+  ))}
+</div>
+<p class="plans-note">Prices exclude VAT. We never contact your customers: your team makes every call.</p>

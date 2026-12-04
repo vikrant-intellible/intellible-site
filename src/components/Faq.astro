@@ -1,0 +1,24 @@
+---
+// Visible FAQ. Pass the same items to faqPage() for JSON-LD: `a` is the plain text, `html` (optional) the
+// visible markup, which must read word for word as `a`.
+import type { QA } from "../data/site";
+interface Props { items: QA[]; title?: string; id?: string; eyebrow?: string; intro?: string }
+const { items, title = "Questions we get asked", id = "faq", eyebrow = "FAQ", intro } = Astro.props;
+---
+<section class="block faq" id={id} aria-labelledby={`${id}-title`}>
+  <div class="container faq-grid">
+    <div class="section-head">
+      <p class="label">{eyebrow}</p>
+      <h2 id={`${id}-title`}>{title}</h2>
+      {intro && <p>{intro}</p>}
+    </div>
+    <div class="faq-list">
+      {items.map((x, i) => (
+        <details open={i === 0}>
+          <summary>{x.q}</summary>
+          {x.html ? <p set:html={x.html} /> : <p>{x.a}</p>}
+        </details>
+      ))}
+    </div>
+  </div>
+</section>
