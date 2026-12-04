@@ -266,8 +266,19 @@ def vlayout(k, im):
     canvas = Image.new("RGB", (1080, 1920), im.getpixel((8, 1070)))
     lay = VCROPS[k]
     y = lay["y0"]
-    for (x0, y0, x1, y1, s) in lay["rects"]:
-        c = im.crop((x0, y0, x1, y1)).resize((round((x1 - x0) * s), round((y1 - y0) * s)), Image.LANCZOS)
+    for r in lay["rects"]:
+        if isinstance(r, dict):  # joined column ranges, optionally from a fixed (settled) source frame
+            src = Image.open(WORK / "src" / src_name(r["T"])).convert("RGB") if "T" in r else im
+            (y0, y1), s = r["y"], r["s"]
+            parts = [src.crop((a, y0, b, y1)) for a, b in r["segs"]]
+            c = Image.new("RGB", (sum(p.width for p in parts), y1 - y0))
+            xx = 0
+            for p in parts:
+                c.paste(p, (xx, 0)); xx += p.width
+            c = c.resize((round(c.width * s), round(c.height * s)), Image.LANCZOS)
+        else:
+            x0, y0, x1, y1, s = r
+            c = im.crop((x0, y0, x1, y1)).resize((round((x1 - x0) * s), round((y1 - y0) * s)), Image.LANCZOS)
         canvas.paste(c, ((1080 - c.width) // 2, y))
         y += c.height + lay["gap"]
     return canvas
