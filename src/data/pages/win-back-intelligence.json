@@ -1,0 +1,217 @@
+{
+ "slug": "win-back-intelligence",
+ "title": "What is win-back intelligence? | Intellible",
+ "description": "Win-back intelligence finds which lost B2B accounts are worth winning back, why they left, what has changed and how to open the call. Here is how it works.",
+ "canonical": "https://www.intellible.io/win-back-intelligence",
+ "ogType": "website",
+ "ogTitle": "What is win-back intelligence? | Intellible",
+ "ogDescription": "Win-back intelligence finds which lost B2B accounts are worth winning back, why they left, what has changed and how to open the call. Here is how it works.",
+ "ogImage": "https://www.intellible.io/og.jpg",
+ "h1": "Win-back intelligence: knowing which lost accounts are worth a second call",
+ "jsonld": [
+  {
+   "@type": "WebPage",
+   "@id": "https://www.intellible.io/win-back-intelligence#page",
+   "url": "https://www.intellible.io/win-back-intelligence",
+   "name": "What is win-back intelligence? | Intellible",
+   "headline": "Win-back intelligence: knowing which lost accounts are worth a second call",
+   "description": "Win-back intelligence finds which lost B2B accounts are worth winning back, why they left, what has changed and how to open the call. Here is how it works.",
+   "inLanguage": "en-GB",
+   "datePublished": "2026-10-19",
+   "dateModified": "2026-12-01",
+   "author": {
+    "@id": "https://www.intellible.io/#org"
+   },
+   "isPartOf": {
+    "@id": "https://www.intellible.io/#site"
+   },
+   "about": {
+    "@id": "https://www.intellible.io/win-back-intelligence#term"
+   },
+   "breadcrumb": {
+    "@id": "https://www.intellible.io/win-back-intelligence#breadcrumb"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.intellible.io/#org",
+    "name": "Intellible",
+    "url": "https://www.intellible.io/"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://www.intellible.io/og.jpg",
+    "width": 1200,
+    "height": 630
+   },
+   "citation": [
+    {
+     "@type": "ScholarlyArticle",
+     "name": "How B2B Companies Can Win Back Customers They've Lost",
+     "author": "Frank V. Cespedes, León Poblete",
+     "publisher": "Harvard Business School",
+     "url": "https://www.hbs.edu/faculty/Pages/item.aspx?num=56597"
+    },
+    {
+     "@type": "ScholarlyArticle",
+     "name": "A sales process framework to regain B2B customers",
+     "author": "Annie Liu, Mark Leach, Richa Chugh",
+     "datePublished": "2015",
+     "isPartOf": "Journal of Business & Industrial Marketing",
+     "url": "https://doi.org/10.1108/jbim-02-2014-0026"
+    },
+    {
+     "@type": "ScholarlyArticle",
+     "name": "Regaining “Lost” Customers: The Predictive Power of First-Lifetime Behavior, the Reason for Defection, and the Nature of the Win-Back Offer",
+     "author": "V. Kumar, Yashoda Bhagwat, Xi (Alan) Zhang",
+     "datePublished": "2015",
+     "isPartOf": "Journal of Marketing",
+     "url": "https://journals.sagepub.com/doi/10.1509/jm.14.0107"
+    },
+    {
+     "@type": "ScholarlyArticle",
+     "name": "Recapturing Lost Customers",
+     "author": "Jacquelyn S. Thomas, Robert C. Blattberg, Edward J. Fox",
+     "datePublished": "2004",
+     "isPartOf": "Journal of Marketing Research",
+     "url": "https://www.kellogg.northwestern.edu/academics-research/research/detail/2004/recapturing-lost-customers/"
+    },
+    {
+     "@type": "Report",
+     "name": "5 Ways the Future of B2B Buying Will Rewrite the Rules of Effective Selling",
+     "publisher": "Gartner",
+     "url": "https://emt.gartnerweb.com/ngw/globalassets/en/sales-service/documents/trends/5-ways-the-future-of-b2b-buying.pdf"
+    }
+   ]
+  },
+  {
+   "@type": "DefinedTerm",
+   "@id": "https://www.intellible.io/win-back-intelligence#term",
+   "name": "Win-back intelligence",
+   "description": "Win-back intelligence is the research that tells a B2B team which lost accounts are worth winning back, why each one really left, what has changed since and how to open the call. It works account by account rather than as a campaign, and it ends with a ranked list your own team acts on.",
+   "url": "https://www.intellible.io/win-back-intelligence",
+   "inDefinedTermSet": {
+    "@type": "DefinedTermSet",
+    "@id": "https://www.intellible.io/glossary#set",
+    "name": "Intellible win-back glossary",
+    "url": "https://www.intellible.io/glossary"
+   },
+   "subjectOf": {
+    "@id": "https://www.intellible.io/win-back-intelligence#page"
+   }
+  },
+  {
+   "@type": "Service",
+   "@id": "https://www.intellible.io/#service",
+   "name": "Win-back intelligence",
+   "serviceType": "Win-back intelligence",
+   "provider": {
+    "@id": "https://www.intellible.io/#org"
+   },
+   "areaServed": [
+    {
+     "@type": "Country",
+     "name": "United Arab Emirates"
+    },
+    {
+     "@type": "Country",
+     "name": "Saudi Arabia"
+    },
+    {
+     "@type": "Place",
+     "name": "Gulf Cooperation Council (GCC)"
+    },
+    {
+     "@type": "Place",
+     "name": "European Union (EU)"
+    }
+   ],
+   "audience": {
+    "@type": "BusinessAudience",
+    "name": "B2B teams in sales, revenue, customer success, marketing and growth"
+   },
+   "description": "Intellible is a win-back intelligence service for B2B teams. We find which lost accounts are worth winning back, why they left, what's changed and how to open the call. Your team makes the call. We never contact your customers."
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://www.intellible.io/win-back-intelligence#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.intellible.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Win-back intelligence",
+     "item": "https://www.intellible.io/win-back-intelligence"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.intellible.io/win-back-intelligence#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is win-back intelligence?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Win-back intelligence is the research that tells a B2B team which lost accounts are worth winning back, why each one really left, what has changed since and how to open the call. Intellible provides it as a service: your team makes the call, and we never contact your customers."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How is win-back intelligence different from churn prevention?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Churn prevention works while the customer is still with you, spotting risk early and keeping them. Customer success platforms predict churn and work to prevent it, and their work stops once the customer has gone. Win-back intelligence starts there, with the accounts you have already lost, and asks which of them are worth a second call and why now."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is win-back intelligence the same as a win-back email campaign?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A campaign sends one message to the whole list. Win-back intelligence works out, account by account, who is worth a conversation at all. A campaign is a flyer through every door; this tells you which door to knock on and what they will say."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which lost accounts are worth winning back?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The ones where the reason for leaving has expired and something has changed since. The person who pushed to drop you has left, the missing feature has shipped or the budget has reset, and the company is hiring, raising money or expanding. Live customers, accounts you chose to stop working with and damaged relationships stay off the list. Everything else is weighed on real and recent evidence."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why would a customer who left come back?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Most accounts leave for a reason that does not last. The person who pushed to drop you leaves, the missing feature ships, the budget resets. When that reason expires, they already know you, which makes them a warmer conversation than any stranger. Sometimes the relationship is damaged, and when it is, we tell you to leave it alone."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Intellible contact our customers?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No, your team makes the call. We never contact your customers, and nothing goes out from us. What we hand over is a ranked list that says who to call, why now and how to open, along with the objections the decision makers are likely to raise and the answers worth giving."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What data is needed to start?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A read-only export of the accounts you have lost, in whatever state it is in (half-empty notes included). Send it over and we do the rest. Notes are only one source, so thin records are not a problem: we check them against each account's public signals since it left. Your data is used only for your work."
+     }
+    }
+   ]
+  }
+ ],
+ "faqCount": 7,
+ "bodyHtml": "<nav aria-label=\"Breadcrumb\" class=\"crumbs\"><a href=\"/\">Home</a><span aria-hidden=\"true\">/</span><span aria-current=\"page\">Win-back intelligence</span></nav>\n<header class=\"q-head\">\n<h1 class=\"q-title\">Win-back intelligence: knowing which lost accounts are worth a second call</h1>\n<p class=\"q-answer\">Win-back intelligence is the research that tells a B2B team which lost accounts are worth winning back, why each one really left, what has changed since and how to open the call. It works account by account rather than as a campaign, and it ends with a ranked list your own team acts on.</p>\n<p class=\"q-lede\">Win-back intelligence is the term Intellible uses for this work, and this page is where we define it. We provide it as a service for B2B teams: your team makes the call, and we never contact your customers.</p>\n<p class=\"q-byline\">Published <time datetime=\"2026-10-19\">19 October 2026</time> and last updated <time datetime=\"2026-11-16\">16 November 2026</time>.</p>\n</header>\n<div class=\"q-body\">\n<section class=\"q-sec\">\n<h2>What win-back intelligence means</h2>\n<p>Win-back intelligence is the work of deciding, with evidence, which former customers deserve a second conversation. For every lost account it answers four questions: is this account worth winning back, why did it really leave, what has changed since, and how should the call open?</p>\n<p>It covers churned accounts, companies that once paid you and have since left, and closed-lost deals, prospects who went quiet or chose someone else.</p>\n<p>It is for heads, VPs and directors of sales, revenue, customer success, marketing and growth at SMB to mid-market B2B companies. Our focus is B2B companies with recurring revenue and about 50 to 500 staff: B2B SaaS, payroll and EOR, contract logistics, B2B marketplaces, retainer agencies and managed services across the UAE, KSA, the GCC and the EU.</p>\n<p>For the other terms we use, see the <a href=\"/glossary\">win-back glossary</a>.</p>\n</section>\n<section class=\"q-sec\">\n<h2>Why lost accounts deserve a second look</h2>\n<p>The customers you lost already know you. They have met your team, used what you sell and seen what it does well, which makes them a warmer conversation than any stranger.</p>\n<p>Many reasons for leaving do not last. The person who pushed to drop you leaves, the missing feature ships, the budget resets. When that reason expires, the account may well be worth a call again.</p>\n<p>Most companies can tell you how many customers left last quarter, but very few can tell you which of them would come back. The answers are usually already there, spread across the CRM, billing, the support inbox and usage data.</p>\n<p>Writing for Harvard Business School, <a href=\"https://www.hbs.edu/faculty/Pages/item.aspx?num=56597\" rel=\"noopener\" target=\"_blank\">Cespedes and Poblete</a> argue that winning back a lost B2B customer calls for a different approach from winning a new one. A sales framework from <a href=\"https://doi.org/10.1108/jbim-02-2014-0026\" rel=\"noopener\" target=\"_blank\">Liu, Leach and Chugh</a> sets out a dedicated process for regaining B2B customers, starting with sorting who was lost and assessing why they left.</p>\n<p>The case for going back is well evidenced. Studying eight years of data at a US telecoms company, <a href=\"https://journals.sagepub.com/doi/10.1509/jm.14.0107\" rel=\"noopener\" target=\"_blank\">Kumar, Bhagwat and Zhang</a> concluded that \"lost customers, if won back, can be profitable to a company and that so-called win-back initiatives are worth the time and effort\", as <a href=\"https://phys.org/news/2015-07-att-lost-customers.html\" rel=\"noopener\" target=\"_blank\">reported by the American Marketing Association</a>. The reason a customer left predicted both whether they came back and how long they stayed, according to <a href=\"https://csl.wpcarey.asu.edu/what-you-need-know-about-customer-win-back\" rel=\"noopener\" target=\"_blank\">the authors' own summary</a>.</p>\n<p>In the Journal of Marketing Research, <a href=\"https://www.kellogg.northwestern.edu/academics-research/research/detail/2004/recapturing-lost-customers/\" rel=\"noopener\" target=\"_blank\">Thomas, Blattberg and Fox</a> argue that winback should sit alongside retention as part of managing customer relationships. And the first conversation has to land: <a href=\"https://emt.gartnerweb.com/ngw/globalassets/en/sales-service/documents/trends/5-ways-the-future-of-b2b-buying.pdf\" rel=\"noopener\" target=\"_blank\">Gartner</a> found that B2B buyers spend just 17% of the purchase journey meeting potential suppliers, roughly 5% for any one supplier.</p>\n</section>\n<section class=\"q-sec\">\n<h2>What win-back intelligence is not</h2>\n<p>Plenty of useful work sits close to win-back intelligence, but none of it answers the four questions above on its own.</p>\n<div class=\"q-table-wrap\"><table class=\"q-table cmp\">\n<thead><tr><th scope=\"col\">Alternative</th><th scope=\"col\">What it does</th><th scope=\"col\">Where win-back intelligence differs</th></tr></thead>\n<tbody>\n<tr><th data-label=\"Alternative\" scope=\"row\"><a href=\"/win-back-research-in-house\">CRM churn reports and dashboards</a></th><td data-label=\"What it does\">Count who left and show the dropdown reason</td><td data-label=\"Where win-back intelligence differs\">A list is not the work. Each account still needs checking: who they are today, why they really left, whether the reason has expired and who should take the call.</td></tr>\n<tr><th data-label=\"Alternative\" scope=\"row\"><a href=\"/win-back-vs-churn-prevention\">Customer success platforms</a></th><td data-label=\"What it does\">Predict churn and work to prevent it</td><td data-label=\"Where win-back intelligence differs\">Their work stops once the customer has gone, which is exactly where win-back intelligence starts.</td></tr>\n<tr><th data-label=\"Alternative\" scope=\"row\"><a href=\"/win-back-intelligence-vs-churn-prediction\">Churn prediction models</a></th><td data-label=\"What it does\">Score which current customers are at risk of leaving</td><td data-label=\"Where win-back intelligence differs\">A risk score is about live accounts. Once a customer has gone, the question becomes whether it is worth winning back, why it really left and how to open the call.</td></tr>\n<tr><th data-label=\"Alternative\" scope=\"row\"><a href=\"/win-back-campaign-vs-account-by-account\">Win-back email campaigns</a></th><td data-label=\"What it does\">Send one message to the whole list</td><td data-label=\"Where win-back intelligence differs\">Works out, account by account, who is worth a conversation at all.</td></tr>\n<tr><th data-label=\"Alternative\" scope=\"row\"><a href=\"/win-back-intelligence-vs-intent-data\">Intent and signal data</a></th><td data-label=\"What it does\">Flag that something changed at a company</td><td data-label=\"Where win-back intelligence differs\">A signal says something happened. It does not say whether the original reason has expired or how to open the call.</td></tr>\n<tr><th data-label=\"Alternative\" scope=\"row\"><a href=\"/win-back-intelligence-vs-outsourced-calling\">Win-back agencies and outsourced sales teams</a></th><td data-label=\"What it does\">Contact your former customers for you</td><td data-label=\"Where win-back intelligence differs\">Intellible never contacts your customers, because your team makes the call.</td></tr>\n<tr><th data-label=\"Alternative\" scope=\"row\"><a href=\"/win-back-research-in-house\">Doing nothing</a></th><td data-label=\"What it does\">Churned accounts sit in the CRM and nobody looks at them again</td><td data-label=\"Where win-back intelligence differs\">If nobody owns lost accounts, nobody calls them.</td></tr>\n</tbody>\n</table></div>\n</section>\n<section class=\"q-sec\">\n<h2>How it works, in six steps</h2>\n<h3>Segment</h3>\n<p>First we sort who can be contacted from who cannot, so a customer you terminated or one still paying you never ends up on the list. Blacklisted accounts, payment-suspended accounts, live customers and anyone else you name come off before any work starts.</p>\n<h3>Resolve</h3>\n<p>Companies rename, merge and get acquired, so we check who each one is today before anyone picks up the phone.</p>\n<h3>Understand</h3>\n<p>We read what they said when they left and check it against how they actually used what you sell, because the two often tell different stories.</p>\n<h3>Research</h3>\n<p>Then we look at what they are doing now, like hiring, raising money or opening a new office. We only put an account forward when there is real and recent proof it is worth a call.</p>\n<h3>Rehearse</h3>\n<p>Before anyone calls, the pitch is tested against the people who will actually decide.</p>\n<h3>Prioritise</h3>\n<p>What comes out is a ranked list of who to call this week, why now and what to open with.</p>\n</section>\n<section class=\"q-sec\">\n<h2>The rehearsal: the meeting before the meeting</h2>\n<p>We start with everything the account has already told you, from exit emails and support tickets to usage logs and the notes from the last call.</p>\n<p>From that, we build the people who will decide: a CFO who watches the cost, an ops lead who remembers the rollout and the person who used it every day, each one modelled on how they actually think.</p>\n<p>Then we hand them your pitch and let them push back, one objection at a time, until every concern has an answer worth saying out loud. When your rep finally calls, the hard questions have already been asked and answered.</p>\n<p>Most churn reports tell you who left; win-back intelligence tells you how the conversation will go.</p>\n</section>\n<section class=\"q-sec\">\n<h2>What the output looks like</h2>\n<p>The result is a ranked list your sales team can use on Monday morning. For each account it gives the reason it left, whether that reason still holds, what has changed, why now, who to contact and how to open the call.</p>\n<p class=\"q-caption\"><strong>Sample rows, for illustration.</strong> These are made-up accounts, not clients.</p>\n<div class=\"q-table-wrap\"><table class=\"q-table sample\">\n<thead><tr><th scope=\"col\">Rank</th><th scope=\"col\">Company</th><th scope=\"col\">Why they left</th><th scope=\"col\">Why now</th><th scope=\"col\">Priority</th></tr></thead>\n<tbody>\n<tr><td data-label=\"Rank\">01</td><td data-label=\"Company\">Harbor Logistics FZE</td><td data-label=\"Why they left\">No invoicing API</td><td data-label=\"Why now\">The API shipped and they are hiring finance roles</td><td data-label=\"Priority\"><span class=\"pri hot\">Hot</span></td></tr>\n<tr><td data-label=\"Rank\">02</td><td data-label=\"Company\">Palm Row Clinics (acquired by a larger group)</td><td data-label=\"Why they left\">Onboarding stalled</td><td data-label=\"Why now\">New owner with a bigger budget</td><td data-label=\"Priority\"><span class=\"pri hot\">Hot</span></td></tr>\n<tr><td data-label=\"Rank\">03</td><td data-label=\"Company\">Saffron Lane Cafés</td><td data-label=\"Why they left\">Said price but never used it</td><td data-label=\"Why now\">A smaller plan now fits them</td><td data-label=\"Priority\"><span class=\"pri\">Warm</span></td></tr>\n<tr><td data-label=\"Rank\">04</td><td data-label=\"Company\">Qasr Interiors</td><td data-label=\"Why they left\">Went to a competitor</td><td data-label=\"Why now\">That competitor just raised prices</td><td data-label=\"Priority\"><span class=\"pri\">Warm</span></td></tr>\n</tbody>\n</table></div>\n<h3>One account, start to finish</h3>\n<p class=\"q-caption\"><strong>Sample account file, for illustration.</strong> Harbor Logistics FZE is a made-up account, not a client.</p>\n<div class=\"q-table-wrap\"><table class=\"q-table file\">\n<thead><tr><th scope=\"col\">Field</th><th scope=\"col\">Finding</th></tr></thead>\n<tbody>\n<tr><th data-label=\"Field\" scope=\"row\">Can we contact them</th><td data-label=\"Finding\">Yes</td></tr>\n<tr><th data-label=\"Field\" scope=\"row\">Who they are today</th><td data-label=\"Finding\">Still trading after a rename</td></tr>\n<tr><th data-label=\"Field\" scope=\"row\">Why they left</th><td data-label=\"Finding\">No invoicing API</td></tr>\n<tr><th data-label=\"Field\" scope=\"row\">What changed</th><td data-label=\"Finding\">Hiring three finance roles and opened a second branch</td></tr>\n<tr><th data-label=\"Field\" scope=\"row\">Rehearsal</th><td data-label=\"Finding\">Three objections raised and answered</td></tr>\n<tr><th data-label=\"Field\" scope=\"row\">Priority</th><td data-label=\"Finding\">Hot</td></tr>\n</tbody>\n</table></div>\n<p>Harbor Logistics FZE left over a missing invoicing API that has since shipped, and its new finance hires and second branch make the timing right, which put it at the top of the list.</p>\n</section>\n<section class=\"q-sec\">\n<h2>What each leader gets from it</h2>\n<ul>\n<li><strong>Heads, VPs and directors of sales:</strong> a short list of former customers worth calling this week, each with a reason to call now and an opening line. Reps go in with the likely objections already answered.</li>\n<li><strong>Revenue leaders:</strong> a view of the lost revenue that is within reach, account by account, with the evidence behind every name.</li>\n<li><strong>Customer success leaders:</strong> the real reason each account left, checked against how it used what you sell. It shows which gaps have since closed and which still need work before anyone calls.</li>\n<li><strong>Marketing leaders:</strong> plain evidence of why customers left and what has changed since, which sharpens the message for these accounts and for the wider market.</li>\n<li><strong>Growth leaders:</strong> pipeline from companies that already know you, with signals such as hiring, funding and expansion showing where effort is most likely to pay off.</li>\n</ul>\n</section>\n<section class=\"q-sec\">\n<h2>What win-back intelligence should never do</h2>\n<ul>\n<li><strong>Pitch someone who still pays you,</strong> or anyone you have chosen to stop working with. Live customers and excluded accounts are kept off the list from the start.</li>\n<li><strong>Invent a reason</strong> where the evidence is missing. If a reason cannot be backed by what the account said or did, the answer is \"we do not know\".</li>\n<li><strong>Contact your customers</strong> on your behalf. Your team makes the call, and nothing goes out from us.</li>\n<li><strong>Push an account</strong> where the relationship is damaged. Sometimes the right advice is to leave it alone, and we say so.</li>\n</ul>\n</section>\n<section class=\"q-sec\">\n<h2>When it makes sense, and when it does not</h2>\n<p>It makes sense when you have enough lost accounts that guessing has become expensive, and nobody on the team has the hours to research each one properly.</p>\n<p>It does not make sense if you have lost twelve customers and remember exactly why each one walked. Call them this afternoon, because you will not need us for that. It is also not for anyone hoping to send the same win-back email to everyone.</p>\n</section>\n<section class=\"q-sec\">\n<h2>How to start</h2>\n<p>The quickest way to see what your lost accounts are worth is <a href=\"/audit\">the lost accounts audit</a>: five questions, one churned list and about ten minutes. If you get stuck on three or more, the list is worth a proper look.</p>\n<p>From there, <a href=\"https://calendly.com/vikrant-intellible/30min\" rel=\"noopener\" target=\"_blank\">book a call to talk scope</a>.</p>\n</section>\n</div>\n<section aria-labelledby=\"faq-title\" class=\"q-faq\">\n<h2 class=\"q-faq-title\" id=\"faq-title\">Frequently asked questions</h2>\n<div class=\"faq-panel\">\n<details class=\"qa\"><summary>What is win-back intelligence?</summary><p>Win-back intelligence is the research that tells a B2B team which lost accounts are worth winning back, why each one really left, what has changed since and how to open the call. Intellible provides it as a service: your team makes the call, and we never contact your customers.</p></details>\n<details class=\"qa\"><summary>How is win-back intelligence different from churn prevention?</summary><p>Churn prevention works while the customer is still with you, spotting risk early and keeping them. Customer success platforms predict churn and work to prevent it, and their work stops once the customer has gone. Win-back intelligence starts there, with the accounts you have already lost, and asks which of them are worth a second call and why now.</p></details>\n<details class=\"qa\"><summary>Is win-back intelligence the same as a win-back email campaign?</summary><p>A campaign sends one message to the whole list. Win-back intelligence works out, account by account, who is worth a conversation at all. A campaign is a flyer through every door; this tells you which door to knock on and what they will say.</p></details>\n<details class=\"qa\"><summary>Which lost accounts are worth winning back?</summary><p>The ones where the reason for leaving has expired and something has changed since. The person who pushed to drop you has left, the missing feature has shipped or the budget has reset, and the company is hiring, raising money or expanding. Live customers, accounts you chose to stop working with and damaged relationships stay off the list. Everything else is weighed on real and recent evidence.</p></details>\n<details class=\"qa\"><summary>Why would a customer who left come back?</summary><p>Most accounts leave for a reason that does not last. The person who pushed to drop you leaves, the missing feature ships, the budget resets. When that reason expires, they already know you, which makes them a warmer conversation than any stranger. Sometimes the relationship is damaged, and when it is, we tell you to leave it alone.</p></details>\n<details class=\"qa\"><summary>Does Intellible contact our customers?</summary><p>No, your team makes the call. We never contact your customers, and nothing goes out from us. What we hand over is a ranked list that says who to call, why now and how to open, along with the objections the decision makers are likely to raise and the answers worth giving.</p></details>\n<details class=\"qa\"><summary>What data is needed to start?</summary><p>A read-only export of the accounts you have lost, in whatever state it is in (half-empty notes included). Send it over and we do the rest. Notes are only one source, so thin records are not a problem: we check them against each account's public signals since it left. Your data is used only for your work.</p></details>\n</div>\n</section>"
+}

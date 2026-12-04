@@ -1,0 +1,33 @@
+---
+import { NAV, CALENDLY } from "../data/site";
+---
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="mark" href="/" aria-label="Intellible home">INTELLIBLE</a>
+    <nav class="main-nav" aria-label="Main">
+      <ul>
+        {NAV.map((n) => <li><a href={n.href}>{n.label}</a></li>)}
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-primary btn-sm" href={CALENDLY} target="_blank" rel="noopener">Book a call</a>
+      <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu">
+        <span class="sr-only">Menu</span>
+        <span class="bars" aria-hidden="true"><i></i><i></i></span>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Main" hidden>
+    <ul class="container">
+      {NAV.map((n) => <li><a href={n.href}>{n.label}</a></li>)}
+    </ul>
+  </nav>
+</header>
+<script is:inline>
+(function(){var b=document.getElementById("menu-btn"),m=document.getElementById("mobile-menu");if(!b||!m)return;
+function set(o){b.setAttribute("aria-expanded",o?"true":"false");m.hidden=!o;document.documentElement.classList.toggle("menu-open",o)}
+b.addEventListener("click",function(){set(m.hidden)});
+m.addEventListener("click",function(e){if(e.target.closest("a"))set(false)});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!m.hidden){set(false);b.focus()}});
+window.matchMedia("(min-width: 1101px)").addEventListener("change",function(e){if(e.matches)set(false)});})();
+</script>

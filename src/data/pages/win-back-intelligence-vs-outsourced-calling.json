@@ -1,0 +1,163 @@
+{
+ "slug": "win-back-intelligence-vs-outsourced-calling",
+ "title": "Should you outsource win-back calls? | Intellible",
+ "description": "Agencies and outsourced sales teams add calling capacity. With former customers, the call lands best from your own team. Here is where the real work sits.",
+ "canonical": "https://www.intellible.io/win-back-intelligence-vs-outsourced-calling",
+ "ogType": "article",
+ "ogTitle": "Should you outsource win-back calls? | Intellible",
+ "ogDescription": "Agencies and outsourced sales teams add calling capacity. With former customers, the call lands best from your own team. Here is where the real work sits.",
+ "ogImage": "https://www.intellible.io/og.jpg",
+ "h1": "Should we outsource win-back calls to an agency?",
+ "jsonld": [
+  {
+   "@type": "WebPage",
+   "@id": "https://www.intellible.io/win-back-intelligence-vs-outsourced-calling#page",
+   "url": "https://www.intellible.io/win-back-intelligence-vs-outsourced-calling",
+   "name": "Should we outsource win-back calls to an agency?",
+   "description": "Agencies and outsourced sales teams add calling capacity. With former customers, the call lands best from your own team. Here is where the real work sits.",
+   "inLanguage": "en-GB",
+   "datePublished": "2026-11-10",
+   "dateModified": "2026-12-01",
+   "isPartOf": {
+    "@id": "https://www.intellible.io/#site"
+   },
+   "about": {
+    "@id": "https://www.intellible.io/#service"
+   },
+   "mentions": {
+    "@id": "https://www.intellible.io/win-back-intelligence#term"
+   },
+   "breadcrumb": {
+    "@id": "https://www.intellible.io/win-back-intelligence-vs-outsourced-calling#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://www.intellible.io/win-back-intelligence-vs-outsourced-calling#faq"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.intellible.io/#org",
+    "name": "Intellible",
+    "url": "https://www.intellible.io/"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://www.intellible.io/og.jpg",
+    "width": 1200,
+    "height": 630
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://www.intellible.io/win-back-intelligence-vs-outsourced-calling#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.intellible.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Win-back intelligence vs outsourced calling",
+     "item": "https://www.intellible.io/win-back-intelligence-vs-outsourced-calling"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.intellible.io/win-back-intelligence-vs-outsourced-calling#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Does Intellible make the calls?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No, your team makes the call. We never contact your customers, and nothing goes out from us. We tell you who to call, why now and how to open."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who should make the win-back call?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Usually whoever the account is most likely to take a call from, which is not always the original account owner. For each account we name who to contact and how to open the call."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can we give the ranked list to an outsourced team?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The list is yours, so the choice is yours. Most of its value sits in the history behind each name, which is why the call tends to land best from someone the account already knows."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What if our team has no time to make the calls?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "That is usually a sign the list has not been ranked. A ranked list is short: the accounts worth calling this week, each with a reason to call now, an opening line and answers to the likely objections. That fits around existing work."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "@id": "https://www.intellible.io/win-back-intelligence-vs-outsourced-calling#article",
+   "headline": "Should we outsource win-back calls to an agency?",
+   "description": "Agencies and outsourced sales teams add calling capacity. With former customers, the call lands best from your own team. Here is where the real work sits.",
+   "inLanguage": "en-GB",
+   "datePublished": "2026-11-10",
+   "dateModified": "2026-12-01",
+   "author": {
+    "@id": "https://www.intellible.io/#founder"
+   },
+   "publisher": {
+    "@id": "https://www.intellible.io/#org"
+   },
+   "mainEntityOfPage": {
+    "@id": "https://www.intellible.io/win-back-intelligence-vs-outsourced-calling#page"
+   },
+   "image": "https://www.intellible.io/og.jpg",
+   "isPartOf": {
+    "@id": "https://www.intellible.io/#site"
+   },
+   "citation": [
+    {
+     "@type": "ScholarlyArticle",
+     "name": "Regaining “Lost” Customers: The Predictive Power of First-Lifetime Behavior, the Reason for Defection, and the Nature of the Win-Back Offer",
+     "author": "V. Kumar, Yashoda Bhagwat, Xi (Alan) Zhang",
+     "datePublished": "2015",
+     "isPartOf": "Journal of Marketing",
+     "url": "https://journals.sagepub.com/doi/10.1509/jm.14.0107"
+    },
+    {
+     "@type": "Report",
+     "name": "5 Ways the Future of B2B Buying Will Rewrite the Rules of Effective Selling",
+     "publisher": "Gartner",
+     "url": "https://emt.gartnerweb.com/ngw/globalassets/en/sales-service/documents/trends/5-ways-the-future-of-b2b-buying.pdf"
+    },
+    {
+     "@type": "ScholarlyArticle",
+     "name": "How B2B Companies Can Win Back Customers They've Lost",
+     "author": "Frank V. Cespedes, León Poblete",
+     "publisher": "Harvard Business School",
+     "url": "https://www.hbs.edu/faculty/Pages/item.aspx?num=56597"
+    }
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://www.intellible.io/#founder",
+   "name": "Vikrant Sharma",
+   "jobTitle": "Founder",
+   "url": "https://www.intellible.io/founder",
+   "sameAs": [
+    "https://www.linkedin.com/in/vikrantsharma10/"
+   ]
+  }
+ ],
+ "faqCount": 4,
+ "bodyHtml": "<nav aria-label=\"Breadcrumb\" class=\"crumbs\"><a href=\"/\">Home</a><span aria-hidden=\"true\">/</span><span aria-current=\"page\">Win-back intelligence vs outsourced calling</span></nav>\n<header class=\"q-head\">\n<span class=\"eyebrow\">Questions we get asked</span>\n<h1 class=\"q-title\">Should we outsource win-back calls to an agency?</h1>\n<p class=\"q-answer\">For the accounts that matter most, usually not. Your former customers remember your people, and a win-back call lands best from someone they trust. An agency adds calling capacity, but the hard part comes before the call: who to call, why now and how to open. Win-back intelligence does that research and leaves the call with you.</p>\n<p class=\"q-byline\">By <a href=\"/founder\">Vikrant Sharma, founder</a>. Published <time datetime=\"2026-11-10\">10 November 2026</time>. Updated <time datetime=\"2026-12-01\">1 December 2026</time>.</p>\n</header>\n<div class=\"q-body\">\n<section class=\"q-sec\">\n<h2>What agencies and outsourced sales teams do well</h2>\n<p>Win-back agencies and outsourced sales teams sell capacity. They bring trained callers, a script, a calling routine and someone to manage it, and they can start quickly. For cold outreach, or for a long list of small and similar accounts, that capacity can be worth paying for. You will also see them described as outsourced sales development reps, or SDRs.</p>\n<p>Some go further and offer to run the whole effort for you. They take your list of former customers, call through it and pass back any account that wants to talk.</p>\n<p>That is a fair offer when the person on the other end is a stranger. A former customer is a different call.</p>\n</section>\n<section class=\"q-sec\">\n<h2>Why a former customer is a different call</h2>\n<p>A lost account already knows you. It remembers who sold to it, who ran the rollout and what went wrong. The opening question on any win-back call is some version of \"why would it be different this time?\", and the answer has to come from someone who can speak for the business.</p>\n<p>That is hard to do on behalf of someone else. An outside caller can read the notes, but cannot say \"we got that wrong, and here is what we changed\" with the same weight as a person from your team. The account can tell the difference.</p>\n<p>Who makes the call matters too. The right person is whoever the account is most likely to take a call from. Sometimes that is the original account owner, sometimes a senior leader, sometimes someone new who carries none of the history. It is rarely a name the account has never heard.</p>\n</section>\n<section class=\"q-sec\">\n<h2>What you hand over when someone else makes the call</h2>\n<p>When you outsource win-back calls, you hand over more than a list of phone numbers.</p>\n<ul>\n<li><strong>The relationship:</strong> for the length of the call, someone outside your business speaks for you to people who once paid you.</li>\n<li><strong>The judgement on who to call:</strong> a team paid to make calls tends to make them. The accounts that should be left alone, such as the ones that left after a dispute, need someone willing to say no.</li>\n<li><strong>What is learned:</strong> the real reason an account left, and how it reacted to the call, is some of the most useful evidence you will get. It belongs with your team, in your CRM, rather than in someone else's call notes.</li>\n<li><strong>Your customer data:</strong> a full list of former customers, with contacts and history, leaves your business and sits with another company.</li>\n</ul>\n<p>Agencies can do good work. The point is that a badly handled call costs more with a former customer than with a stranger, and the cost falls on you.</p>\n</section>\n<section class=\"q-sec\">\n<h2>Where the real work sits: before the call</h2>\n<p>Most win-back efforts stall long before anyone picks up the phone. The hard part is deciding which lost accounts are worth a call at all, and that is research.</p>\n<p>For each account it means checking whether you can contact them, who they are today after any rename or acquisition, why they really left, whether that reason has expired and who should take the call. Then the pitch is tested against the people who will decide, such as the finance lead who watches the cost and the person who used what you sell every day, until each likely objection has an answer.</p>\n<p>Outsourcing the calls leaves this work undone. The caller ends up working from the same unranked list you had, at a faster pace.</p>\n<p>Win-back intelligence does the research and hands the call back to you. What comes out is a short, ranked list your team can use on Monday morning.</p>\n</section>\n<section class=\"q-sec\">\n<h2>When outsourcing makes sense, and when to keep the call</h2>\n<p>Outsourcing can make sense for a long tail of small, similar accounts, where each one is worth little on its own and a script covers most of what needs saying.</p>\n<p>Keep the call with your team when each lost account is worth real money, the reasons for leaving vary and a badly timed call could close the door for good. That describes most B2B accounts worth winning back.</p>\n<p>If your team is short of time, the answer is usually a shorter list. A ranked list of the accounts worth calling this week, each with an opening line and the likely objections answered, fits around existing work. If nobody owns lost accounts, nobody calls them, so name an owner either way. If you are weighing whether to run the research yourselves, read <a href=\"/win-back-research-in-house\">whether win-back research can be done in-house</a>.</p>\n<p>Intellible is a <a href=\"/win-back-intelligence\">win-back intelligence</a> service for B2B teams. We work through your lost accounts and hand back a ranked list of the ones worth winning back, each with the reason it left, what has changed, why now, who to contact and how to open the call. Your team makes the call. We never contact your customers.</p>\n</section>\n<section class=\"q-sec\" id=\"research\">\n<h2>What the research says</h2>\n<p>Former customers come back to a relationship, not a script. In <a href=\"https://csl.wpcarey.asu.edu/what-you-need-know-about-customer-win-back\" rel=\"noopener\" target=\"_blank\">the authors' own summary</a>, customers who had recommended the company while they were with it were more likely to return. That goodwill sits with the people they dealt with.</p>\n<p>The conversation also has to count. <a href=\"https://emt.gartnerweb.com/ngw/globalassets/en/sales-service/documents/trends/5-ways-the-future-of-b2b-buying.pdf\" rel=\"noopener\" target=\"_blank\">Gartner</a> found that B2B buyers spend just 17% of the purchase journey meeting potential suppliers, roughly 5% for any one supplier. A former customer who takes the call will give it a few minutes, not an afternoon.</p>\n<p>And it is a different sale. Writing for Harvard Business School, <a href=\"https://www.hbs.edu/faculty/Pages/item.aspx?num=56597\" rel=\"noopener\" target=\"_blank\">Cespedes and Poblete</a> argue that reacquiring a lost B2B customer calls for a different approach from winning a new one, which is hard to hand to a team that has never met the account.</p>\n</section>\n</div>\n<section aria-labelledby=\"faq-title\" class=\"q-faq\">\n<h2 class=\"q-faq-title\" id=\"faq-title\">Questions on this topic</h2>\n<div class=\"faq-panel\">\n<details class=\"qa\"><summary>Does Intellible make the calls?</summary><p>No, your team makes the call. We never contact your customers, and nothing goes out from us. We tell you who to call, why now and how to open.</p></details>\n<details class=\"qa\"><summary>Who should make the win-back call?</summary><p>Usually whoever the account is most likely to take a call from, which is not always the original account owner. For each account we name who to contact and how to open the call.</p></details>\n<details class=\"qa\"><summary>Can we give the ranked list to an outsourced team?</summary><p>The list is yours, so the choice is yours. Most of its value sits in the history behind each name, which is why the call tends to land best from someone the account already knows.</p></details>\n<details class=\"qa\"><summary>What if our team has no time to make the calls?</summary><p>That is usually a sign the list has not been ranked. A ranked list is short: the accounts worth calling this week, each with a reason to call now, an opening line and answers to the likely objections. That fits around existing work.</p></details>\n</div>\n</section>\n<nav aria-label=\"Related questions\" class=\"q-related\">\n<span class=\"eyebrow\">Related questions</span>\n<ul>\n<li><a href=\"/how-to-win-back-lost-b2b-customers\">How to win back lost B2B customers</a></li>\n<li><a href=\"/win-back-research-in-house\">Can we do win-back research in-house?</a></li>\n<li><a href=\"/win-back-campaign-vs-account-by-account\">Is a win-back email campaign enough?</a></li>\n<li><a href=\"/win-back-intelligence-europe\">Win-back intelligence for B2B teams in the EU</a></li>\n</ul>\n</nav>"
+}

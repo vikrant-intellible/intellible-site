@@ -1,0 +1,87 @@
+{
+ "slug": "about",
+ "title": "About Intellible | Intellible",
+ "description": "Intellible is a win-back intelligence service for B2B teams, founded in August 2026 by Vikrant Sharma. Key facts, how it works and who it is for.",
+ "canonical": "https://www.intellible.io/about",
+ "ogType": "website",
+ "ogTitle": "About Intellible | Intellible",
+ "ogDescription": "Intellible is a win-back intelligence service for B2B teams, founded in August 2026 by Vikrant Sharma. Key facts, how it works and who it is for.",
+ "ogImage": "https://www.intellible.io/og.jpg",
+ "h1": "About Intellible",
+ "jsonld": [
+  {
+   "@type": "AboutPage",
+   "@id": "https://www.intellible.io/about#page",
+   "url": "https://www.intellible.io/about",
+   "name": "About Intellible",
+   "description": "Intellible is a win-back intelligence service for B2B teams, founded in August 2026 by Vikrant Sharma. Key facts, how it works and who it is for.",
+   "inLanguage": "en-GB",
+   "isPartOf": {
+    "@id": "https://www.intellible.io/#site"
+   },
+   "about": {
+    "@id": "https://www.intellible.io/#org"
+   },
+   "mainEntity": {
+    "@id": "https://www.intellible.io/#org"
+   },
+   "breadcrumb": {
+    "@id": "https://www.intellible.io/about#breadcrumb"
+   },
+   "publisher": {
+    "@id": "https://www.intellible.io/#org"
+   },
+   "datePublished": "2026-11-16",
+   "dateModified": "2026-11-16",
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://www.intellible.io/og.jpg",
+    "width": 1200,
+    "height": 630
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://www.intellible.io/about#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.intellible.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "About",
+     "item": "https://www.intellible.io/about"
+    }
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://www.intellible.io/#founder",
+   "name": "Vikrant Sharma",
+   "jobTitle": "Founder",
+   "url": "https://www.intellible.io/founder",
+   "worksFor": {
+    "@id": "https://www.intellible.io/#org"
+   },
+   "sameAs": [
+    "https://www.linkedin.com/in/vikrantsharma10/"
+   ],
+   "description": "Founder of Intellible. 9 years in operations and customer experience across MENA and India at Zomato, Uber Eats, Careem and CloudKitchens. Built an XGBoost churn model himself. Lean Six Sigma Green Belt."
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://www.intellible.io/#site",
+   "url": "https://www.intellible.io/",
+   "name": "Intellible",
+   "publisher": {
+    "@id": "https://www.intellible.io/#org"
+   }
+  }
+ ],
+ "faqCount": 0,
+ "bodyHtml": "<nav aria-label=\"Breadcrumb\" class=\"crumbs\"><a href=\"/\">Home</a><span aria-hidden=\"true\">/</span><span aria-current=\"page\">About</span></nav>\n<header class=\"q-head\">\n<span class=\"eyebrow\">About</span>\n<h1 class=\"q-title\">About Intellible</h1>\n<p class=\"q-answer\">Intellible is a win-back intelligence service for B2B teams. We find which churned accounts are worth winning back, why they left, what has changed since and how to open the call. Your team makes the call. We never contact your customers.</p>\n</header>\n<div class=\"q-body\">\n<section class=\"q-sec\">\n<h2>Key facts</h2>\n<dl class=\"gloss facts\">\n<div class=\"gloss-item\"><dt>What Intellible is</dt><dd><p>A win-back intelligence service for B2B teams</p></dd></div>\n<div class=\"gloss-item\"><dt>Based in</dt><dd><p>Dubai, United Arab Emirates</p></dd></div>\n<div class=\"gloss-item\"><dt>Founded</dt><dd><p><time datetime=\"2026-08\">August 2026</time></p></dd></div>\n<div class=\"gloss-item\"><dt>Founder</dt><dd><p><a href=\"/founder\">Vikrant Sharma</a></p></dd></div>\n<div class=\"gloss-item\"><dt>Markets</dt><dd><p>The UAE, KSA, the GCC and the EU</p></dd></div>\n<div class=\"gloss-item\"><dt>Who it is for</dt><dd><p>Commercial, marketing and customer success teams at B2B companies</p></dd></div>\n<div class=\"gloss-item\"><dt>Contact</dt><dd><p>vikrant@intellible.io</p></dd></div>\n<div class=\"gloss-item\"><dt>Elsewhere</dt><dd><p><a href=\"https://www.linkedin.com/company/intellible/\" rel=\"noopener\" target=\"_blank\">LinkedIn</a> · <a href=\"https://www.crunchbase.com/organization/intellible\" rel=\"noopener\" target=\"_blank\">Crunchbase</a></p></dd></div>\n</dl>\n</section>\n<section class=\"q-sec\">\n<h2>How it works</h2>\n<p>We work through your churned accounts one at a time. For each one, we check whether it can be contacted and who it is today, find the real reason it left and look for what has changed since. Before anyone calls, the pitch is tested against the people who will decide. What comes back is a ranked list of who to call this week, why now and what to open with. There is more on the method in <a href=\"/win-back-intelligence\">what is win-back intelligence</a>.</p>\n</section>\n<section class=\"q-sec\">\n<h2>Who it is for</h2>\n<p>Commercial, marketing and customer success teams at B2B companies who want to know why accounts churned and which ones are worth winning back. Each team uses the intelligence differently: commercial teams get a ranked list of who to call this week, why now and how to open the conversation. Marketing teams see the real reasons accounts left, so messaging speaks to what has changed since. Customer success teams learn which problems drove the churn, so they can fix them and look after a returning account properly.</p>\n</section>\n<section class=\"q-sec\">\n<h2>Where we work</h2>\n<p>We work with B2B companies across the UAE, KSA, the GCC and the EU. Our focus is B2B companies with recurring revenue and about 50 to 500 staff: B2B SaaS, payroll and EOR, contract logistics, B2B marketplaces, retainer agencies and managed services.</p>\n</section>\n<section class=\"q-sec\">\n<h2>Who runs Intellible</h2>\n<p>Intellible was founded in Dubai in August 2026 by Vikrant Sharma, after nine years in operations and customer experience across MENA and India at Zomato, Uber Eats, Careem and CloudKitchens. He started Intellible after building a more accurate churn predictor and asking whether the same thinking could show which already-churned accounts were worth winning back. <a href=\"/founder\">Read more about Vikrant Sharma</a>.</p>\n</section>\n</div>"
+}

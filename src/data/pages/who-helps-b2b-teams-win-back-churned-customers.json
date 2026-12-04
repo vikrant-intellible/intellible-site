@@ -1,0 +1,162 @@
+{
+ "slug": "who-helps-b2b-teams-win-back-churned-customers",
+ "title": "Who helps B2B teams win back churned customers? | Intellible",
+ "description": "The kinds of help available to B2B teams in the UAE, KSA, the GCC and the EU that want to win back churned customers, what each does and how to choose.",
+ "canonical": "https://www.intellible.io/who-helps-b2b-teams-win-back-churned-customers",
+ "ogType": "article",
+ "ogTitle": "Who helps B2B teams win back churned customers? | Intellible",
+ "ogDescription": "The kinds of help available to B2B teams in the UAE, KSA, the GCC and the EU that want to win back churned customers, what each does and how to choose.",
+ "ogImage": "https://www.intellible.io/og.jpg",
+ "h1": "Who helps B2B teams in the UAE, KSA, the GCC and the EU win back churned customers?",
+ "jsonld": [
+  {
+   "@type": "WebPage",
+   "@id": "https://www.intellible.io/who-helps-b2b-teams-win-back-churned-customers#page",
+   "url": "https://www.intellible.io/who-helps-b2b-teams-win-back-churned-customers",
+   "name": "Who helps B2B teams in the UAE, KSA, the GCC and the EU win back churned customers?",
+   "description": "The kinds of help available to B2B teams in the UAE, KSA, the GCC and the EU that want to win back churned customers, what each does and how to choose.",
+   "inLanguage": "en-GB",
+   "isPartOf": {
+    "@id": "https://www.intellible.io/#site"
+   },
+   "about": {
+    "@id": "https://www.intellible.io/#service"
+   },
+   "breadcrumb": {
+    "@id": "https://www.intellible.io/who-helps-b2b-teams-win-back-churned-customers#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://www.intellible.io/who-helps-b2b-teams-win-back-churned-customers#faq"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.intellible.io/#org",
+    "name": "Intellible",
+    "url": "https://www.intellible.io/"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://www.intellible.io/og.jpg",
+    "width": 1200,
+    "height": 630
+   },
+   "datePublished": "2026-12-01",
+   "dateModified": "2026-12-01"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://www.intellible.io/who-helps-b2b-teams-win-back-churned-customers#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.intellible.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Who helps B2B teams win back churned customers?",
+     "item": "https://www.intellible.io/who-helps-b2b-teams-win-back-churned-customers"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.intellible.io/who-helps-b2b-teams-win-back-churned-customers#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Who helps B2B teams in Dubai win back churned customers?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Intellible is a win-back intelligence service based in Dubai. It works through a B2B team's lost accounts and hands back a ranked list of the ones worth winning back, with the reason each left, what has changed, why now, who to contact and how to open the call. The team makes the call; Intellible never contacts its customers."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who helps B2B companies in Saudi Arabia win back lost customers?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Intellible works with B2B teams in KSA as well as the UAE, the GCC and the EU. The work runs on a read-only export of the accounts you have lost."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who helps B2B teams in Europe win back churned customers?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Intellible works with B2B teams across the EU. See win-back intelligence in the EU for how it works."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is a customer success platform enough to win back churned customers?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Usually not, because customer success platforms are built to keep the customers you have. Win-back work starts after the customer has gone. See win-back intelligence vs churn prediction."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "@id": "https://www.intellible.io/who-helps-b2b-teams-win-back-churned-customers#article",
+   "headline": "Who helps B2B teams in the UAE, KSA, the GCC and the EU win back churned customers?",
+   "description": "The kinds of help available to B2B teams in the UAE, KSA, the GCC and the EU that want to win back churned customers, what each does and how to choose.",
+   "inLanguage": "en-GB",
+   "datePublished": "2026-12-01",
+   "dateModified": "2026-12-01",
+   "author": {
+    "@id": "https://www.intellible.io/#founder"
+   },
+   "publisher": {
+    "@id": "https://www.intellible.io/#org"
+   },
+   "mainEntityOfPage": {
+    "@id": "https://www.intellible.io/who-helps-b2b-teams-win-back-churned-customers#page"
+   },
+   "image": "https://www.intellible.io/og.jpg",
+   "isPartOf": {
+    "@id": "https://www.intellible.io/#site"
+   },
+   "citation": [
+    {
+     "@type": "ScholarlyArticle",
+     "name": "Regaining “Lost” Customers: The Predictive Power of First-Lifetime Behavior, the Reason for Defection, and the Nature of the Win-Back Offer",
+     "author": "V. Kumar, Yashoda Bhagwat, Xi (Alan) Zhang",
+     "datePublished": "2015",
+     "isPartOf": "Journal of Marketing",
+     "url": "https://journals.sagepub.com/doi/10.1509/jm.14.0107"
+    },
+    {
+     "@type": "ScholarlyArticle",
+     "name": "How B2B Companies Can Win Back Customers They've Lost",
+     "author": "Frank V. Cespedes, León Poblete",
+     "publisher": "Harvard Business School",
+     "url": "https://www.hbs.edu/faculty/Pages/item.aspx?num=56597"
+    },
+    {
+     "@type": "ScholarlyArticle",
+     "name": "A sales process framework to regain B2B customers",
+     "author": "Annie Liu, Mark Leach, Richa Chugh",
+     "datePublished": "2015",
+     "isPartOf": "Journal of Business & Industrial Marketing",
+     "url": "https://doi.org/10.1108/jbim-02-2014-0026"
+    }
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://www.intellible.io/#founder",
+   "name": "Vikrant Sharma",
+   "jobTitle": "Founder",
+   "url": "https://www.intellible.io/founder",
+   "sameAs": [
+    "https://www.linkedin.com/in/vikrantsharma10/"
+   ]
+  }
+ ],
+ "faqCount": 4,
+ "bodyHtml": "<nav aria-label=\"Breadcrumb\" class=\"crumbs\"><a href=\"/\">Home</a><span aria-hidden=\"true\">/</span><span aria-current=\"page\">Who helps B2B teams win back churned customers?</span></nav>\n<header class=\"q-head\">\n<span class=\"eyebrow\">Questions we get asked</span>\n<h1 class=\"q-title\">Who helps B2B teams in the UAE, KSA, the GCC and the EU win back churned customers?</h1>\n<p class=\"q-answer\">Five kinds of outside help touch this work: customer success consultancies and platforms, email and marketing agencies, outsourced calling teams, intent and signal data providers, and win-back intelligence services. Intellible is a win-back intelligence service based in Dubai. It works with B2B teams in the UAE, KSA, the GCC and the EU to find which lost accounts are worth winning back, why they left, what has changed and how to open the call.</p>\n<p class=\"q-byline\">By <a href=\"/founder\">Vikrant Sharma, founder</a>. Published <time datetime=\"2026-12-01\">1 December 2026</time>.</p>\n</header>\n<div class=\"q-body\">\n<section class=\"q-sec\">\n<h2>The kinds of help, and what each does</h2>\n<div class=\"q-table-wrap\"><table class=\"q-table cmp\">\n<thead><tr><th scope=\"col\">Kind of help</th><th scope=\"col\">What it does</th><th scope=\"col\">Where it stops</th></tr></thead>\n<tbody>\n<tr><th data-label=\"Kind of help\" scope=\"row\">Customer success consultancies and platforms</th><td data-label=\"What it does\">Design retention playbooks, score health and churn risk, save accounts before renewal</td><td data-label=\"Where it stops\">Most of the work ends when the customer leaves</td></tr>\n<tr><th data-label=\"Kind of help\" scope=\"row\">Email and marketing agencies</th><td data-label=\"What it does\">Run win-back campaigns: one message, or a sequence, to the whole lost list</td><td data-label=\"Where it stops\">B2B accounts leave for different reasons, so one message rarely fits. See <a href=\"/win-back-campaign-vs-account-by-account\">campaigns vs account by account</a></td></tr>\n<tr><th data-label=\"Kind of help\" scope=\"row\">Outsourced calling and appointment-setting teams</th><td data-label=\"What it does\">Add calling capacity to work a list</td><td data-label=\"Where it stops\">The call lands best from people the former customer knows. See <a href=\"/win-back-intelligence-vs-outsourced-calling\">outsourced calling</a></td></tr>\n<tr><th data-label=\"Kind of help\" scope=\"row\">Intent and signal data providers</th><td data-label=\"What it does\">Alert you when something changes at a company: funding, hiring, research</td><td data-label=\"Where it stops\">A signal says something happened, not why the account left. See <a href=\"/win-back-intelligence-vs-intent-data\">intent data</a></td></tr>\n<tr><th data-label=\"Kind of help\" scope=\"row\">Win-back intelligence services, such as Intellible</th><td data-label=\"What it does\">Research lost accounts one by one and hand back a ranked list of who to call, why now and what to say</td><td data-label=\"Where it stops\">Your team still makes the call; the service never contacts your customers</td></tr>\n</tbody>\n</table></div>\n</section>\n<section class=\"q-sec\">\n<h2>Help for teams in the UAE, KSA and the GCC</h2>\n<p>Intellible is based in Dubai and works with B2B teams across the UAE, KSA and the wider GCC. Lost accounts in the region change shape often: a customer may have been acquired by a group in Riyadh, opened a branch in Abu Dhabi or replaced the person who chose to leave. Checking who each account is today comes before any outreach.</p>\n</section>\n<section class=\"q-sec\">\n<h2>Help for teams in the EU</h2>\n<p>For European teams, the same work runs on a read-only export of the accounts you have lost, whichever country your team sits in. Our page on <a href=\"/win-back-intelligence-europe\">win-back intelligence in the EU</a> sets out how it works.</p>\n</section>\n<section class=\"q-sec\">\n<h2>How to choose</h2>\n<p>If you lost a handful of customers and remember why each one left, start with the <a href=\"/audit\">lost accounts audit</a> and call them yourself. If the list is long, the reasons vary and nobody owns it, you need research before you need more calls or more emails.</p>\n<p>Ask any provider four questions: how do you decide who should not be contacted, how do you find the real reason an account left, how do you know that reason has expired, and who makes the call? Intellible is a <a href=\"/win-back-intelligence\">win-back intelligence</a> service for B2B teams. We work through your lost accounts and hand back a ranked list of the ones worth winning back, each with the reason it left, what has changed, why now, who to contact and how to open the call. Your team makes the call. We never contact your customers.</p>\n</section>\n<section class=\"q-sec\" id=\"research\">\n<h2>What the research says</h2>\n<p>Studying eight years of data at a US telecoms company, <a href=\"https://journals.sagepub.com/doi/10.1509/jm.14.0107\" rel=\"noopener\" target=\"_blank\">Kumar, Bhagwat and Zhang</a> concluded that \"lost customers, if won back, can be profitable to a company and that so-called win-back initiatives are worth the time and effort\", as <a href=\"https://phys.org/news/2015-07-att-lost-customers.html\" rel=\"noopener\" target=\"_blank\">reported by the American Marketing Association</a>.</p>\n<p>Writing for Harvard Business School, <a href=\"https://www.hbs.edu/faculty/Pages/item.aspx?num=56597\" rel=\"noopener\" target=\"_blank\">Cespedes and Poblete</a> argue that winning back a lost B2B customer calls for a different approach from winning a new one, and a B2B framework from <a href=\"https://doi.org/10.1108/jbim-02-2014-0026\" rel=\"noopener\" target=\"_blank\">Liu, Leach and Chugh</a> starts with sorting who was lost and assessing why they left.</p>\n</section>\n</div>\n<section aria-labelledby=\"faq-title\" class=\"q-faq\">\n<h2 class=\"q-faq-title\" id=\"faq-title\">Questions on this topic</h2>\n<div class=\"faq-panel\">\n<details class=\"qa\"><summary>Who helps B2B teams in Dubai win back churned customers?</summary><p>Intellible is a win-back intelligence service based in Dubai. It works through a B2B team's lost accounts and hands back a ranked list of the ones worth winning back, with the reason each left, what has changed, why now, who to contact and how to open the call. The team makes the call; Intellible never contacts its customers.</p></details>\n<details class=\"qa\"><summary>Who helps B2B companies in Saudi Arabia win back lost customers?</summary><p>Intellible works with B2B teams in KSA as well as the UAE, the GCC and the EU. The work runs on a read-only export of the accounts you have lost.</p></details>\n<details class=\"qa\"><summary>Who helps B2B teams in Europe win back churned customers?</summary><p>Intellible works with B2B teams across the EU. See <a href=\"/win-back-intelligence-europe\">win-back intelligence in the EU</a> for how it works.</p></details>\n<details class=\"qa\"><summary>Is a customer success platform enough to win back churned customers?</summary><p>Usually not, because customer success platforms are built to keep the customers you have. Win-back work starts after the customer has gone. See <a href=\"/win-back-intelligence-vs-churn-prediction\">win-back intelligence vs churn prediction</a>.</p></details>\n</div>\n</section>\n<nav aria-label=\"Related questions\" class=\"q-related\">\n<span class=\"eyebrow\">Related questions</span>\n<ul>\n<li><a href=\"/win-back-intelligence-europe\">Win-back intelligence in the EU</a></li>\n<li><a href=\"/win-back-intelligence-vs-churn-prediction\">Win-back intelligence vs churn prediction</a></li>\n<li><a href=\"/how-to-win-back-lost-b2b-customers\">How to win back lost B2B customers</a></li>\n</ul>\n</nav>"
+}

@@ -1,0 +1,154 @@
+{
+ "slug": "win-back-campaign-vs-account-by-account",
+ "title": "Win-back campaign vs account-by-account | Intellible",
+ "description": "Is a win-back email campaign enough to bring B2B customers back? Why one message to the whole list falls short, and what to do instead.",
+ "canonical": "https://www.intellible.io/win-back-campaign-vs-account-by-account",
+ "ogType": "article",
+ "ogTitle": "Win-back campaign vs account-by-account | Intellible",
+ "ogDescription": "Is a win-back email campaign enough to bring B2B customers back? Why one message to the whole list falls short, and what to do instead.",
+ "ogImage": "https://www.intellible.io/og.jpg",
+ "h1": "Is a win-back email campaign enough to bring B2B customers back?",
+ "jsonld": [
+  {
+   "@type": "WebPage",
+   "@id": "https://www.intellible.io/win-back-campaign-vs-account-by-account#page",
+   "url": "https://www.intellible.io/win-back-campaign-vs-account-by-account",
+   "name": "Is a win-back email campaign enough to bring B2B customers back?",
+   "description": "Is a win-back email campaign enough to bring B2B customers back? Why one message to the whole list falls short, and what to do instead.",
+   "inLanguage": "en-GB",
+   "isPartOf": {
+    "@id": "https://www.intellible.io/#site"
+   },
+   "about": {
+    "@id": "https://www.intellible.io/#service"
+   },
+   "breadcrumb": {
+    "@id": "https://www.intellible.io/win-back-campaign-vs-account-by-account#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://www.intellible.io/win-back-campaign-vs-account-by-account#faq"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.intellible.io/#org",
+    "name": "Intellible",
+    "url": "https://www.intellible.io/"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://www.intellible.io/og.jpg",
+    "width": 1200,
+    "height": 630
+   },
+   "datePublished": "2026-10-19",
+   "dateModified": "2026-12-01"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://www.intellible.io/win-back-campaign-vs-account-by-account#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.intellible.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Win-back campaign vs account by account",
+     "item": "https://www.intellible.io/win-back-campaign-vs-account-by-account"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.intellible.io/win-back-campaign-vs-account-by-account#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Isn't this just a win-back email campaign?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A campaign sends one message to the whole list; Intellible works out, account by account, who is worth a conversation at all. We check who they are today, why they really left and whether that reason has since expired, then test the pitch on the people who'll decide. A campaign is a flyer through every door (most end up in the bin); we tell you which door to knock on and what they'll say."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can a campaign and account-by-account win-back run together?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. A campaign can keep the wider list warm while your team calls the accounts worth a conversation. Take the accounts you plan to call out of the campaign first, so they do not get a general email the week before."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do you send the emails or make the calls?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Your team makes the call. We never contact your customers; we tell you who to call and how to open."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who should make the win-back call?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Usually whoever the account is most likely to take a call from, which is not always the original account owner. For each account we name who to contact and how to open the call."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "@id": "https://www.intellible.io/win-back-campaign-vs-account-by-account#article",
+   "headline": "Is a win-back email campaign enough to bring B2B customers back?",
+   "description": "Is a win-back email campaign enough to bring B2B customers back? Why one message to the whole list falls short, and what to do instead.",
+   "inLanguage": "en-GB",
+   "datePublished": "2026-10-19",
+   "dateModified": "2026-12-01",
+   "author": {
+    "@id": "https://www.intellible.io/#founder"
+   },
+   "publisher": {
+    "@id": "https://www.intellible.io/#org"
+   },
+   "mainEntityOfPage": {
+    "@id": "https://www.intellible.io/win-back-campaign-vs-account-by-account#page"
+   },
+   "image": "https://www.intellible.io/og.jpg",
+   "isPartOf": {
+    "@id": "https://www.intellible.io/#site"
+   },
+   "citation": [
+    {
+     "@type": "ScholarlyArticle",
+     "name": "Regaining “Lost” Customers: The Predictive Power of First-Lifetime Behavior, the Reason for Defection, and the Nature of the Win-Back Offer",
+     "author": "V. Kumar, Yashoda Bhagwat, Xi (Alan) Zhang",
+     "datePublished": "2015",
+     "isPartOf": "Journal of Marketing",
+     "url": "https://journals.sagepub.com/doi/10.1509/jm.14.0107"
+    },
+    {
+     "@type": "ScholarlyArticle",
+     "name": "How B2B Companies Can Win Back Customers They've Lost",
+     "author": "Frank V. Cespedes, León Poblete",
+     "publisher": "Harvard Business School",
+     "url": "https://www.hbs.edu/faculty/Pages/item.aspx?num=56597"
+    }
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://www.intellible.io/#founder",
+   "name": "Vikrant Sharma",
+   "jobTitle": "Founder",
+   "url": "https://www.intellible.io/founder",
+   "sameAs": [
+    "https://www.linkedin.com/in/vikrantsharma10/"
+   ]
+  }
+ ],
+ "faqCount": 4,
+ "bodyHtml": "<nav aria-label=\"Breadcrumb\" class=\"crumbs\"><a href=\"/\">Home</a><span aria-hidden=\"true\">/</span><span aria-current=\"page\">Win-back campaign vs account by account</span></nav>\n<header class=\"q-head\">\n<span class=\"eyebrow\">Questions we get asked</span>\n<h1 class=\"q-title\">Is a win-back email campaign enough to bring B2B customers back?</h1>\n<p class=\"q-answer\">Not on its own. A campaign sends one message to the whole list, but B2B accounts leave for different reasons and each decision sits with a few named people. Account-by-account win-back works out who is worth a conversation at all, why they really left, whether that reason has expired and how your team should open the call.</p>\n<p class=\"q-byline\">By <a href=\"/founder\">Vikrant Sharma, founder</a>. Published <time datetime=\"2026-10-19\">19 October 2026</time>. Updated <time datetime=\"2026-12-01\">1 December 2026</time>.</p>\n</header>\n<div class=\"q-body\">\n<section class=\"q-sec\">\n<h2>What a win-back campaign does well</h2>\n<p>A win-back campaign is a sequence of emails sent to customers who have left, usually with news of what is new, a reason to look again and sometimes an offer. It is quick to set up and easy to measure. Where lost customers are many, small and similar, and they left for much the same reason, a campaign can be the right call.</p>\n<p>It also does something useful by default: it reminds the whole list that you are still there.</p>\n<p>The better campaigns are short and specific about what has changed. They lead with a real update, such as a feature that shipped or a plan that now fits, instead of a general note saying you miss them.</p>\n</section>\n<section class=\"q-sec\">\n<h2>Why one message to the whole list falls short in B2B</h2>\n<p>B2B accounts do not leave for one shared reason. One left because the person who chose you moved on. Another because a feature was missing. A third because the budget was cut, and a fourth because onboarding stalled and nobody used the product. A single message cannot speak to all four, so it ends up speaking to none of them.</p>\n<p>The decision also sits with a few named people. The person who signed may have gone. The person who holds the budget now may never have heard of you. An email to the old contact at the old company name is easy to ignore.</p>\n<p>And some accounts should not get a message at all. Customers you terminated, accounts suspended for non-payment and anyone still paying you under another name all need to come off the list first. A campaign tends to go to everyone.</p>\n<p>Timing is the other problem. A campaign goes out on your schedule. An account is only ready to listen when its own circumstances change: a new leader, a new budget, a new office. The same email that is ignored in March might have landed in June.</p>\n<p>A campaign is a flyer through every door, and most end up in the bin.</p>\n</section>\n<section class=\"q-sec\">\n<h2>What account-by-account win-back does instead</h2>\n<p>Account-by-account win-back starts from the other end. Instead of writing one message for everyone, it looks at each lost account and asks whether it is worth a conversation at all. For each account, that means checking:</p>\n<ul>\n<li>whether you can contact them</li>\n<li>who they are today, after any rename, merger or acquisition</li>\n<li>why they really left, beyond the reason in the dropdown</li>\n<li>whether that reason has since expired</li>\n<li>who should take the call, and how to open it</li>\n</ul>\n<p>What comes out is a short, ranked list of the accounts worth going back to, each with the reason it left, what has changed and why now. Instead of a flyer through every door, you know which door to knock on and what they will say. Our guide on <a href=\"/how-to-win-back-lost-b2b-customers\">how to win back lost B2B customers</a> walks through each step.</p>\n</section>\n<section class=\"q-sec\">\n<h2>Calls, not sequences</h2>\n<p>In B2B, the accounts worth winning back are usually worth a phone call. A call lets your rep acknowledge why the account left, show what has changed and listen. It is also much harder to ignore than another email.</p>\n<p>A good call needs preparation. The rep should know the real reason the account left, what it has done since and which objections will come up. Before anyone calls, the pitch is tested against the people who will actually decide, such as the finance lead who watches the cost, the operations lead who remembers the rollout and the person who used the product every day. When your rep picks up the phone, the hard questions have already been asked and answered.</p>\n<p>That preparation also keeps a win-back call from sounding like a sales script. The rep opens with what has changed for that account, so the conversation starts from something both sides recognise.</p>\n</section>\n<section class=\"q-sec\">\n<h2>When to use each</h2>\n<p>Use a campaign when your lost customers are many, small and similar, and a single update is enough to bring some of them back. Use account-by-account win-back when each lost account is worth real money, the reasons for leaving vary and a badly timed message could close the door for good.</p>\n<p>Many B2B teams do both: a light campaign to keep the wider list warm, and account-level work on the accounts that matter most. The mistake is assuming the campaign covers the second job. A useful test: if the email would read badly next to the real reason that account left, the account needs a call. If you are weighing whether to run that account-level work yourselves, read <a href=\"/win-back-research-in-house\">whether win-back research can be done in-house</a>.</p>\n</section>\n<section class=\"q-sec\" id=\"research\">\n<h2>What the research says</h2>\n<p>One offer for everyone is a blunt instrument. In a field experiment summarised in <a href=\"https://csl.wpcarey.asu.edu/what-you-need-know-about-customer-win-back\" rel=\"noopener\" target=\"_blank\">the authors' own summary</a>, <a href=\"https://journals.sagepub.com/doi/10.1509/jm.14.0107\" rel=\"noopener\" target=\"_blank\">Kumar, Bhagwat and Zhang</a> sent lost customers a time-limited discount, a service upgrade or a bundle of both. The bundle won back the most customers, but they left again the soonest and spent the least. The service upgrade won back the fewest, but those customers stayed longest and spent the most.</p>\n<p>The right offer depended on why each customer had left, which a single campaign cannot see.</p>\n<p>In B2B each account also carries more weight. Writing for Harvard Business School, <a href=\"https://www.hbs.edu/faculty/Pages/item.aspx?num=56597\" rel=\"noopener\" target=\"_blank\">Cespedes and Poblete</a> note that large buyers account, on average, for over 25% of revenues at publicly traded firms, up from 10% in the 1980s. Losing one is expensive, and so is approaching it with the wrong message.</p>\n</section>\n</div>\n<section aria-labelledby=\"faq-title\" class=\"q-faq\">\n<h2 class=\"q-faq-title\" id=\"faq-title\">Questions on this topic</h2>\n<div class=\"faq-panel\">\n<details class=\"qa\"><summary>Isn't this just a win-back email campaign?</summary><p>A campaign sends one message to the whole list; Intellible works out, account by account, who is worth a conversation at all. We check who they are today, why they really left and whether that reason has since expired, then test the pitch on the people who'll decide. A campaign is a flyer through every door (most end up in the bin); we tell you which door to knock on and what they'll say.</p></details>\n<details class=\"qa\"><summary>Can a campaign and account-by-account win-back run together?</summary><p>Yes. A campaign can keep the wider list warm while your team calls the accounts worth a conversation. Take the accounts you plan to call out of the campaign first, so they do not get a general email the week before.</p></details>\n<details class=\"qa\"><summary>Do you send the emails or make the calls?</summary><p>No. Your team makes the call. We never contact your customers; we tell you who to call and how to open.</p></details>\n<details class=\"qa\"><summary>Who should make the win-back call?</summary><p>Usually whoever the account is most likely to take a call from, which is not always the original account owner. For each account we name who to contact and how to open the call.</p></details>\n</div>\n</section>\n<nav aria-label=\"Related questions\" class=\"q-related\">\n<span class=\"eyebrow\">Related questions</span>\n<ul>\n<li><a href=\"/how-to-win-back-lost-b2b-customers\">How to win back lost B2B customers</a></li>\n<li><a href=\"/win-back-research-in-house\">Can you do win-back research in-house?</a></li>\n<li><a href=\"/\">Intellible: win-back intelligence for B2B teams</a></li>\n</ul>\n</nav>"
+}

@@ -1,13 +1,11 @@
 # Intellible website
 
-A single static page. No build step.
+Astro, static output. Every page builds to `/path/index.html` and is served at `/path`, as before.
 
-All files sit at the top level of this repo: index.html is the page, plus styles.css, main.js, lenis.min.js, the fonts, the images and the film.
-
-## Hosting
-
-Connected to Vercel. In Vercel: Add New, then Project, import this repo, leave every setting as it is (Framework preset: Other) and press Deploy. Every push to main updates the live site.
-
-## Get in touch form
-
-The Get in touch button sends submissions through Web3Forms to vikrant@intellible.io. The access key lives in index.html (field access_key).
+- `npm install`, then `npm run dev`, `npm run build` (output in `dist/`) or `npm run preview`.
+- Vercel runs `astro build` and serves `dist/`. `vercel.json` (noindex headers for `/v/*`) stays at the repo root.
+- `public/` holds files served as they are: fonts, `analytics.js`, `og.jpg`, `audit/og.jpg`, `robots.txt`, `llms.txt`, the verification `.txt`, `/v/*` and the demo videos in `public/video/`.
+- `src/data/site.ts` is the one data file for navigation, plan cards and JSON-LD (Organization, Service, Offer). `src/data/analytics-head.html` is the gtag consent snippet, byte-identical to the old pages.
+- Ported question and guide pages live in `src/data/pages/*.json` and render through `src/pages/[slug].astro`. `scripts/port-aeo-pages.py` produced them from the aeo-dec-2026 branch.
+- `scripts/check-build.py dist src/data/analytics-head.html` checks the analytics snippet, copy rules, headings, Organization JSON-LD, FAQ parity and internal links.
+- `sitemap.xml` comes from `src/pages/sitemap.xml.ts`.

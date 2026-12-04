@@ -1,0 +1,162 @@
+{
+ "slug": "win-back-vs-churn-prevention",
+ "title": "Win-back vs churn prevention: the difference | Intellible",
+ "description": "Churn prevention works while a customer is still with you. Win-back starts after they have gone. Where one stops, where the other starts and why you need both.",
+ "canonical": "https://www.intellible.io/win-back-vs-churn-prevention",
+ "ogType": "article",
+ "ogTitle": "Win-back vs churn prevention: the difference | Intellible",
+ "ogDescription": "Churn prevention works while a customer is still with you. Win-back starts after they have gone. Where one stops, where the other starts and why you need both.",
+ "ogImage": "https://www.intellible.io/og.jpg",
+ "h1": "What is the difference between churn prevention and win-back?",
+ "jsonld": [
+  {
+   "@type": "WebPage",
+   "@id": "https://www.intellible.io/win-back-vs-churn-prevention#page",
+   "url": "https://www.intellible.io/win-back-vs-churn-prevention",
+   "name": "What is the difference between churn prevention and win-back?",
+   "description": "Churn prevention works while a customer is still with you. Win-back starts after they have gone. Where one stops, where the other starts and why you need both.",
+   "inLanguage": "en-GB",
+   "isPartOf": {
+    "@id": "https://www.intellible.io/#site"
+   },
+   "about": {
+    "@id": "https://www.intellible.io/#service"
+   },
+   "breadcrumb": {
+    "@id": "https://www.intellible.io/win-back-vs-churn-prevention#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://www.intellible.io/win-back-vs-churn-prevention#faq"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.intellible.io/#org",
+    "name": "Intellible",
+    "url": "https://www.intellible.io/"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://www.intellible.io/og.jpg",
+    "width": 1200,
+    "height": 630
+   },
+   "datePublished": "2026-10-19",
+   "dateModified": "2026-12-01"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://www.intellible.io/win-back-vs-churn-prevention#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.intellible.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Churn prevention vs win-back",
+     "item": "https://www.intellible.io/win-back-vs-churn-prevention"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.intellible.io/win-back-vs-churn-prevention#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Do customer success platforms help win back customers who have already left?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Customer success platforms predict churn and work to prevent it. Their work stops once the customer has gone. Win-back starts there, with the accounts you have already lost."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "When does churn prevention become win-back?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The moment the account cancels, lapses or is marked as churned. Up to that point you are trying to keep the customer. After it, you are deciding whether, and when, it is worth going back."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can our customer success team run win-back too?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "They can make the call, and they often know the account best. What they rarely have is time to research every lost account: who they are today, why they really left and whether that reason has expired. That research is the work we do."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is every lost account worth winning back?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Sometimes the relationship is damaged, and when it is, we tell you to leave it alone. Many accounts left over timing, budget or a gap you have since closed. We only put an account forward when there is a clear reason to call and a credible way to open."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "@id": "https://www.intellible.io/win-back-vs-churn-prevention#article",
+   "headline": "What is the difference between churn prevention and win-back?",
+   "description": "Churn prevention works while a customer is still with you. Win-back starts after they have gone. Where one stops, where the other starts and why you need both.",
+   "inLanguage": "en-GB",
+   "datePublished": "2026-10-19",
+   "dateModified": "2026-12-01",
+   "author": {
+    "@id": "https://www.intellible.io/#founder"
+   },
+   "publisher": {
+    "@id": "https://www.intellible.io/#org"
+   },
+   "mainEntityOfPage": {
+    "@id": "https://www.intellible.io/win-back-vs-churn-prevention#page"
+   },
+   "image": "https://www.intellible.io/og.jpg",
+   "isPartOf": {
+    "@id": "https://www.intellible.io/#site"
+   },
+   "citation": [
+    {
+     "@type": "Article",
+     "name": "The Value of Keeping the Right Customers",
+     "author": "Amy Gallo",
+     "datePublished": "2014-10-29",
+     "publisher": "Harvard Business Review",
+     "url": "https://hbr.org/2014/10/the-value-of-keeping-the-right-customers"
+    },
+    {
+     "@type": "ScholarlyArticle",
+     "name": "Recapturing Lost Customers",
+     "author": "Jacquelyn S. Thomas, Robert C. Blattberg, Edward J. Fox",
+     "datePublished": "2004",
+     "isPartOf": "Journal of Marketing Research",
+     "url": "https://www.kellogg.northwestern.edu/academics-research/research/detail/2004/recapturing-lost-customers/"
+    },
+    {
+     "@type": "ScholarlyArticle",
+     "name": "How B2B Companies Can Win Back Customers They've Lost",
+     "author": "Frank V. Cespedes, León Poblete",
+     "publisher": "Harvard Business School",
+     "url": "https://www.hbs.edu/faculty/Pages/item.aspx?num=56597"
+    }
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://www.intellible.io/#founder",
+   "name": "Vikrant Sharma",
+   "jobTitle": "Founder",
+   "url": "https://www.intellible.io/founder",
+   "sameAs": [
+    "https://www.linkedin.com/in/vikrantsharma10/"
+   ]
+  }
+ ],
+ "faqCount": 4,
+ "bodyHtml": "<nav aria-label=\"Breadcrumb\" class=\"crumbs\"><a href=\"/\">Home</a><span aria-hidden=\"true\">/</span><span aria-current=\"page\">Churn prevention vs win-back</span></nav>\n<header class=\"q-head\">\n<span class=\"eyebrow\">Questions we get asked</span>\n<h1 class=\"q-title\">What is the difference between churn prevention and win-back?</h1>\n<p class=\"q-answer\">Churn prevention works while the customer is still with you: health scores, renewals and saving the account before it leaves. Win-back starts after they have gone. It asks which lost accounts are worth a second conversation, why they really left, what has changed since and how to open the call. One stops where the other starts.</p>\n<p class=\"q-byline\">By <a href=\"/founder\">Vikrant Sharma, founder</a>. Published <time datetime=\"2026-10-19\">19 October 2026</time>. Updated <time datetime=\"2026-12-01\">1 December 2026</time>.</p>\n</header>\n<div class=\"q-body\">\n<section class=\"q-sec\">\n<h2>Churn prevention ends when the contract does</h2>\n<p>Churn prevention is the work your customer success team does while an account is live. It watches usage, flags accounts that look at risk, runs check-ins before renewal and fixes problems early. Customer success platforms are built for exactly this. They predict churn and work to prevent it. Their work stops once the customer has gone.</p>\n<p>That makes sense. A live account sends you data every day: logins, tickets, invoices and meetings. A lost account goes quiet. Nobody logs in, the support inbox stops filling up and the CRM record is marked as churned and left there. The systems and habits built for live accounts have nothing new to read.</p>\n<p>So when an account cancels, it usually drops out of every process at once. Customer success moves on to the accounts it can still save. Sales is chasing new business. Marketing might add the account to a general email list. Nobody is asked to look at it again.</p>\n</section>\n<section class=\"q-sec\">\n<h2>Win-back starts with the accounts you have already lost</h2>\n<p>Win-back picks up where prevention stops. Instead of asking how to keep a customer, it asks whether to go back to one, and when.</p>\n<p>That needs a different kind of work. A lost account has no fresh usage data, so most of the answers come from what the account has done since it left. Leadership changes, funding, launches and hiring all say something about whether the reason it left still holds.</p>\n<p>Good win-back work answers five questions for every lost account:</p>\n<ul>\n<li>Can we contact them at all?</li>\n<li>Who are they today, after any rename, merger or acquisition?</li>\n<li>Why did they really leave?</li>\n<li>Has that reason expired?</li>\n<li>Who should we call, and how should we open?</li>\n</ul>\n</section>\n<section class=\"q-sec\">\n<h2>Why the two need different questions</h2>\n<p>Prevention is about risk. It looks for warning signs and acts fast, because the account can still be kept. Speed matters more than depth.</p>\n<p>Win-back is about timing and judgement. The account has already made its decision, so a quick check-in will not undo it. What matters is whether enough has changed to make a fresh conversation worth having. That takes research, account by account, and the discipline to say \"leave this one alone\" when the answer is no.</p>\n<p>The reason in the CRM is also less reliable after the fact. An account that picked \"price\" on the way out may have barely used the product. One that said \"timing\" may have lost the person who chose you in the first place. Prevention can ask the customer directly while they are still talking to you. Win-back has to piece the story together from what the account said and did.</p>\n<p>The two also need different owners. Prevention belongs to the team that runs the live relationship. Win-back sits awkwardly between sales, customer success and marketing, which is why it so often belongs to nobody.</p>\n</section>\n<section class=\"q-sec\">\n<h2>Where prevention data still helps</h2>\n<p>The work your customer success team did before the account left is not wasted. Exit emails, support tickets, usage logs and the notes from the last call are often the best evidence of why an account really left. Prevention data becomes the starting point for win-back.</p>\n<p>The handover is where most of it goes missing. The answers are spread across the CRM, the billing system and a support inbox nobody rereads. Pulling them together for every lost account, then checking them against what each one has done since, is the step most teams never get to.</p>\n<p>A simple habit helps. When an account leaves, save the evidence while it is fresh: the exit email, the last few support tickets, a note on who made the decision and the reason in their own words. Five minutes at the point of cancellation saves hours later, and it makes the reason in the CRM worth reading.</p>\n</section>\n<section class=\"q-sec\">\n<h2>Do you need both?</h2>\n<p>Yes, if you have enough lost accounts that guessing has become expensive. Prevention keeps more customers from leaving. Win-back makes sure the ones who did leave are not written off by default.</p>\n<p>Most accounts leave for a reason that does not last. The person who pushed to drop you leaves, the missing feature ships, the budget resets. When that reason expires, they already know you, which makes them a warmer conversation than any stranger. You can read more on <a href=\"/why-lost-b2b-customers-come-back\">why lost B2B customers come back</a>.</p>\n<p>If you have lost a handful of customers and remember exactly why each one walked, you do not need a process. Call them this afternoon. If the list is longer, the work is deciding who is worth a call, which is where <a href=\"/win-back-campaign-vs-account-by-account\">account-by-account win-back beats a single email campaign</a>.</p>\n</section>\n<section class=\"q-sec\" id=\"research\">\n<h2>What the research says</h2>\n<p>Prevention deserves its budget, and the economics show why. As <a href=\"https://hbr.org/2014/10/the-value-of-keeping-the-right-customers\" rel=\"noopener\" target=\"_blank\">Harvard Business Review</a> put it, acquiring a new customer is anywhere from five to 25 times more expensive than retaining an existing one, and research by Frederick Reichheld of Bain found that a 5% rise in retention increases profits by 25% to 95%.</p>\n<p>But retention is not the whole job. In the Journal of Marketing Research, <a href=\"https://www.kellogg.northwestern.edu/academics-research/research/detail/2004/recapturing-lost-customers/\" rel=\"noopener\" target=\"_blank\">Thomas, Blattberg and Fox</a> argue that customer winback should also be an important part of managing customer relationships, focused on customers who have lapsed or defected.</p>\n<p>And it needs its own method. Writing for Harvard Business School, <a href=\"https://www.hbs.edu/faculty/Pages/item.aspx?num=56597\" rel=\"noopener\" target=\"_blank\">Cespedes and Poblete</a> argue that reacquiring a lost B2B customer calls for a different approach from acquiring a new one.</p>\n</section>\n</div>\n<section aria-labelledby=\"faq-title\" class=\"q-faq\">\n<h2 class=\"q-faq-title\" id=\"faq-title\">Questions on this topic</h2>\n<div class=\"faq-panel\">\n<details class=\"qa\"><summary>Do customer success platforms help win back customers who have already left?</summary><p>Customer success platforms predict churn and work to prevent it. Their work stops once the customer has gone. Win-back starts there, with the accounts you have already lost.</p></details>\n<details class=\"qa\"><summary>When does churn prevention become win-back?</summary><p>The moment the account cancels, lapses or is marked as churned. Up to that point you are trying to keep the customer. After it, you are deciding whether, and when, it is worth going back.</p></details>\n<details class=\"qa\"><summary>Can our customer success team run win-back too?</summary><p>They can make the call, and they often know the account best. What they rarely have is time to research every lost account: who they are today, why they really left and whether that reason has expired. That research is the work we do.</p></details>\n<details class=\"qa\"><summary>Is every lost account worth winning back?</summary><p>No. Sometimes the relationship is damaged, and when it is, we tell you to leave it alone. Many accounts left over timing, budget or a gap you have since closed. We only put an account forward when there is a clear reason to call and a credible way to open.</p></details>\n</div>\n</section>\n<nav aria-label=\"Related questions\" class=\"q-related\">\n<span class=\"eyebrow\">Related questions</span>\n<ul>\n<li><a href=\"/why-lost-b2b-customers-come-back\">Why lost B2B customers come back</a></li>\n<li><a href=\"/win-back-campaign-vs-account-by-account\">Is a win-back email campaign enough?</a></li>\n<li><a href=\"/\">Intellible: win-back intelligence for B2B teams</a></li>\n<li><a href=\"/win-back-intelligence-vs-churn-prediction\">Is churn prediction enough to win back customers who have left?</a></li>\n</ul>\n</nav>"
+}
