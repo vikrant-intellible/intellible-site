@@ -7,19 +7,19 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-L0TV23B7ZS"></script>
 <script defer src="/analytics.js"></script>
 <title>Intellible: win-back intelligence for B2B teams</title>
-<meta name="description" content="Intellible is a win-back intelligence service for B2B teams. We find which lost accounts are worth winning back, why they left, what&#x27;s changed and how to open the call.">
+<meta name="description" content="We research every churned account and closed-lost deal, and hand you a ranked call list of the ones worth winning back.">
 <link rel="canonical" href="https://www.intellible.io/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.intellible.io/">
 <meta property="og:site_name" content="Intellible">
 <meta property="og:title" content="Intellible: win-back intelligence for B2B teams">
-<meta property="og:description" content="Intellible is a win-back intelligence service for B2B teams. We find which lost accounts are worth winning back, why they left, what&#x27;s changed and how to open the call.">
+<meta property="og:description" content="We research every churned account and closed-lost deal, and hand you a ranked call list of the ones worth winning back.">
 <meta property="og:image" content="https://www.intellible.io/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Intellible: win-back intelligence for B2B teams">
-<meta name="twitter:description" content="Intellible is a win-back intelligence service for B2B teams. We find which lost accounts are worth winning back, why they left, what&#x27;s changed and how to open the call.">
+<meta name="twitter:description" content="We research every churned account and closed-lost deal, and hand you a ranked call list of the ones worth winning back.">
 <meta name="twitter:image" content="https://www.intellible.io/og.jpg">
 <script type="application/ld+json">
 {
@@ -174,274 +174,360 @@
  ]
 }
 </script>
-<meta name="theme-color" content="#010001">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23010001'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23ff9d00'/%3E%3C/svg%3E">
-<link rel="preload" href="Archivo-Variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="InterTight-Variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css">
+<meta name="theme-color" content="#fbfaf6">
+<link rel="preload" href="/Archivo-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/InterTight-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
 
-<canvas id="field" aria-hidden="true"></canvas>
-
-<header class="nav">
-  <div class="navbar">
-    <a class="mark" href="#top" aria-label="Intellible home">INTELLIBLE</a>
-    <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu">
-      <span class="menu-word">Menu</span>
-      <span class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
-    </button>
-  </div>
-  <div class="menu glass" id="menu" aria-hidden="true">
-    <nav class="menu-col menu-links" aria-label="Sections">
-      <a href="#steps" data-menu-link>How it works</a>
-      <a href="#rehearse" data-menu-link>Rehearse</a>
-      <a href="#who" data-menu-link>Who it's for</a>
-      <a href="#faq" data-menu-link>FAQs</a>
-      <a href="/audit" data-menu-link>Take the audit</a>
-    </nav>
-    <div class="menu-col menu-main">
-      <span class="eyebrow sol">Start with an audit</span>
-      <a class="menu-cta" href="https://calendly.com/vikrant-intellible/30min" target="_blank" rel="noopener"><span aria-hidden="true">→</span> Book a strategy call</a>
-    </div>
-    <div class="menu-col menu-contact">
-      <span class="eyebrow">Contact</span>
-      <button type="button" class="menu-touch" data-talk-open data-menu-link>Get in touch</button>
-      <span class="menu-mail">vikrant@intellible.io</span>
-      <a href="https://www.linkedin.com/company/intellible/" target="_blank" rel="noopener">LinkedIn</a>
-    </div>
-  </div>
+<header class="site-head">
+  <a class="mark" href="/" aria-label="Intellible home">INTELLIBLE</a>
+  <nav class="nav" aria-label="Main">
+    <a href="/how-it-works">How it works</a>
+    <a href="/pricing">Pricing</a>
+    <a href="#faq">FAQ</a>
+    <a class="btn btn-dark" href="https://calendly.com/vikrant-intellible/30min">Book a call</a>
+  </nav>
 </header>
-<div class="menu-veil" id="menu-veil" aria-hidden="true"></div>
 
-<main id="top">
-
-  <!-- HERO -->
-  <section class="hero" id="hero" data-field="hero">
-    <div class="mosaic" aria-hidden="true">
-      <div class="tile t1" data-speed="0.18" style="background-image:url(img_dunes_a.webp)"></div>
-      <div class="tile t2" data-speed="-0.12" style="background-image:url(img_dunes_c.webp)"></div>
-      <div class="tile t3" data-speed="0.3" style="background-image:url(img_arc.webp)"></div>
-      <div class="tile t4" data-speed="-0.2" style="background-image:url(img_dunes_b.webp)"></div>
-      <div class="tile t5" data-speed="0.4" style="background-image:url(img_dunes_a.webp)"></div>
+<main>
+<!-- 1 HERO -->
+<style>
+.hero{justify-content:flex-start;padding-top:calc(var(--head) + 32px);padding-bottom:0}
+.hero-copy{position:relative;z-index:2;text-align:center;display:flex;flex-direction:column;align-items:center}
+.hero-copy p{margin:18px 0 0;font-size:clamp(15px,1.3vw,17px);line-height:1.45;color:var(--olive);max-width:430px}
+.hero-ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:22px}
+.ribbon{position:absolute;left:0;width:100%;top:clamp(300px,42svh,360px);height:260px;z-index:1;pointer-events:none}
+.hero-frame{position:relative;z-index:2;margin:40px auto 0;width:min(880px,100%);aspect-ratio:16/9;padding:10px;border-radius:28px}
+.hero-frame.tall{width:min(320px,82vw);aspect-ratio:9/16}
+.hero-frame .in{position:relative;width:100%;height:100%;border-radius:20px;overflow:hidden;background:#f5f2ea}
+.hero-frame video{width:100%;height:100%;object-fit:cover;object-position:top}
+.play{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);display:flex;align-items:center;gap:12px;padding:8px 20px 8px 8px;border-radius:999px;cursor:pointer;background:rgba(1,0,1,.8);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.25);color:var(--cream);font-size:15px;font-weight:500;white-space:nowrap}
+.play i{width:40px;height:40px;border-radius:999px;background:var(--sun);display:grid;place-items:center}
+.askbar{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:15;display:flex;gap:8px;width:max-content;max-width:calc(100vw - 24px)}
+.askbar a:first-child{width:min(340px,58vw);height:44px;display:flex;align-items:center;gap:10px;padding:0 6px 0 16px;border-radius:999px;font-size:14px;color:var(--muted)}
+.askbar a:first-child span{flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;transition:opacity .25s}
+.askbar b{width:32px;height:32px;flex:none;border-radius:999px;background:var(--ink);display:grid;place-items:center}
+@media (min-width:900px) and (min-height:680px){.hero{height:100svh}.hero .play{bottom:auto;top:clamp(120px,22svh,190px)}}
+</style>
+<section class="screen hero" aria-labelledby="hero-title">
+  <div class="hero-copy">
+    <h1 id="hero-title">Win back the customers<br>and deals you lost</h1>
+    <p>We research every churned account and closed-lost deal, and hand you a ranked call list.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-dark" href="https://calendly.com/vikrant-intellible/30min"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="#ff9d00" stroke-width="1.6"><circle cx="7" cy="7" r="5.5" stroke-dasharray="2 2.6"/><circle cx="7" cy="7" r="2"/></svg>Book a call</a>
+      <a class="btn gl" href="/how-it-works">See how it works</a>
     </div>
-    <h1 class="hero-title">
-      <span class="ln" data-drift="-0.3">Win back</span>
-      <span class="ln indent" data-drift="0.22">lost revenue.</span>
-    </h1>
-    <div class="hero-foot">
-      <p class="hero-sub hero-def" data-speed="-0.08">Intellible is a <a href="/win-back-intelligence">win-back intelligence</a> service for B2B teams. We find which lost accounts are worth winning back, why they left, what's changed and how to open the call.</p>
+  </div>
+  <svg class="ribbon" aria-hidden="true" viewBox="0 0 1280 260" preserveAspectRatio="none">
+    <defs>
+      <linearGradient id="gSol" x1="0" x2="1"><stop offset="0" stop-color="#ffcf7a"/><stop offset=".45" stop-color="#ff9d00"/><stop offset=".75" stop-color="#ffd9a0"/><stop offset="1" stop-color="#ffb43d"/></linearGradient>
+      <linearGradient id="gEmber" x1="0" x2="1"><stop offset="0" stop-color="#e34608" stop-opacity=".9"/><stop offset=".5" stop-color="#ff7a3d" stop-opacity=".15"/><stop offset="1" stop-color="#e34608" stop-opacity=".85"/></linearGradient>
+      <linearGradient id="gCream" x1="0" x2="1"><stop offset="0" stop-color="#eeeadc"/><stop offset=".5" stop-color="#fff4dc"/><stop offset="1" stop-color="#e8dcc0"/></linearGradient>
+      <filter id="soft" x="-5%" y="-30%" width="110%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+    </defs>
+    <g filter="url(#soft)">
+      <path d="M0 150 C160 70 300 60 470 120 S800 200 980 110 S1200 50 1280 80 L1280 120 C1200 100 1110 110 980 150 S640 230 470 160 S150 110 0 190 Z" fill="url(#gCream)"/>
+      <path d="M0 110 C180 170 330 190 520 130 S860 60 1040 140 S1220 190 1280 160 L1280 190 C1210 220 1120 190 1040 170 S800 100 520 165 S170 200 0 140 Z" fill="url(#gSol)" opacity=".9"/>
+      <path d="M0 175 C120 140 260 110 380 150 S620 220 760 150 S1020 70 1150 130 S1260 160 1280 150 L1280 165 C1240 175 1180 165 1150 150 S960 110 760 175 S520 200 380 175 S140 165 0 195 Z" fill="url(#gEmber)"/>
+    </g>
+  </svg>
+  <div class="hero-frame g">
+    <div class="in">
+      <video data-hero-video muted loop playsinline autoplay preload="metadata" aria-label="Intellible demo, first seconds, looping without sound"></video>
+      <button type="button" class="play" data-play aria-label="Play the full Intellible demo with sound"><i><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16"><path d="M5 3.2v9.6L13 8z" fill="#010001"/></svg></i>Watch the demo · 2 min</button>
     </div>
-    <span class="scroll-hint">Scroll</span>
-  </section>
+  </div>
+</section>
 
-  <!-- THE LEAK -->
-  <section class="leak" id="leak" data-field="leak">
-    <div class="leak-pin">
-      <p class="statement reveal">Most companies can tell you how many customers left last quarter, but very few can tell you <span class="sol">which of them would come back</span>.</p>
-      <p class="leak-body reveal">The answers are usually already there, spread across the CRM, the billing tool and a support inbox nobody rereads (which is a shame, because that is where the good stuff tends to be).</p>
-      <div class="float f1" data-speed="0.35"><i></i><b>CRM</b><span>Marked as churned and left there</span></div>
-      <div class="float f2" data-speed="0.55"><i></i><b>Billing</b><span>Renewals that quietly failed</span></div>
-      <div class="float f3" data-speed="0.25"><i></i><b>Support</b><span>The ticket that said it all</span></div>
-      <div class="float f4" data-speed="0.45"><i></i><b>Product</b><span>Usage that faded week by week</span></div>
+<!-- 2 RESULT -->
+<style>
+.stats{display:flex;flex-wrap:wrap;align-items:flex-start;gap:24px 64px;padding-top:32px}
+.stat{display:flex;gap:14px;align-items:flex-start}
+.stat .disp{font-size:clamp(34px,3.6vw,44px);line-height:1}
+.stat span:last-child{font-size:14px;line-height:1.35;color:var(--muted);max-width:130px}
+.stats p{margin:0 0 0 auto;max-width:300px;font-size:14px;line-height:1.5;color:var(--olive)}
+.funnel-stage{margin-top:32px;padding:40px 24px 32px;display:flex;flex-direction:column;align-items:center}
+.funnel{width:min(740px,100%);border-radius:24px;padding:24px 28px}
+.frow{display:flex;align-items:center;gap:18px;padding:9px 0;border-top:1px solid rgba(255,255,255,.5)}
+.frow .disp{width:52px;font-size:22px}
+.bar{height:30px;border-radius:999px;background:rgba(255,255,255,.42);border:1px solid rgba(255,255,255,.65);display:flex;align-items:center;padding-left:14px;font-size:13px;color:var(--olive);white-space:nowrap}
+.bar.hot{background:linear-gradient(90deg,#ff9d00,#e34608);color:#fff;min-width:150px}
+.stage-cta{margin-top:28px;text-align:center}
+.stage-cta small{display:block;font-size:14px;color:var(--olive);margin-bottom:8px}
+@media (max-width:700px){.stats p{margin:0}.frow{gap:12px}.frow .disp{width:40px;font-size:18px}.funnel{padding:18px}}
+</style>
+<section class="screen" aria-labelledby="result-title">
+  <div class="wrap">
+    <div class="rule"></div>
+    <div class="stats">
+      <div class="stat"><span class="disp">13 <span style="color:var(--faint)">of</span> 181</span><span>lost accounts and deals worth a call</span></div>
+      <div class="stat"><span class="disp">AED 776,700</span><span>annual value at stake in those 13</span></div>
+      <p>Every other account lands in a named pile with an owner. Nothing is quietly dropped.</p>
     </div>
-  </section>
+    <div class="stage warm3 funnel-stage">
+      <div class="funnel g">
+        <div style="display:flex;flex-wrap:wrap;gap:4px 8px;margin-bottom:16px;font-size:14px"><b style="font-weight:600;color:var(--ink)">Meridian Pay</b><span style="color:var(--muted)">Lost deals and churned customers</span></div>
+        <div class="frow"><span class="disp">181</span><div style="flex:1"><div class="bar" style="width:100%">All lost accounts and deals</div></div></div>
+        <div class="frow"><span class="disp">154</span><div style="flex:1"><div class="bar" style="width:85%">After clean-up</div></div></div>
+        <div class="frow"><span class="disp">149</span><div style="flex:1"><div class="bar" style="width:82%">Still trading</div></div></div>
+        <div class="frow"><span class="disp" style="color:#c54616">13</span><div style="flex:1"><div class="bar hot" style="width:18%">Winnable now</div></div></div>
+      </div>
+      <div class="stage-cta">
+        <small>One audit, both lists</small>
+        <h2 id="result-title">181 lost. 13 worth calling.</h2>
+        <a class="btn btn-dark" style="margin-top:18px" href="https://calendly.com/vikrant-intellible/30min">Book a call</a>
+      </div>
+    </div>
+  </div>
+</section>
 
-  <!-- ONE ACCOUNT, SIX STEPS -->
-  <section class="steps" id="steps" data-field="steps">
-    <h2 class="display-m steps-title">
-      <span class="ln" data-xdrift="-0.08">Follow one account</span>
-      <span class="ln sol" data-xdrift="0.08">through six steps.</span>
-    </h2>
-    <div class="steps-grid">
-      <div class="dossier-col">
-        <div class="dossier" id="dossier" aria-label="Account file">
-          <div class="dossier-top">
-            <span class="eyebrow">Account file</span>
-            <span class="dossier-count"><b id="step-no">00</b> / 06</span>
-          </div>
-          <h3 class="dossier-name">Harbor Logistics FZE</h3>
-          <span class="stamp" id="stamp">In review</span>
-          <dl class="dossier-rows">
-            <div class="drow" data-i="0"><dt>Can we contact them</dt><dd>Yes</dd></div>
-            <div class="drow" data-i="1"><dt>Who they are today</dt><dd>Still trading after a rename</dd></div>
-            <div class="drow" data-i="2"><dt>Why they left</dt><dd>No invoicing API</dd></div>
-            <div class="drow" data-i="3"><dt>What changed</dt><dd>Hiring 3 finance roles and opened a second branch</dd></div>
-            <div class="drow" data-i="4"><dt>Rehearsal</dt><dd>3 objections raised and answered</dd></div>
-            <div class="drow" data-i="5"><dt>Priority</dt><dd class="hot">Hot</dd></div>
-          </dl>
-          <div class="ticks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<!-- 3-5 FEATURES -->
+<style>
+.feat{display:grid;grid-template-columns:minmax(0,520px) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:center}
+.feat.flip .copy{order:2}
+.copy .pill{margin-bottom:18px}
+.copy [data-acc]{margin-top:40px}
+.vis{height:clamp(380px,56svh,500px)}
+.vis .card{position:absolute;border-radius:22px;padding:18px 20px}
+.lrow{display:flex;align-items:center;gap:12px;padding:11px 0;border-top:1px solid rgba(255,255,255,.5);font-size:13px}
+.av{width:26px;height:26px;flex:none;border-radius:999px;background:rgba(22,18,16,.82);color:var(--cream);font-size:10px;font-weight:600;display:grid;place-items:center}
+.score{font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.45);border:1px solid rgba(255,255,255,.75);color:#6b3a00}
+.chips{position:absolute;display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:12px;padding:7px 14px;border-radius:999px;color:var(--olive)}
+.chip.dark{background:rgba(1,0,1,.8);color:var(--cream)}
+.intro{margin-bottom:40px}
+@media (max-width:900px){.feat{grid-template-columns:1fr}.feat.flip .copy{order:0}.vis{height:auto;min-height:440px}.vis .card,.chips{left:16px!important;right:16px!important;width:auto!important}.intro{margin-bottom:28px}}
+</style>
+<section class="screen" aria-labelledby="f1">
+  <div class="wrap">
+    <div class="rule"></div>
+    <div class="intro" style="margin-top:36px">
+      <h2>Two kinds of lost revenue. One audit.</h2>
+      <p class="lead">Customers who bought and left, and deals that never closed. We research both and hand you one ranked list.</p>
+    </div>
+    <div class="feat">
+      <div class="copy">
+        <span class="pill gl">Churned customers</span>
+        <h3 id="f1">Win back the customers<br>who left</h3>
+        <div data-acc data-auto data-i="0">
+          <div class="acc open"><button type="button" aria-expanded="true">Why they really left</button><div class="body"><div><p>We read the exit notes and check them against how the account actually used you.</p></div></div></div>
+          <div class="acc"><button type="button" aria-expanded="false">What has changed since</button><div class="body"><div><p>Hiring, funding, new leaders, a feature you shipped. Only signals dated after they left count.</p></div></div></div>
+          <div class="acc"><button type="button" aria-expanded="false">Who to call, and the opening line</button><div class="body"><div><p>Each account comes with the right person and a suggested first line, tied to why they left.</p></div></div></div>
         </div>
       </div>
-      <ol class="step-list">
-        <li class="step" data-stamp="Eligible">
-          <span class="num">01</span><h3>Segment</h3>
-          <p>First we sort who can be contacted from who cannot, so a customer you terminated or one still paying you never ends up on the list.</p>
-        </li>
-        <li class="step" data-stamp="Still trading">
-          <span class="num">02</span><h3>Resolve</h3>
-          <p>Companies rename, merge and get acquired, so we check who each one is today before anyone picks up the phone.</p>
-        </li>
-        <li class="step" data-stamp="Reason found">
-          <span class="num">03</span><h3>Understand</h3>
-          <p>We read what they said when they left and check it against how they actually used the product, because the two often tell different stories.</p>
-        </li>
-        <li class="step" data-stamp="Worth a call">
-          <span class="num">04</span><h3>Research</h3>
-          <p>Then we look at what they are doing now, like hiring, raising money or opening a new office, and only put an account forward when there is real and recent proof it is worth a call.</p>
-        </li>
-        <li class="step" data-stamp="Pitch survived">
-          <span class="num">05</span><h3>Rehearse</h3>
-          <p>Before anyone calls, the pitch is tested against the people who will actually decide. This one deserves its own space, so it has it below.</p>
-        </li>
-        <li class="step" data-stamp="Hot">
-          <span class="num">06</span><h3>Prioritise</h3>
-          <p>What comes out is a ranked list of who to call this week, why now and what to open with.</p>
-        </li>
-      </ol>
-    </div>
-  </section>
-
-  <!-- WHO IT'S FOR -->
-  <section class="who" id="who" data-field="who">
-    <h2 class="display-m">
-      <span class="ln" data-xdrift="-0.06">Who it's</span>
-      <span class="ln sol" data-xdrift="0.06">for.</span>
-    </h2>
-    <div class="who-grid">
-      <div class="who-col reveal">
-        <span class="eyebrow sol">For</span>
-        <h3>Teams sitting on a pile of goodbyes</h3>
-        <p>Sales, revenue, customer success, marketing and growth leaders at B2B companies that sell to businesses, from SMB to mid-market, with enough lost accounts that guessing has become expensive. Our focus is B2B SaaS, fintech, edtech payments, foodtech and cloud kitchen operators across the UAE, KSA, the GCC and the EU.</p>
-      </div>
-      <div class="who-col reveal">
-        <span class="eyebrow">Not for</span>
-        <h3>Anyone who already knows every name</h3>
-        <p>If you have lost twelve customers and remember exactly why each one walked, call them this afternoon (you don't need us for that). It's also not for anyone hoping to send the same win-back email to everyone.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- REHEARSE: the web of agents -->
-  <section class="rehearse" id="rehearse" data-field="rehearse">
-    <div class="rehearse-pin">
-      <div class="rehearse-copy">
-        <span class="eyebrow sol">Only in Intellible</span>
-        <h2 class="display-l">The meeting before the meeting.</h2>
-        <div class="stages">
-          <p class="stage" data-from="0" data-to="0.27">We start with everything the account has already told you, from exit emails and support tickets to usage logs and the notes from the last call.</p>
-          <p class="stage" data-from="0.27" data-to="0.52">From that, we build the people who will decide. A CFO who watches the cost, an ops lead who remembers the rollout and the person who used the product every day, each one modelled on how they actually think.</p>
-          <p class="stage" data-from="0.52" data-to="0.86">Then we hand them your pitch and let them push back, one objection at a time, until every concern has an answer worth saying out loud.</p>
-          <p class="stage" data-from="0.86" data-to="1.01">So when your rep finally calls, the hard questions have already been asked (and answered). Most churn reports tell you who left; we tell you how the conversation will go.</p>
+      <div class="vis stage warm1">
+        <div class="card g" style="top:48px;left:8%;width:84%;padding-bottom:8px">
+          <div style="display:flex;gap:8px;padding-bottom:12px;font-size:13px"><b style="font-weight:600">Meridian Pay</b><span style="color:var(--muted)">Churned customers</span></div>
+          <div class="lrow"><span style="width:12px;color:var(--muted)">1</span><span class="av">FF</span><span style="flex:1;font-weight:500">Falcon Freight</span><span style="width:38%;font-size:12px;color:var(--muted)">Pricing after renewal</span><span class="score">92</span></div>
+          <div class="lrow"><span style="width:12px;color:var(--muted)">2</span><span class="av">NC</span><span style="flex:1;font-weight:500">Noor Clinics</span><span style="width:38%;font-size:12px;color:var(--muted)">Missing multi-branch reporting</span><span class="score">88</span></div>
+          <div class="lrow"><span style="width:12px;color:var(--muted)">3</span><span class="av">HR</span><span style="flex:1;font-weight:500">Harbour Retail</span><span style="width:38%;font-size:12px;color:var(--muted)">Champion left</span><span class="score">84</span></div>
         </div>
-        <div class="tally" aria-live="polite"><b id="raised">0</b><span>objections raised</span><b id="answered" class="sol">0</b><span>answered</span></div>
+        <div class="card g" style="top:62%;left:18%;width:72%;transform:translateY(-50%)"><div style="font-size:12px;color:var(--muted)">Opening line · Falcon Freight</div><div style="margin-top:4px;font-size:14px;line-height:1.4;color:var(--ink)">You left over renewal pricing. That has changed.</div></div>
+        <div class="chips" style="bottom:28px;left:18%"><span class="chip g">Call: Head of Operations</span><span class="chip dark">Score 92</span></div>
       </div>
-      <canvas id="web" aria-label="Signals from emails, tickets, usage and call notes come together into three simulated decision makers, a CFO, an ops lead and a daily user, who debate the pitch until each objection is answered"></canvas>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- WHAT LANDS ON YOUR DESK -->
-  <section class="desk" id="desk" data-field="desk">
-    <div class="desk-copy">
-      <h2 class="display-m">
-        <span class="ln" data-xdrift="-0.06">What lands</span>
-        <span class="ln sol" data-xdrift="0.06">on your desk.</span>
-      </h2>
-      <p class="lead reveal">A ranked list your sales team can use on Monday morning, with the reason each account left, whether that reason still holds, and a line on why now is the right time.</p>
+<section class="screen" aria-labelledby="f2">
+  <div class="wrap">
+    <div class="feat flip">
+      <div class="copy">
+        <span class="pill gl">Closed-lost deals</span>
+        <h3 id="f2">Reopen the deals<br>worth a second go</h3>
+        <div data-acc data-auto data-i="0">
+          <div class="acc open"><button type="button" aria-expanded="true">Call now, wait or leave it</button><div class="body"><div><p>Every lost deal gets a decision, and the reason behind it.</p></div></div></div>
+          <div class="acc"><button type="button" aria-expanded="false">Comes back when the date they gave arrives</button><div class="body"><div><p>"Call us after March" is kept. The deal returns to the list on its own when the date passes.</p></div></div></div>
+          <div class="acc"><button type="button" aria-expanded="false">Spots a rival contract up for renewal</button><div class="body"><div><p>Lost to a rival? We estimate when that contract renews and bring the deal back in time.</p></div></div></div>
+        </div>
+      </div>
+      <div class="vis stage warm2">
+        <div class="card g" style="top:48px;left:8%;width:84%;padding:20px 22px">
+          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;align-items:baseline"><span class="disp" style="font-size:20px">Tamrah Logistics</span><span style="font-size:12px;color:var(--olive)">Lost 14 Mar · AED 96,000</span></div>
+          <div class="lbl" style="margin-top:16px">WHY IT WAS LOST</div>
+          <div style="margin-top:6px;font-size:14px;color:var(--ink)">Price. Went with a cheaper rival.</div>
+          <div class="lbl" style="margin-top:16px">WHAT HAS CHANGED</div>
+          <div style="margin-top:8px;display:grid;gap:8px;font-size:13px;color:var(--olive)"><span>The rival raised its fees for logistics merchants</span><span>A new head of sales joined in December</span></div>
+        </div>
+        <div class="card g" style="top:64%;left:18%;width:72%;transform:translateY(-50%);display:flex;justify-content:space-between;align-items:center;gap:12px"><div><div style="font-size:12px;color:var(--muted)">Decision</div><div style="margin-top:4px;font-size:15px;font-weight:500">Call now</div></div><span class="chip dark" style="color:var(--sun)">Winnable now</span></div>
+        <div class="chips" style="bottom:28px;left:18%"><span class="chip g">Waiting for their date: 19</span><span class="chip g">Still a bad fit: 8</span></div>
+      </div>
     </div>
-    <div class="ledger" role="table" aria-label="Sample win-back list">
-      <div class="lrow head" role="row"><span role="columnheader">Rank</span><span role="columnheader">Company</span><span role="columnheader">Why they left</span><span role="columnheader">Why now</span><span role="columnheader">Priority</span></div>
-      <div class="lrow top" role="row" data-slide><span>01</span><span class="co">Harbor Logistics FZE</span><span>No invoicing API</span><span>The API shipped and they are hiring finance roles</span><span class="pri hot">Hot</span></div>
-      <div class="lrow" role="row" data-slide><span>02</span><span class="co">Palm Row Clinics<em>Acquired by a larger group</em></span><span>Onboarding stalled</span><span>New owner with a bigger budget</span><span class="pri hot">Hot</span></div>
-      <div class="lrow" role="row" data-slide><span>03</span><span class="co">Saffron Lane Cafés</span><span>Said price but never used it</span><span>A smaller plan now fits them</span><span class="pri">Warm</span></div>
-      <div class="lrow" role="row" data-slide><span>04</span><span class="co">Qasr Interiors</span><span>Went to a competitor</span><span>That competitor just raised prices</span><span class="pri">Warm</span></div>
-      <p class="ledger-note">Sample rows</p>
-    </div>
-  </section>
+  </div>
+</section>
 
-  <!-- WHAT IT WILL NOT DO -->
-  <section class="wont" id="wont" data-field="wont">
-    <h2 class="display-m">
-      <span class="ln" data-xdrift="-0.06">What we</span>
-      <span class="ln" data-xdrift="0.06"><span class="sol">will not</span> do.</span>
-    </h2>
-    <ol class="nots">
-      <li class="not"><span class="strike">Pitch someone who still pays you</span><p>Live customers and anyone you have chosen to stop working with are kept off the list from the start.</p></li>
-      <li class="not"><span class="strike">Invent a reason</span><p>If we cannot back a reason with what the account said or did, we say we do not know.</p></li>
-      <li class="not"><span class="strike">Contact your customers</span><p>Your team makes the call. We never contact your customers, and nothing goes out from us.</p></li>
-    </ol>
-  </section>
+<section class="screen" id="rehearse" aria-labelledby="f3">
+  <div class="wrap">
+    <div class="feat">
+      <div class="copy">
+        <span class="pill gl">Both lists</span>
+        <h3 id="f3">Walk into the call<br>knowing the pushback</h3>
+        <div data-acc data-auto data-i="0">
+          <div class="acc open"><button type="button" aria-expanded="true">Three objections, three starting answers</button><div class="body"><div><p>A simulated buying committee argues with your pitch before your rep picks up the phone.</p></div></div></div>
+          <div class="acc"><button type="button" aria-expanded="false">What is still open</button><div class="body"><div><p>The objections no answer settled yet, so nobody is caught off guard.</p></div></div></div>
+          <div class="acc"><button type="button" aria-expanded="false">What to decide before the call</button><div class="body"><div><p>Pricing, support or migration help: the calls your team should make first.</p></div></div></div>
+        </div>
+      </div>
+      <div class="vis stage warm1">
+        <div style="position:absolute;top:44px;left:7%;right:7%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px">
+          <div class="g" style="border-radius:16px;padding:12px"><div class="lbl">OWNER</div><div style="margin-top:4px;font-size:13px;font-weight:500">Managing director</div></div>
+          <div class="g" style="border-radius:16px;padding:12px"><div class="lbl">FINANCE</div><div style="margin-top:4px;font-size:13px;font-weight:500">Finance director</div></div>
+          <div class="g" style="border-radius:16px;padding:12px"><div class="lbl">NEW LEADER</div><div style="margin-top:4px;font-size:13px;font-weight:500">Head of sales</div></div>
+          <div class="g" style="border-radius:16px;padding:12px"><div class="lbl">ADVOCATE</div><div style="margin-top:4px;font-size:13px;font-weight:500">Sceptic</div></div>
+        </div>
+        <div class="card g" style="top:34%;left:7%;width:70%"><div style="font-size:12px;color:var(--muted)">Finance director</div><div style="margin-top:4px;font-size:14px;color:var(--ink)">"Switching costs more than we save."</div></div>
+        <div class="card g" style="top:52%;left:23%;width:70%"><div style="font-size:12px;color:var(--muted)">Starting answer</div><div style="margin-top:4px;font-size:14px;color:var(--ink)">Show the saving at their volume, net of setup.</div></div>
+        <div class="card g" style="top:70%;left:7%;width:70%"><div style="font-size:12px;color:var(--muted)">Sceptic</div><div style="margin-top:4px;font-size:14px;color:var(--ink)">"The rival works. Why take the risk?"</div></div>
+      </div>
+    </div>
+  </div>
+</section>
 
-  <!-- FAQ -->
-  <section class="faq" id="faq" data-field="faq">
-    <div class="faq-head">
-      <span class="eyebrow sol">Questions</span>
-      <h2 class="display-m">Before you<br><span class="sol">book a call.</span></h2>
+<!-- 6 CRMS + GET STARTED -->
+<style>
+.tiles{margin-top:28px;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:10px}
+.tile{height:92px;border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:10px;text-align:center}
+.tile img{height:30px;width:auto;max-width:86%;object-fit:contain}
+.tile span{font-size:13px;color:var(--olive)}
+.steps-wrap{display:grid;grid-template-columns:minmax(0,330px) minmax(0,1fr);gap:48px;margin-top:24px;align-items:start}
+.step{padding:8px 0 12px;border-bottom:1px solid var(--line)}
+.step .disp{font-size:26px}
+.step div:last-child{margin-top:4px;font-size:14px;color:var(--olive)}
+.setup{height:clamp(260px,32svh,300px)}
+.setup .card{position:absolute;border-radius:22px;padding:20px}
+@media (max-width:1000px){.tiles{grid-template-columns:repeat(3,minmax(0,1fr))}.steps-wrap{grid-template-columns:1fr}}
+@media (max-width:700px){.setup{height:auto;min-height:420px}.setup .card{left:16px!important;right:16px!important;width:auto!important}}
+</style>
+<section class="screen" aria-labelledby="crm-title">
+  <div class="wrap">
+    <div class="rule"></div>
+    <h2 id="crm-title" style="margin-top:28px">Works with your CRM</h2>
+    <p class="lead">Connect it, or send an export. Any of these, or a plain spreadsheet.</p>
+    <div class="tiles">
+      <div class="tile gl"><img src="/assets/logos/hubspot.svg" alt=""><span>HubSpot</span></div>
+      <div class="tile gl"><img src="/assets/logos/salesforce.svg" alt=""><span>Salesforce</span></div>
+      <div class="tile gl"><img src="/assets/logos/pipedrive.svg" alt=""><span>Pipedrive</span></div>
+      <div class="tile gl"><img src="/assets/logos/zoho.svg" alt=""><span>Zoho</span></div>
+      <div class="tile gl"><img src="/assets/logos/monday.svg" alt=""><span>monday.com</span></div>
+      <div class="tile gl"><img src="/assets/logos/odoo.svg" alt=""><span>Odoo</span></div>
+      <div class="tile gl"><img src="/assets/logos/excel.svg" alt=""><span>Excel</span></div>
+      <div class="tile gl"><img src="/assets/logos/googlesheets.svg" alt=""><span>Google Sheets</span></div>
+      <div class="tile gl"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 30 30" fill="none" stroke="#312c21" stroke-width="1.6"><path d="M8 3h10l6 6v18H8z"/><path d="M18 3v6h6M11 17h10M11 21h10M11 13h4"/></svg><span>Any CSV</span></div>
     </div>
-    <div class="faq-panel glass reveal">
-      <details class="qa" open><summary>How do you win back lost B2B customers?</summary><p>Work account by account. Take off anyone you should not contact, check who each account is today, find the real reason it left and look for what has changed since. Put forward only the accounts with a clear reason to call, rehearse the objections, then have the person they will listen to make the call.</p><p class="qa-more"><a href="/how-to-win-back-lost-b2b-customers">Read more: how to win back lost B2B customers, step by step</a></p></details>
-      <details class="qa"><summary>Can we do win-back research in-house with our CRM or AI?</summary><p>You can pull a list from your CRM, but a list is not the work. Every account needs checking: who they are today, why they really left, whether that reason has expired and who should take the call. With a short list, do it yourself this week. With a long one, it needs a real owner.</p><p class="qa-more"><a href="/win-back-research-in-house">Read more: doing win-back research in-house with your CRM or AI</a></p></details>
-      <details class="qa"><summary>Why would a lost account come back?</summary><p>Most accounts leave for a reason that does not last. The person who pushed to drop you leaves, the missing feature ships, the budget resets. When that reason expires, they already know you, which makes them a warmer conversation than any stranger.</p><p class="qa-more"><a href="/why-lost-b2b-customers-come-back">Read more: why lost B2B customers come back</a></p></details>
-      <details class="qa"><summary>Who is Intellible for?</summary><p>Commercial, marketing and customer success teams at B2B companies who want to know why accounts churned and which ones are worth winning back. Each team uses the intelligence differently:</p><ul><li><strong>Commercial teams</strong> get a ranked list of who to call this week, why now and how to open the conversation.</li><li><strong>Marketing teams</strong> see the real reasons accounts left, so messaging speaks to what has changed since.</li><li><strong>Customer success teams</strong> learn which problems drove the churn, so they can fix them and look after a returning account properly.</li></ul></details>
-      <details class="qa"><summary>Can you leave out accounts we're glad to lose?</summary><p>Yes. Blacklisted accounts, payment-suspended accounts, live customers and anyone else you name are taken off the list before any work starts.</p></details>
+    <div class="rule" style="margin-top:40px"></div>
+    <h2 style="margin-top:32px">Get started in three steps</h2>
+    <div class="steps-wrap">
+      <div>
+        <div class="step"><div class="disp">1.</div><div>Connect your CRM or upload a file</div></div>
+        <div class="step"><div class="disp">2.</div><div>We research every lost account and deal</div></div>
+        <div class="step"><div class="disp">3.</div><div>You get a ranked call list</div></div>
+      </div>
+      <div class="setup stage warm3">
+        <div class="card g" style="top:28px;left:6%;width:42%">
+          <div style="font-size:15px;font-weight:600">Connect your CRM</div>
+          <div style="margin-top:14px;height:38px;border-radius:999px;background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.8)"></div>
+          <div style="margin-top:10px;height:40px;border-radius:999px;background:var(--ink);color:var(--cream);font-size:13px;display:grid;place-items:center">Connect</div>
+          <div style="margin-top:14px;height:64px;border-radius:16px;border:1px dashed rgba(49,44,33,.35);display:grid;place-items:center;font-size:12px;color:var(--olive)">or upload CSV / Excel</div>
+        </div>
+        <div class="card g" style="top:56px;left:52%;width:42%">
+          <div style="font-size:12px;color:var(--muted)">Mapped from your export</div>
+          <div style="margin-top:10px;display:grid;gap:8px;font-size:13px;color:var(--olive)"><span>Account name → Company</span><span>Closed lost reason → Reason on file</span><span>Notes → Call and email notes</span><span>Amount → Annual value</span></div>
+        </div>
+      </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- CLOSE -->
-  <section class="close" id="close" data-field="close">
-    <h2 class="manifesto">
-      <span class="mask"><span>Some of them were</span></span>
-      <span class="mask"><span class="sol">always coming back;</span></span>
-      <span class="mask"><span>someone just</span></span>
-      <span class="mask"><span>has to ask.</span></span>
-    </h2>
-    <p class="pilot reveal">Start with an audit to see what your lost accounts are worth.</p>
-    <div class="cta-row reveal">
-      <a class="cta-main" href="https://calendly.com/vikrant-intellible/30min" target="_blank" rel="noopener">Book a strategy call <span aria-hidden="true">↗</span></a>
-      <button class="text-btn" id="talk-open"><span aria-hidden="true">→</span> Get in touch</button>
+<!-- 7 WHAT YOU GET -->
+<style>
+.gets{margin-top:44px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.get{min-height:240px;border-radius:24px;padding:26px;display:flex;flex-direction:column;justify-content:space-between;gap:28px}
+.get .disp{font-size:clamp(22px,2vw,26px);line-height:1.15}
+.get p{margin:0;font-size:14px;line-height:1.5;color:var(--muted);max-width:270px}
+@media (max-width:900px){.gets{grid-template-columns:1fr}.get{min-height:0}}
+</style>
+<section class="screen" aria-labelledby="get-title">
+  <div class="wrap">
+    <div class="rule"></div>
+    <h2 id="get-title" style="margin-top:36px">A call list your team can work today</h2>
+    <p class="lead">Every account comes with its score, the reasons behind it, and who to call. Plus the bigger picture.</p>
+    <div class="gets">
+      <div class="get gl"><div class="disp">Ranked call list</div><p>Lost customers and lost deals worth a call, with the reasons for every score.</p></div>
+      <div class="get gl"><div class="disp">Why customers really left</div><p>The top reasons for churn, so your CS team can protect the accounts you still have.</p></div>
+      <div class="get gl"><div class="disp">Missing features, with revenue at stake</div><p>What lost customers and prospects needed, and what it was worth.</p></div>
     </div>
-    <div class="mosaic close-mosaic" aria-hidden="true">
-      <div class="tile k1" data-speed="0.12" style="background-image:url(img_dunes_c.webp)"></div>
-      <div class="tile k2" data-speed="-0.1" style="background-image:url(img_dunes_a.webp)"></div>
-      <div class="tile k3" data-speed="0.22" style="background-image:url(img_dunes_b.webp)"></div>
-      <div class="tile k4" data-speed="-0.16" style="background-image:url(img_arc.webp)"></div>
-      <div class="tile k5" data-speed="0.3" style="background-image:url(img_dunes_c.webp)"></div>
+  </div>
+</section>
+
+<!-- 8 FAQ -->
+<style>
+#faq{background:linear-gradient(180deg,var(--bg),var(--bg2));padding-bottom:84px}
+#faq .acc>button{font-family:Archivo,sans-serif;font-size:clamp(19px,2vw,24px);color:var(--ink);padding:18px 0}
+#faq .acc>button::after{content:"+";flex:none;width:34px;height:34px;border-radius:999px;display:grid;place-items:center;font:400 18px "Inter Tight";background:linear-gradient(135deg,rgba(255,255,255,.8),rgba(250,246,236,.5));border:1px solid rgba(205,201,181,.6);transition:transform .25s}
+#faq .acc.open>button::after{transform:rotate(45deg)}
+#faq .acc.open>button::before{display:none}
+#faq .acc .body p{max-width:640px;font-size:15px}
+</style>
+<section class="screen" id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <h2 id="faq-title" style="font-size:16px;color:var(--faint);letter-spacing:0">Questions</h2>
+    <div data-acc data-i="0" style="margin-top:16px">
+      <div class="acc open"><button type="button" aria-expanded="true">Do you contact our customers?</button><div class="body"><div><p>Not in the audit. You get the research and your team makes the call. With Win-back calling, coming soon, calls go out in your name and only with your approval.</p></div></div></div>
+      <div class="acc"><button type="button" aria-expanded="false">Does one audit cover churned customers and lost deals?</button><div class="body"><div><p>Yes. One audit covers both, for one price: the customers who left and the deals that never closed.</p></div></div></div>
+      <div class="acc"><button type="button" aria-expanded="false">What do you need from us?</button><div class="body"><div><p>Connect your CRM, or send a CSV or Excel export of your churned accounts and closed-lost deals.</p></div></div></div>
+      <div class="acc"><button type="button" aria-expanded="false">Where does the list go?</button><div class="body"><div><p>Into your CRM, or as a file. However you prefer.</p></div></div></div>
+      <div class="acc"><button type="button" aria-expanded="false">How is this different from churn prevention?</button><div class="body"><div><p>Churn prevention works on current customers. We work on the ones who already left, and the deals that never closed.</p></div></div></div>
+      <div class="acc"><button type="button" aria-expanded="false">What does it cost?</button><div class="body"><div><p>The Win-back audit is US$1,200 one-off, excluding VAT. It covers churned customers and closed-lost deals.</p></div></div></div>
+      <div class="acc"><button type="button" aria-expanded="false">What else do we get?</button><div class="body"><div><p>The top reasons for churn and the missing features with revenue at stake.</p></div></div></div>
     </div>
-  </section>
+  </div>
+</section>
+
+<!-- 9 CLOSE + FOOTER -->
+<style>
+.close{background:var(--bg2);justify-content:space-between;padding-bottom:40px}
+.close-box{position:relative;z-index:1;margin:auto;text-align:center;padding:28px clamp(20px,4vw,44px);border-radius:28px;display:flex;flex-direction:column;align-items:center;gap:18px}
+.close-box .disp{font-size:clamp(22px,2.4vw,30px);line-height:1.2}
+.close .foot{position:relative;z-index:1}
+</style>
+<section class="screen close" aria-labelledby="close-title">
+  <div class="waves" aria-hidden="true">
+    <svg viewBox="0 0 1440 800" preserveAspectRatio="none">
+      <defs>
+        <linearGradient id="wA" x1="0" x2="1"><stop offset="0" stop-color="#ffb43d" stop-opacity=".9"/><stop offset=".55" stop-color="#ff9d00" stop-opacity=".75"/><stop offset="1" stop-color="#ffe2b0" stop-opacity=".5"/></linearGradient>
+        <linearGradient id="wB" x1="0" x2="1"><stop offset="0" stop-color="#ffd9a0" stop-opacity=".4"/><stop offset=".45" stop-color="#e34608" stop-opacity=".8"/><stop offset="1" stop-color="#ff7a3d" stop-opacity=".7"/></linearGradient>
+        <filter id="wblur" x="-10%" y="-40%" width="120%" height="180%"><feGaussianBlur stdDeviation="22"/></filter>
+      </defs>
+      <g filter="url(#wblur)">
+        <path d="M-40 250 C300 300 560 420 820 470 S1240 560 1480 600 L1480 700 C1220 650 980 600 760 560 S280 420 -40 360 Z" fill="url(#wA)"/>
+        <path d="M-40 640 C260 600 560 520 800 440 S1220 300 1480 250 L1480 330 C1240 380 1000 460 780 520 S260 680 -40 720 Z" fill="url(#wB)"/>
+      </g>
+    </svg>
+  </div>
+  <div class="close-box g">
+    <div class="disp" id="close-title">See which lost customers and deals are worth calling</div>
+    <a class="btn btn-dark" href="https://calendly.com/vikrant-intellible/30min">Book a call</a>
+  </div>
+  <footer class="wrap foot">
+    <div><div class="mark" style="font-size:15px">INTELLIBLE</div><div style="margin-top:10px;color:var(--muted)">Win-back research for churned customers and closed-lost deals</div></div>
+    <nav aria-label="Footer"><a href="/how-it-works">How it works</a><a href="/pricing">Pricing</a><a href="/faq">FAQ</a><a href="/about">About</a><a href="/glossary">Glossary</a><a href="/win-back-intelligence">Guides</a><a href="https://www.linkedin.com/company/intellible/">LinkedIn</a><a href="https://calendly.com/vikrant-intellible/30min">Book a call</a><span class="meta">vikrant@intellible.io · © 2026 Intellible, Dubai</span></nav>
+  </footer>
+</section>
 </main>
 
-<footer class="foot">
-  <span class="mark">INTELLIBLE</span>
-  <span class="foot-links"><span class="foot-mail">vikrant@intellible.io</span><a href="https://www.linkedin.com/company/intellible/" target="_blank" rel="noopener">LinkedIn</a><a href="/audit">Take the audit</a><a href="/about">About</a><a href="/faq">FAQ</a><a href="/glossary">Glossary</a></span>
-  <span class="muted">© 2026 Intellible, Dubai. Founded by <a href="/founder">Vikrant Sharma</a>.</span>
-</footer>
-
-<div class="talk-overlay" id="talk-overlay" aria-hidden="true">
-  <div class="film-backdrop" data-talk-close></div>
-  <div class="talk-panel glass" role="dialog" aria-modal="true" aria-labelledby="talk-title">
-    <button class="film-close glass" type="button" data-talk-close aria-label="Close">✕</button>
-    <form id="talk-form" novalidate>
-      <p class="eyebrow talk-eyebrow">Get in touch</p>
-      <h3 class="talk-title" id="talk-title">Let's talk about your lost revenue.</h3>
-      <input type="hidden" name="access_key" value="2184c152-058a-43da-b74d-049748d2c407">
-      <input type="hidden" name="subject" value="New interest in Intellible">
-      <input type="hidden" name="from_name" value="Intellible website">
-      <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <label class="talk-label" for="talk-email">Your work email</label>
-      <input class="talk-input" id="talk-email" type="email" name="email" required autocomplete="email" placeholder="you@company.com">
-      <label class="talk-label" for="talk-msg">Anything to add <span class="opt">Optional</span></label>
-      <textarea class="talk-input talk-msg" id="talk-msg" name="message" rows="3" maxlength="1500" placeholder="Tell us a bit about your company, or just say hi!"></textarea>
-      <p class="talk-err" id="talk-err" role="alert"></p>
-      <button class="talk-send" type="submit" id="talk-send">Send</button>
-    </form>
-    <div class="talk-done" id="talk-done" hidden>
-      <p class="eyebrow talk-eyebrow">Sent</p>
-      <h3 class="talk-title">Thanks, I'll be in touch.</h3>
-    </div>
-  </div>
+<div class="askbar">
+  <a href="#faq" class="g" data-ask><span>Do you contact our customers?</span><b><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="#eeeadc" stroke-width="1.6"><path d="M6 10V2M2.5 5.5 6 2l3.5 3.5"/></svg></b></a>
+  <a class="btn btn-dark" href="https://calendly.com/vikrant-intellible/30min">Book a call</a>
 </div>
 
-<script src="lenis.min.js"></script>
-<script src="main.js"></script>
+<dialog class="vd" aria-label="Intellible demo video">
+  <button type="button" class="x" aria-label="Close video">×</button>
+  <video controls playsinline preload="none"></video>
+</dialog>
+
+<script src="/assets/site.js"></script>
 </body>
 </html>

@@ -1,15 +1,21 @@
 # Intellible
 
-> Intellible is a win-back intelligence service for B2B teams. We find which lost accounts are worth winning back, why they left, what's changed and how to open the call. Your team makes the call. We never contact your customers.
+> Intellible is a win-back intelligence service for B2B teams. We research your churned customers and your closed-lost deals, and hand you a ranked call list of the ones worth winning back: why each one left, what has changed and how to open the call. You get the research and your team makes the call.
 
 ## Who it is for
 Heads, VPs and directors of sales, revenue, customer success, marketing and growth at B2B companies whose own customers are businesses, from SMB to mid-market. Focus: B2B SaaS, fintech, edtech payments, foodtech and cloud kitchen operators across the UAE, KSA, the GCC and the EU.
 
 ## How it works
-You share your lost accounts. We read each account's public signals (leadership changes, funding, launches, hiring), work out the likely reason it left and what has changed since, and rank which ones are worth winning back. For each account you get the reason it left, what changed, why now, who to contact and how to open the call.
+Connect your CRM, or send a CSV or Excel export. We work through every churned customer and closed-lost deal: who it is today, why it really said no (checked by two witnesses: the notes, and how the account used the product or how the deal moved), and what has changed since, using public signals dated after the loss. Each one gets a score with the reasons behind it and a decision: call now, find out first, wait or leave it. You get a ranked call list in your CRM or as a file, with the reason, what changed, why now, who to contact, an opening line and a rehearsal of the likely objections. Plus the top churn reasons and the missing features with revenue at stake.
 
-## How it starts
-Start with an audit to see what your lost accounts are worth. Then keep us running in the background, so none worth winning back slips past again. Book a call to talk scope and pricing: https://calendly.com/vikrant-intellible/30min
+## Contacting customers
+Not in the audit. You get the research and your team makes the call. With Win-back calling, coming soon, calls go out in your name and only with your approval.
+
+## Pricing
+- Win-back audit: US$1,200 one-off, excl. VAT. Covers churned customers and closed-lost deals.
+- Ongoing win-back intelligence: the audit, refreshed as new accounts churn and new deals are lost. Ask on a call.
+- Win-back calling: calls to your lost customers in your name, from your numbers, booked with your team. Ask on a call.
+- Book a call: https://calendly.com/vikrant-intellible/30min
 
 ## Company
 - Based in Dubai, UAE. Founded in August 2026.
@@ -18,11 +24,13 @@ Start with an audit to see what your lost accounts are worth. Then keep us runni
 - Email: vikrant@intellible.io
 
 ## Pages
-- [Home](https://www.intellible.io/): what Intellible does, how it works and FAQs
+- [Home](https://www.intellible.io/): what Intellible does for churned customers and closed-lost deals, with FAQs
+- [How it works](https://www.intellible.io/how-it-works): the five stages, from your CRM to a ranked call list
+- [Pricing](https://www.intellible.io/pricing): one audit covers both, US$1,200 one-off, excl. VAT
 - [About Intellible](https://www.intellible.io/about): key facts, how it works, who it is for and who runs Intellible
 - [Vikrant Sharma, founder](https://www.intellible.io/founder): the founder's background and why he started Intellible
-- [The lost accounts audit](https://www.intellible.io/audit): a ten-minute, five-question exercise for your churned list
-- [What is win-back intelligence?](https://www.intellible.io/win-back-intelligence): the definition, how it differs from nearby approaches, the six steps, sample output and FAQs
+- [The lost accounts check](https://www.intellible.io/audit): a ten-minute, five-question check you can run yourself on five lost customers or deals
+- [What is win-back intelligence?](https://www.intellible.io/win-back-intelligence): the definition, how it differs from nearby approaches, churned customers and closed-lost deals, the six steps, the output and FAQs
 - [Questions about Intellible](https://www.intellible.io/faq): every question we get asked about Intellible, with answers
 - [Win-back glossary](https://www.intellible.io/glossary): plain definitions of the terms behind win-back intelligence, as Intellible uses them
 
