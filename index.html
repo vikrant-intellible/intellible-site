@@ -9,6 +9,11 @@
 <title>Intellible: win-back intelligence for B2B teams</title>
 <meta name="description" content="We research every churned account and closed-lost deal, and hand you a ranked call list of the ones worth winning back.">
 <link rel="canonical" href="https://www.intellible.io/">
+<link rel="preload" as="image" href="/assets/video/poster-vertical-540.webp" type="image/webp" fetchpriority="high" media="(max-width: 700px) and (max-resolution: 2dppx)">
+<link rel="preload" as="image" href="/assets/video/poster-vertical-720.webp" type="image/webp" fetchpriority="high" media="(max-width: 700px) and (min-resolution: 2.01dppx)">
+<link rel="preload" as="image" href="/assets/video/poster-1280.webp" type="image/webp" fetchpriority="high" media="(min-width: 701px)">
+<link rel="preload" href="/Archivo-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/InterTight-Variable.woff2" as="font" type="font/woff2" crossorigin>
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.intellible.io/">
 <meta property="og:site_name" content="Intellible">
@@ -198,9 +203,157 @@
 </script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23010001'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23ff9d00'/%3E%3C/svg%3E">
 <meta name="theme-color" content="#fbfaf6">
-<link rel="preload" href="/Archivo-Variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/InterTight-Variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css">
+<!-- Inlined copy of /assets/site.css (removes a render-blocking request on the home page). If you edit assets/site.css, copy it here too. -->
+<style>
+/* VOICE: analyst calm, short lines, no hype.
+   IDEA: a research brief laid on warm glass; Handhold's screen rhythm.
+   PICTURE: real product fragments (lists, decisions, rehearsals) on grainy sun/ember fields.
+   COLOUR and TYPE: warm off-white, near-black ink, sun #ff9d00 and ember #e34608 as light. Archivo headlines, Inter Tight body.
+   LAYOUT: one idea per full screen, scroll-snapped on desktop; stacked and free-scrolling on phones. */
+@font-face{font-family:Archivo;src:url(/Archivo-Variable.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Inter Tight";src:url(/InterTight-Variable.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--bg:#fbfaf6;--bg2:#f1eee6;--ink:#010001;--ink2:#161210;--olive:#312c21;--muted:#5e594a;--faint:#777464;--line:#e6e1d0;--sun:#ff9d00;--ember:#e34608;--cream:#eeeadc;--head:64px;--pad:clamp(20px,4.4vw,56px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:var(--head);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink2);font:16px/1.55 "Inter Tight","Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+img,video,svg{display:block;max-width:100%}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--sun);outline-offset:3px;border-radius:8px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* snap: desktop only, where a 1280x800-class screen holds each section whole */
+@media (min-width:900px) and (min-height:680px){html{scroll-snap-type:y mandatory}.screen{min-height:100svh;scroll-snap-align:start}}
+.screen{position:relative;padding:calc(var(--head) + 24px) var(--pad) 40px;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+.wrap{width:100%;max-width:1168px;margin:0 auto}
+
+/* glass */
+.g{background:linear-gradient(135deg,rgba(255,255,255,.52),rgba(255,255,255,.17));-webkit-backdrop-filter:blur(22px) saturate(160%);backdrop-filter:blur(22px) saturate(160%);border:1px solid rgba(255,255,255,.72);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 16px 44px rgba(140,70,0,.13)}
+.gl{background:linear-gradient(135deg,rgba(255,255,255,.78),rgba(250,246,236,.48));-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border:1px solid rgba(205,201,181,.55);box-shadow:inset 0 1px 0 #fff,0 10px 30px rgba(49,44,33,.06)}
+.warm1{background:radial-gradient(110% 90% at 15% 20%,#ffd28a 0,rgba(255,210,138,0) 55%),radial-gradient(90% 80% at 85% 35%,#ff9d00 0,rgba(255,157,0,0) 60%),radial-gradient(80% 70% at 70% 95%,#e34608 0,rgba(227,70,8,0) 60%),#f6d9a8}
+.warm2{background:radial-gradient(100% 90% at 80% 15%,#ffe2b0 0,rgba(255,226,176,0) 55%),radial-gradient(90% 80% at 15% 60%,#e34608 0,rgba(227,70,8,0) 58%),radial-gradient(80% 70% at 80% 95%,#ff9d00 0,rgba(255,157,0,0) 60%),#f1c48f}
+.warm3{background:radial-gradient(100% 80% at 50% 10%,#fff1d6 0,rgba(255,241,214,0) 60%),radial-gradient(90% 80% at 10% 90%,#ffb43d 0,rgba(255,180,61,0) 60%),radial-gradient(90% 80% at 95% 70%,#c54616 0,rgba(197,70,22,0) 55%),#f3cf9c}
+.stage{position:relative;border-radius:24px;overflow:hidden;isolation:isolate}
+.stage::after{content:"";position:absolute;inset:0;z-index:-1;opacity:.35;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .2 0 0 0 0 .1 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* type */
+h1,h2,h3,.disp{font-family:Archivo,"Arial Narrow",sans-serif;font-weight:500;letter-spacing:-.025em;color:var(--ink);margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,5.6vw,68px);line-height:1.04}
+h2{font-size:clamp(30px,3.4vw,40px);line-height:1.1}
+h3{font-size:clamp(26px,2.6vw,32px);line-height:1.12}
+.lead{margin:12px 0 0;font-size:15px;line-height:1.5;color:var(--muted);max-width:540px}
+.rule{border-top:1px solid var(--line)}
+.pill{display:inline-flex;align-items:center;font-size:13px;font-weight:500;color:var(--olive);padding:7px 14px;border-radius:999px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 20px;border-radius:999px;font-size:14px;font-weight:500;white-space:nowrap;cursor:pointer;border:0;transition:transform .2s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn-dark{background:var(--ink);color:var(--cream)}
+.lbl{font-size:11px;letter-spacing:.06em;color:var(--muted)}
+
+/* header */
+.site-head{position:fixed;inset:0 0 auto;height:var(--head);z-index:20;display:flex;align-items:center;justify-content:space-between;padding:0 var(--pad);background:rgba(251,250,246,.72);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid rgba(230,225,208,.6)}
+.mark{font-family:Archivo,sans-serif;font-weight:600;font-size:17px;letter-spacing:.32em;color:var(--ink)}
+.nav{display:flex;align-items:center;gap:32px;font-size:14px}
+.nav a[aria-current=page]{font-weight:600}
+.nav .btn{height:40px;padding:0 18px}
+@media (max-width:720px){.nav a:not(.btn){display:none}.mark{font-size:15px;letter-spacing:.26em}}
+
+/* accordion */
+.acc{border-top:1px solid var(--line)}
+.acc:last-child{border-bottom:1px solid var(--line)}
+.acc>button{all:unset;box-sizing:border-box;display:flex;width:100%;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;font-size:15px;font-weight:500;color:var(--olive);cursor:pointer;position:relative}
+.acc>button:focus-visible{outline:2px solid var(--sun)}
+.acc.open>button{color:var(--ink)}
+.acc.open>button::before{content:"";position:absolute;left:0;top:-1px;height:1px;background:var(--ink);animation:prog 4.5s linear forwards}
+@keyframes prog{from{width:0}to{width:100%}}
+.acc .body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s ease}
+.acc.open .body{grid-template-rows:1fr}
+.acc .body>div{overflow:hidden}
+.acc .body p{margin:0 0 20px;font-size:14px;line-height:1.5;color:var(--muted);max-width:420px}
+
+/* waves (closing screens) */
+.waves{position:absolute;inset:0;z-index:0;pointer-events:none}
+.waves svg{width:100%;height:100%}
+
+/* footer */
+.foot{border-top:1px solid #e0dbc9;padding-top:32px;display:flex;flex-wrap:wrap;gap:24px 48px;justify-content:space-between;font-size:14px}
+.foot nav{display:flex;flex-wrap:wrap;gap:12px 28px}
+.foot .meta{color:var(--faint)}
+
+/* video dialog */
+.vd{border:0;padding:0;background:transparent;width:min(1100px,94vw);max-height:92svh}
+.vd::backdrop{background:rgba(1,0,1,.72);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.vd video{width:100%;border-radius:18px;background:#000}
+.vd .x{position:absolute;top:-52px;right:0;width:44px;height:44px;border-radius:999px;border:1px solid rgba(255,255,255,.4);background:rgba(1,0,1,.5);color:#eeeadc;font-size:22px;cursor:pointer}
+
+/* phones: product fragments stack instead of floating */
+@media (max-width:900px){
+  .vis,.setup,.svis{height:auto!important;min-height:0!important;display:flex;flex-direction:column;gap:12px;padding:20px 14px}
+  .vis>*,.setup>*,.svis>*{position:relative!important;inset:auto!important;top:auto!important;left:auto!important;right:auto!important;bottom:auto!important;width:auto!important;transform:none!important}
+  .vis>div[style*="grid-template-columns:repeat(4"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .svis div[style*="grid-template-columns:repeat(5"]{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+}
+
+/* ---------- article pages (about, faq, glossary, guides) ---------- */
+html.article{scroll-snap-type:none!important}
+.a-hero{position:relative;padding:calc(var(--head) + clamp(40px,7vw,88px)) var(--pad) clamp(36px,5vw,56px);overflow:hidden}
+.a-hero::before{content:"";position:absolute;right:-12%;top:-30%;width:62%;height:150%;background:radial-gradient(closest-side,rgba(255,157,0,.22),rgba(227,70,8,.08),rgba(251,250,246,0));filter:blur(10px);pointer-events:none}
+.a-hero .wrap{position:relative}
+.crumbs{display:flex;flex-wrap:wrap;gap:6px;font-size:13px;color:var(--faint);margin-bottom:22px}
+.crumbs a:hover{color:var(--ink)}
+.a-hero h1{font-size:clamp(34px,4.6vw,56px);max-width:900px}
+.a-lede{margin:20px 0 0;max-width:680px;font-size:clamp(16px,1.4vw,18px);line-height:1.55;color:var(--olive)}
+.a-lede+.a-lede{margin-top:12px;font-size:16px;color:var(--muted)}
+.byline{margin-top:20px;font-size:13px;color:var(--faint)}
+.byline a{text-decoration:underline;text-underline-offset:3px}
+.a-body{display:grid;grid-template-columns:220px minmax(0,1fr);gap:clamp(32px,5vw,72px);padding:0 var(--pad) clamp(56px,7vw,96px);max-width:calc(1168px + 2 * var(--pad));margin:0 auto}
+.a-body.solo{grid-template-columns:minmax(0,1fr)}
+.toc{position:sticky;top:calc(var(--head) + 28px);align-self:start;border-top:1px solid var(--line)}
+.toc a{display:block;padding:10px 0;border-bottom:1px solid var(--line);font-size:13px;line-height:1.35;color:var(--muted)}
+.toc a:hover{color:var(--ink)}
+.prose{max-width:720px;min-width:0}
+.prose h2{font-size:clamp(24px,2.4vw,30px);margin:52px 0 14px;scroll-margin-top:calc(var(--head) + 20px)}
+.prose h2:first-child{margin-top:0}
+.prose h3{font-size:20px;margin:28px 0 8px}
+.prose p,.prose li{font-size:16px;line-height:1.65;color:#2a2620}
+.prose p{margin:0 0 14px}
+.prose ul{margin:0 0 18px;padding-left:20px;display:grid;gap:8px}
+.prose a{text-decoration:underline;text-decoration-color:rgba(227,70,8,.45);text-underline-offset:3px}
+.prose a:hover{text-decoration-color:var(--ember)}
+.tbl{margin:8px 0 22px;border-radius:20px;overflow-x:auto}
+.tbl table{width:100%;border-collapse:collapse;font-size:14px;min-width:560px}
+.tbl th,.tbl td{text-align:left;vertical-align:top;padding:12px 16px;border-top:1px solid rgba(205,201,181,.5)}
+.tbl tr:first-child th{border-top:0;font-size:12px;color:var(--muted);font-weight:500}
+.tbl td,.tbl th{line-height:1.45}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:8px 0 22px}
+.fact{border-radius:18px;padding:16px 18px}
+.fact dt{font-size:12px;color:var(--muted)}
+.fact dd{margin:4px 0 0;font-size:15px;line-height:1.45;color:var(--ink)}
+.terms{display:grid;gap:10px;margin:0}
+.term{border-radius:20px;padding:20px 22px}
+.term dt{font-family:Archivo,sans-serif;font-size:20px;font-weight:500;color:var(--ink);scroll-margin-top:calc(var(--head) + 20px)}
+.term dd{margin:8px 0 0;font-size:15px;line-height:1.6;color:#2a2620}
+.term dd a{display:inline-block;margin-top:6px}
+.faqbox{border-radius:22px;padding:4px 22px;margin:8px 0 22px}
+.faqbox .acc:first-child{border-top:0}.faqbox .acc:last-child{border-bottom:0}
+.faqbox .acc>button{font-size:16px;color:var(--ink);padding:18px 0}
+.faqbox .acc>button::after{content:"+";flex:none;width:30px;height:30px;border-radius:999px;display:grid;place-items:center;font-size:17px;border:1px solid rgba(205,201,181,.7);transition:transform .25s}
+.faqbox .acc.open>button::after{transform:rotate(45deg)}
+.faqbox .acc.open>button::before{display:none}
+.faqbox .acc .body p,.faqbox .acc .body li{max-width:none;font-size:15px;line-height:1.6;color:#2a2620}
+.faqbox .acc .body ul{margin:0 0 16px;padding-left:20px}
+.checks{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin:0 0 28px}
+.check{border-radius:22px;padding:22px;min-height:190px;display:flex;flex-direction:column;gap:10px}
+.check .n{font-family:Archivo,sans-serif;font-size:28px;color:#c54616}
+.check .q{font-family:Archivo,sans-serif;font-size:20px;line-height:1.2;color:var(--ink)}
+.check p{margin:0;font-size:14px;line-height:1.55;color:var(--muted)}
+.related{margin-top:48px}
+.related h2{font-size:16px!important;color:var(--faint);letter-spacing:0;margin:0 0 12px!important}
+.rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
+.rel a{border-radius:18px;padding:16px 18px;font-size:15px;line-height:1.35;text-decoration:none;color:var(--ink);transition:transform .2s}
+.rel a:hover{transform:translateY(-2px)}
+.close.short{min-height:640px}
+@media (max-width:900px){.a-body{grid-template-columns:1fr}.toc{display:none}.facts{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 
@@ -259,9 +412,27 @@
   <div class="hero-frame g">
     <div class="in">
       <video data-hero-video muted loop playsinline autoplay preload="metadata" aria-label="Intellible demo, first seconds, looping without sound"></video>
-      <button type="button" class="play" data-play aria-label="Play the full Intellible demo with sound"><i><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16"><path d="M5 3.2v9.6L13 8z" fill="#010001"/></svg></i>Watch the demo · 2 min</button>
+      <button type="button" class="play" data-play aria-label="Watch the demo · 2 min, full Intellible demo with sound"><i><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16"><path d="M5 3.2v9.6L13 8z" fill="#010001"/></svg></i>Watch the demo · 2 min</button>
     </div>
   </div>
+  <script>
+  // Hero video: vertical cut on phones, wide cut elsewhere. Poster now (it is the LCP element), video file after page load.
+  (function () {
+    var v = document.querySelector('[data-hero-video]');
+    if (!v) return;
+    var phone = matchMedia('(max-width: 700px)').matches;
+    var hiDpi = matchMedia('(min-resolution: 2.01dppx)').matches;
+    var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    v.poster = phone ? (hiDpi ? '/assets/video/poster-vertical-720.webp' : '/assets/video/poster-vertical-540.webp') : '/assets/video/poster-1280.webp';
+    v.closest('.hero-frame').classList.toggle('tall', phone);
+    if (reduce) v.removeAttribute('autoplay');
+    var start = function () {
+      v.src = phone ? '/assets/video/hero-loop-vertical.mp4' : '/assets/video/hero-loop.mp4';
+      if (!reduce) v.play().catch(function () {});
+    };
+    if (document.readyState === 'complete') start(); else addEventListener('load', start, { once: true });
+  })();
+  </script>
 </section>
 
 <!-- 2 RESULT -->
@@ -429,14 +600,14 @@
     <h2 id="crm-title" style="margin-top:28px">Works with your CRM</h2>
     <p class="lead">Connect it, or send an export. Any of these, or a plain spreadsheet.</p>
     <div class="tiles">
-      <div class="tile gl"><img src="/assets/logos/hubspot.svg" alt=""><span>HubSpot</span></div>
-      <div class="tile gl"><img src="/assets/logos/salesforce.svg" alt=""><span>Salesforce</span></div>
-      <div class="tile gl"><img src="/assets/logos/pipedrive.svg" alt=""><span>Pipedrive</span></div>
-      <div class="tile gl"><img src="/assets/logos/zoho.svg" alt=""><span>Zoho</span></div>
-      <div class="tile gl"><img src="/assets/logos/monday.svg" alt=""><span>monday.com</span></div>
-      <div class="tile gl"><img src="/assets/logos/odoo.svg" alt=""><span>Odoo</span></div>
-      <div class="tile gl"><img src="/assets/logos/excel.svg" alt=""><span>Excel</span></div>
-      <div class="tile gl"><img src="/assets/logos/googlesheets.svg" alt=""><span>Google Sheets</span></div>
+      <div class="tile gl"><img src="/assets/logos/hubspot.svg" alt="" width="512" height="149" loading="lazy" decoding="async"><span>HubSpot</span></div>
+      <div class="tile gl"><img src="/assets/logos/salesforce.svg" alt="" width="256" height="180" loading="lazy" decoding="async"><span>Salesforce</span></div>
+      <div class="tile gl"><img src="/assets/logos/pipedrive.svg" alt="" width="512" height="117" loading="lazy" decoding="async"><span>Pipedrive</span></div>
+      <div class="tile gl"><img src="/assets/logos/zoho.svg" alt="" width="512" height="220" loading="lazy" decoding="async"><span>Zoho</span></div>
+      <div class="tile gl"><img src="/assets/logos/monday.svg" alt="" width="256" height="156" loading="lazy" decoding="async"><span>monday.com</span></div>
+      <div class="tile gl"><img src="/assets/logos/odoo.svg" alt="" width="24" height="24" loading="lazy" decoding="async"><span>Odoo</span></div>
+      <div class="tile gl"><img src="/assets/logos/excel.svg" alt="" width="32" height="32" loading="lazy" decoding="async"><span>Excel</span></div>
+      <div class="tile gl"><img src="/assets/logos/googlesheets.svg" alt="" width="24" height="24" loading="lazy" decoding="async"><span>Google Sheets</span></div>
       <div class="tile gl"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 30 30" fill="none" stroke="#312c21" stroke-width="1.6"><path d="M8 3h10l6 6v18H8z"/><path d="M18 3v6h6M11 17h10M11 21h10M11 13h4"/></svg><span>Any CSV</span></div>
     </div>
     <div class="rule" style="margin-top:40px"></div>
@@ -550,6 +721,6 @@
   <video controls playsinline preload="none"></video>
 </dialog>
 
-<script src="/assets/site.js"></script>
+<script defer src="/assets/site.js"></script>
 </body>
 </html>
