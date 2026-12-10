@@ -5,7 +5,7 @@
    LAYOUT: one idea per full screen, scroll-snapped on desktop; stacked and free-scrolling on phones. */
 @font-face{font-family:Archivo;src:url(/Archivo-Variable.woff2) format("woff2");font-weight:100 900;font-display:swap}
 @font-face{font-family:"Inter Tight";src:url(/InterTight-Variable.woff2) format("woff2");font-weight:100 900;font-display:swap}
-:root{--bg:#fbfaf6;--bg2:#f1eee6;--ink:#010001;--ink2:#161210;--olive:#312c21;--muted:#5e594a;--faint:#959180;--line:#e6e1d0;--sun:#ff9d00;--ember:#e34608;--cream:#eeeadc;--head:64px;--pad:clamp(20px,4.4vw,56px)}
+:root{--bg:#fbfaf6;--bg2:#f1eee6;--ink:#010001;--ink2:#161210;--olive:#312c21;--muted:#5e594a;--faint:#777464;--line:#e6e1d0;--sun:#ff9d00;--ember:#e34608;--cream:#eeeadc;--head:64px;--pad:clamp(20px,4.4vw,56px)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:var(--head);-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink2);font:16px/1.55 "Inter Tight","Helvetica Neue",Arial,sans-serif;overflow-x:clip}

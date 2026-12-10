@@ -57,15 +57,7 @@
     }, { threshold: .25 }).observe(closeSec);
   }
 
-  // Hero video: vertical cut on phones, wide cut elsewhere.
-  const hv = document.querySelector('[data-hero-video]');
-  if (hv) {
-    const phone = matchMedia('(max-width: 700px)').matches;
-    hv.poster = phone ? '/assets/video/poster-vertical.jpg' : '/assets/video/poster.jpg';
-    hv.src = phone ? '/assets/video/hero-loop-vertical.mp4' : '/assets/video/hero-loop.mp4';
-    hv.closest('.hero-frame').classList.toggle('tall', phone);
-    if (reduce) hv.removeAttribute('autoplay'); else hv.play().catch(() => {});
-  }
+  // Hero video: set up inline in index.html, right after the element, so the poster (LCP) loads early.
 
   // Full demo in a dialog, with sound and controls.
   const dlg = document.querySelector('.vd');
