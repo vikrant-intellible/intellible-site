@@ -3,9 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("consent","default",{analytics_storage:"denied",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied"});gtag("set","ads_data_redaction",true);gtag("js",new Date());gtag("config","G-L0TV23B7ZS");</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("consent","default",{analytics_storage:"denied",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied"});try{if(localStorage.getItem("intellible-consent")==="granted"){gtag("consent","update",{analytics_storage:"granted"})}}catch(e){}gtag("set","ads_data_redaction",true);gtag("js",new Date());gtag("config","G-L0TV23B7ZS");</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-L0TV23B7ZS"></script>
 <script defer src="/analytics.js"></script>
+<script defer src="/assets/consent.js"></script>
 <meta name="robots" content="noindex, nofollow">
 <title>Intellible Demo</title>
 <meta property="og:title" content="Intellible Demo">
@@ -24,11 +25,11 @@ video{display:block;width:100%;max-width:1200px;max-height:80vh;aspect-ratio:16/
 .speeds button[aria-pressed="true"]{color:#ff9d00;border-color:#ff9d00}
 .speeds button:focus-visible{outline:2px solid #eeeadc;outline-offset:3px}
 @media(max-width:640px){.mark{font-size:15px;letter-spacing:.2em}}
-</style>
+.ck-links{display:flex;gap:18px;font:14px Archivo,"Arial Narrow",sans-serif;color:#a9a490}.ck-links a,.ck-links button{color:inherit;background:none;border:0;padding:0;font:inherit;cursor:pointer;text-decoration:none}.ck-links a:hover,.ck-links button:hover{text-decoration:underline}</style>
 <!-- Apollo website visitor tracking: starts only after the window load event -->
-<script>(function(){function initApollo(){var n=Math.random().toString(36).substring(7),o=document.createElement("script");o.src="https://assets.apollo.io/micro/website-tracker/tracker.iife.js?nocache="+n,o.async=!0,o.defer=!0,o.onload=function(){window.trackingFunctions.onLoad({appId:"6acde4494623fb001013aed3"})},document.head.appendChild(o)}function startApollo(){if(window.requestIdleCallback){requestIdleCallback(initApollo,{timeout:3000})}else{setTimeout(initApollo,1)}}if(document.readyState==="complete"){startApollo()}else{window.addEventListener("load",startApollo,{once:true})}})();</script>
+<script>(function(){function initApollo(){var n=Math.random().toString(36).substring(7),o=document.createElement("script");o.src="https://assets.apollo.io/micro/website-tracker/tracker.iife.js?nocache="+n,o.async=!0,o.defer=!0,o.onload=function(){window.trackingFunctions.onLoad({appId:"6acde4494623fb001013aed3"})},document.head.appendChild(o)}function startApollo(){try{if(localStorage.getItem("intellible-consent")==="denied")return}catch(e){}if(window.requestIdleCallback){requestIdleCallback(initApollo,{timeout:3000})}else{setTimeout(initApollo,1)}}if(document.readyState==="complete"){startApollo()}else{window.addEventListener("load",startApollo,{once:true})}})();</script>
 <!-- Microsoft Clarity: starts only after the window load event -->
-<script>(function(){function initClarity(){(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "zsz1914quj")}function startClarity(){if(window.requestIdleCallback){requestIdleCallback(initClarity,{timeout:3000})}else{setTimeout(initClarity,1)}}if(document.readyState==="complete"){startClarity()}else{window.addEventListener("load",startClarity,{once:true})}})();</script>
+<script>(function(){function initClarity(){(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};var g=false;try{g=localStorage.getItem("intellible-consent")==="granted"}catch(e){}c[a]("consentv2",{ad_Storage:"denied",analytics_Storage:g?"granted":"denied"});t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "zsz1914quj")}function startClarity(){try{if(localStorage.getItem("intellible-consent")==="denied")return}catch(e){}if(window.requestIdleCallback){requestIdleCallback(initClarity,{timeout:3000})}else{setTimeout(initClarity,1)}}if(document.readyState==="complete"){startClarity()}else{window.addEventListener("load",startClarity,{once:true})}})();</script>
 </head>
 <body>
 <span class="mark">INTELLIBLE</span>
@@ -39,5 +40,6 @@ video{display:block;width:100%;max-width:1200px;max-height:80vh;aspect-ratio:16/
 <button type="button" data-rate="1.5" aria-pressed="false">1.5x</button>
 </div>
 <script>(function(){var v=document.querySelector("video"),bs=document.querySelectorAll(".speeds button"),r=1;function set(n){r=n;v.defaultPlaybackRate=n;v.playbackRate=n;bs.forEach(function(b){b.setAttribute("aria-pressed",String(+b.dataset.rate===n))})}bs.forEach(function(b){b.addEventListener("click",function(){set(+b.dataset.rate)})});["play","loadedmetadata","seeked","ended"].forEach(function(e){v.addEventListener(e,function(){if(v.playbackRate!==r){v.defaultPlaybackRate=r;v.playbackRate=r}})})})();</script>
+<div class="ck-links"><a href="/privacy">Privacy</a><button type="button" class="ck-set" data-cookie-settings>Cookie settings</button></div>
 </body>
 </html>
