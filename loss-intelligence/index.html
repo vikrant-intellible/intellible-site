@@ -160,11 +160,12 @@
 
 /* seven questions: Handhold-style tiles */
 .qgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(36px,4vw,52px) clamp(16px,2vw,24px)}
-.qhead{grid-row:span 2;align-self:start;position:sticky;top:calc(var(--head) + 40px);padding-right:clamp(0px,2vw,24px)}
+.qhead{grid-row:span 2;align-self:start;position:sticky;top:calc(var(--head) + 40px);padding-right:clamp(0px,2vw,24px);background:var(--bg);z-index:2;padding-bottom:24px}
 .qt{display:flex;flex-direction:column;gap:14px}
 .qart{aspect-ratio:1/.86;border-radius:26px;display:grid;place-items:center;padding:clamp(18px,2vw,26px)}
 .qart .mk{width:100%;max-width:290px}
 .qt h3{font-size:clamp(20px,1.7vw,23px);line-height:1.15;letter-spacing:-.015em;margin-top:6px}
+.qt p{margin:6px 0 2px;font-size:14px;line-height:1.45;color:var(--olive)}
 .soft1{background:radial-gradient(90% 80% at 20% 15%,#fff1d6 0,rgba(255,241,214,0) 60%),radial-gradient(90% 90% at 90% 90%,#ffb43d 0,rgba(255,180,61,0) 62%),#f8e1b8}
 .soft2{background:radial-gradient(90% 80% at 85% 10%,#ffe2b0 0,rgba(255,226,176,0) 60%),radial-gradient(90% 90% at 10% 95%,#ff9d00 0,rgba(255,157,0,0) 58%),#f6d7a6}
 .soft3{background:radial-gradient(90% 80% at 50% 0%,#fff6e6 0,rgba(255,246,230,0) 62%),radial-gradient(80% 80% at 95% 80%,#e9a25a 0,rgba(233,162,90,0) 60%),radial-gradient(80% 80% at 0% 90%,#ffcf7a 0,rgba(255,207,122,0) 60%),#f3dcb8}
@@ -297,7 +298,7 @@
     <div>
       <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span>Loss intelligence</span></nav>
       <h1 id="li-title">The real reasons you lose deals and customers</h1>
-      <p class="a-lede">We read every closed-lost deal and churned account, including the notes nobody opens, and turn them into short reports. Each one ends in a decision for sales, CS, product or the board.</p>
+      <p class="a-lede">We read every closed-lost deal and churned account, including the notes nobody opens. Each one ends in a decision for sales, CS, product or the board.</p>
       <div class="hero-cta"><a class="btn btn-dark" href="https://calendly.com/vikrant-intellible/30min">Book a call</a></div>
     </div>
     <div class="stage warm1 hero-art">
@@ -306,9 +307,9 @@
         <div class="win-bar" aria-hidden="true"><i></i><i></i><i></i></div>
         <div class="win-body">
           <div class="acct"><span class="av">HR</span><b>Harbour Retail</b></div>
-          <div><span class="lbl">Closed lost reason</span><div class="field">Price<svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="#312c21" stroke-width="1.6"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></div></div>
+          <div><span class="lbl">Lost reason</span><div class="field">Price<svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="#312c21" stroke-width="1.6"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></div></div>
           <span class="lbl">Notes</span>
-          <div class="note"><span class="sk" style="width:88%"></span><span class="chip">went quiet</span><span class="sk" style="width:62%"></span></div>
+          <div class="note"><span class="sk" style="width:88%"></span><span class="sk" style="width:62%"></span></div>
           <div class="note"><span class="sk" style="width:74%"></span><span class="chip hot">Champion left</span><span class="sk" style="width:80%"></span></div>
         </div>
       </div>
@@ -348,7 +349,9 @@
         <div class="mk-h"><b>Ranked by revenue</b></div>
         <div class="bars"><div class="bar">Champion left<i style="--w:92%"></i></div><div class="bar">Missing integration<i style="--w:66%"></i></div><div class="bar mute">Price<i style="--w:40%"></i></div></div>
       </div></div>
-      <h3>Why do we actually lose?</h3><span class="dec">Fix the pitch</span>
+      <h3>Why do we actually lose?</h3>
+      <p>Loss reasons ranked by revenue. Your CRM's version against the notes.</p>
+      <span class="dec">Fix the pitch</span>
     </article>
 
     <article class="qt" data-motion style="--k:1">
@@ -357,7 +360,9 @@
         <svg class="spark" aria-hidden="true" viewBox="0 0 200 58" preserveAspectRatio="none"><path d="M0 40 C25 30 40 12 62 14 S96 30 112 44 S160 52 200 52" stroke="#e34608" stroke-width="2.2" fill="none"/><path d="M0 40 C25 30 40 12 62 14 S96 30 112 44 S160 52 200 52 L200 58 L0 58Z" fill="#ff9d00" fill-opacity=".14"/></svg>
         <span class="chip">Never switched on</span>
       </div></div>
-      <h3>Why do customers leave?</h3><span class="dec">Step in early</span>
+      <h3>Why do customers leave?</h3>
+      <p>Churn you caused against churn they chose. Accounts still paying with usage gone flat.</p>
+      <span class="dec">Step in early</span>
     </article>
 
     <article class="qt" data-motion style="--k:2">
@@ -367,7 +372,9 @@
         <div class="stack" style="width:72%"><i style="width:50%"></i><i style="width:20%"></i><i style="width:30%"></i></div>
         <div class="stack" style="width:44%"><i style="width:60%"></i><i style="width:25%"></i><i style="width:15%"></i></div>
       </div></div>
-      <h3>What should we build next?</h3><span class="dec">Rank the roadmap</span>
+      <h3>What should we build next?</h3>
+      <p>Features you lost deals over, priced. The customer's own words for the gap.</p>
+      <span class="dec">Rank the roadmap</span>
     </article>
 
     <article class="qt" data-motion style="--k:3">
@@ -376,7 +383,9 @@
         <div class="fun-row"><i class="on" style="width:64%"></i><span class="chip hot">Stalled</span></div>
         <i style="width:40%"></i><i style="width:24%"></i>
       </div></div>
-      <h3>Where do deals die?</h3><span class="dec">Fix the stage</span>
+      <h3>Where do deals die?</h3>
+      <p>Losses and value by stage. Deals that stalled far past normal.</p>
+      <span class="dec">Fix the stage</span>
     </article>
 
     <article class="qt" data-motion style="--k:4">
@@ -384,7 +393,9 @@
         <div class="rival"><svg class="logo" aria-hidden="true" viewBox="0 0 28 28"><circle cx="14" cy="14" r="10" fill="none" stroke="#312c21" stroke-width="4"/></svg><span class="sk" style="max-width:90px"></span><span class="chip">In deals</span></div>
         <div class="rival"><svg class="logo" aria-hidden="true" viewBox="0 0 28 28"><path d="M14 3 26 25H2Z" fill="#e34608"/></svg><span class="sk" style="max-width:70px"></span><span class="chip hot">Takes customers</span></div>
       </div></div>
-      <h3>Who do we lose to?</h3><span class="dec">Know the rival</span>
+      <h3>Who do we lose to?</h3>
+      <p>Revenue lost per rival. The stage where each one wins.</p>
+      <span class="dec">Know the rival</span>
     </article>
 
     <article class="qt" data-motion style="--k:5">
@@ -395,7 +406,9 @@
         <div class="chk">Competitor<span class="dot no"></span></div>
         <div class="chk">Stage<span class="dot no"></span></div>
       </div></div>
-      <h3>Can we trust our data?</h3><span class="dec">Fund the cleanup</span>
+      <h3>Can we trust our data?</h3>
+      <p>A CRM health scorecard. The deals we could not assess because fields were empty.</p>
+      <span class="dec">Fund the cleanup</span>
     </article>
 
     <article class="qt" data-motion style="--k:6">
@@ -403,7 +416,9 @@
         <div class="acct"><span class="av">BL</span><b>Bridgeport Logistics</b></div>
         <div class="tline"><span class="chip" style="left:24%">Deal</span><span class="pt" style="left:24%"></span><span class="chip hot" style="left:76%">Customer</span><span class="pt" style="left:76%"></span></div>
       </div></div>
-      <h3>What runs across the whole base?</h3><span class="dec">Choose where to focus</span>
+      <h3>What runs across the whole base?</h3>
+      <p>The same reason before and after the sale. Losses clustered around seasonal dips.</p>
+      <span class="dec">Choose where to focus</span>
     </article>
   </div>
 </section>
@@ -414,12 +429,12 @@
     <h2 id="tog-title" class="rv" data-motion>What shows up when you put them together</h2>
     <ol class="ins">
       <li data-motion style="--k:0">
-        <div class="iv"><div class="dk-row"><span class="dk">"price"</span><span class="tog"><i aria-hidden="true"></i>Never switched on</span></div></div>
-        <p>They left over onboarding and blamed the invoice.</p>
+        <div class="iv"><div class="dk-row"><span class="dk">"price"</span><span class="tog"><i aria-hidden="true"></i>Unused</span></div></div>
+        <p>Left over onboarding, blamed the invoice.</p>
       </li>
       <li data-motion style="--k:1">
         <div class="iv"><div class="life"><span class="pt" style="left:22%"><b>Price</b><i></i></span><span class="sale"></span><span class="pt" style="left:78%"><b>Price</b><i></i></span><span class="tl" style="left:0">Before the sale</span><span class="tl" style="right:0">After the sale</span></div></div>
-        <p>Deals and customers: a pricing problem. Deals only: positioning.</p>
+        <p>Deals and customers: pricing. Deals only: positioning.</p>
       </li>
       <li data-motion style="--k:2">
         <div class="iv"><div class="dstack">
@@ -428,7 +443,7 @@
           <div class="stack" style="width:42%"><i style="width:55%"></i><i style="width:20%"></i><i style="width:25%"></i></div>
           <div class="legend"><span style="--c:#ff9d00">Deals</span><span style="--c:#e34608">Customers</span><span style="--c:#ffd28a">Win-backs</span></div>
         </div></div>
-        <p>One number per missing feature. A roadmap that argues for itself.</p>
+        <p>One number per missing feature, arguing for itself.</p>
       </li>
       <li data-motion style="--k:3">
         <div class="iv"><div class="rv2">
@@ -436,11 +451,11 @@
           <svg aria-hidden="true" width="26" height="12" viewBox="0 0 26 12" fill="none" stroke="#ff9d00" stroke-width="1.6"><path d="M0 6h23M18 1.5 23 6l-5 4.5"/></svg>
           <span class="dk hot"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 28 28"><path d="M14 3 26 25H2Z" fill="#ff9d00"/></svg><span class="sk" style="width:56px;background:rgba(255,157,0,.55)"></span></span>
         </div></div>
-        <p>The competitor you think you have, and the one taking your customers.</p>
+        <p>The rival you assume, and the one taking your customers.</p>
       </li>
       <li data-motion style="--k:4">
         <div class="iv"><div class="cal" style="position:relative"><div class="cal-h">Renewal</div><div class="cal-g" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="x"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="strike" aria-hidden="true"></span></div></div>
-        <p>Nobody chased the renewal. Usually the cheapest thing to fix.</p>
+        <p>Nobody chased the renewal — the cheapest fix.</p>
       </li>
     </ol>
   </div>
@@ -451,17 +466,17 @@
     <h2 id="teams-title" class="rv" data-motion>Decisions by team</h2>
     <div class="teams">
       <div class="tcards">
-        <article class="tcard rv" data-motion id="team-product"><div><span class="pill">Product</span><h3>Which feature to build next, argued in revenue.</h3></div>
-          <div class="mk"><div class="bars" style="margin:0"><div class="bar">Build next<i style="--w:90%"></i></div><div class="bar mute">&nbsp;<i style="--w:56%"></i></div><div class="bar mute">&nbsp;<i style="--w:30%"></i></div></div></div></article>
-        <article class="tcard rv" data-motion id="team-pricing"><div><span class="pill">Pricing</span><h3>Whether you have a price or value problem.</h3></div>
-          <div class="mk"><div class="mk-h"><b>Usage</b><span class="chip hot">Never uses</span></div><div class="split"><i style="width:18%"></i><i style="width:82%"></i></div></div></article>
-        <article class="tcard rv" data-motion id="team-sales"><div><span class="pill">Sales</span><h3>Which stage to redesign, and where to tighten qualification.</h3></div>
+        <article class="tcard rv" data-motion id="team-product"><div><span class="pill">Product</span><h3>Which feature to build next.</h3></div>
+          <div class="mk"><div class="bars" style="margin:0"><div class="bar">Next<i style="--w:90%"></i></div><div class="bar mute">&nbsp;<i style="--w:56%"></i></div><div class="bar mute">&nbsp;<i style="--w:30%"></i></div></div></div></article>
+        <article class="tcard rv" data-motion id="team-pricing"><div><span class="pill">Pricing</span><h3>Price problem, or value problem?</h3></div>
+          <div class="mk"><div class="mk-h"><b>Usage</b><span class="chip hot">Unused</span></div><div class="split"><i style="width:18%"></i><i style="width:82%"></i></div></div></article>
+        <article class="tcard rv" data-motion id="team-sales"><div><span class="pill">Sales</span><h3>Which stage to redesign.</h3></div>
           <div class="mk fun"><i style="width:100%"></i><div class="fun-row"><i class="on" style="width:70%"></i><span class="chip hot">Redesign</span></div><i style="width:46%"></i><i style="width:28%"></i></div></article>
-        <article class="tcard rv" data-motion id="team-cs"><div><span class="pill">Customer success</span><h3>Which live accounts to step in on now.</h3></div>
+        <article class="tcard rv" data-motion id="team-cs"><div><span class="pill">Customer success</span><h3>Which accounts to call now.</h3></div>
           <div class="mk"><div class="acct"><span class="av">FF</span><b>Falcon Freight</b></div><div style="margin-top:12px"><span class="dec">Step in early</span></div></div></article>
-        <article class="tcard rv" data-motion id="team-forecasting"><div><span class="pill">Forecasting</span><h3>How much of the pipeline is already dead.</h3></div>
+        <article class="tcard rv" data-motion id="team-forecasting"><div><span class="pill">Forecasting</span><h3>How much pipeline is already dead.</h3></div>
           <div class="mk"><div class="pipe" aria-hidden="true"><i style="height:90%"></i><i class="dead" style="height:70%"></i><i style="height:76%"></i><i class="dead" style="height:52%"></i><i class="dead" style="height:64%"></i><i style="height:40%"></i></div><span class="chip ink">Close or kill</span></div></article>
-        <article class="tcard rv" data-motion id="team-board"><div><span class="pill">Board</span><h3>"Why did we miss", answered with evidence.</h3></div>
+        <article class="tcard rv" data-motion id="team-board"><div><span class="pill">Board</span><h3>Why we missed, backed by evidence.</h3></div>
           <div class="mk"><span class="lbl">Churn</span><div class="split"><i style="width:58%"></i><i style="width:42%"></i></div><div class="split-l"><span>Preventable</span><span>Structural</span></div></div></article>
       </div>
       <nav class="tidx" aria-label="Teams">
@@ -512,7 +527,7 @@
   </div>
   <div class="close-box g">
     <div class="disp" id="close-title">See which lost customers and deals are worth calling</div>
-    <p>One Win-back audit covers your churned customers and your closed-lost deals. US$599 founding client rate, one-off, excl. VAT.</p>
+    <p>One Win-back audit covers your churned customers and your closed-lost deals. US$599 early access pricing, one-off, excl. VAT.</p>
     <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center"><a class="btn btn-dark" href="https://calendly.com/vikrant-intellible/30min">Book a call</a><a class="btn gl" href="/pricing">See pricing</a></div>
   </div>
   <footer class="wrap foot">
