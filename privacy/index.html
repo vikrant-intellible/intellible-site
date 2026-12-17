@@ -8,7 +8,7 @@
 <script defer src="/analytics.js"></script>
 <script defer src="/assets/consent.js"></script>
 <title>Privacy | Intellible</title>
-<meta name="description" content="How intellible.io uses Google Analytics, Apollo.io and Microsoft Clarity, the cookie choice you get, and how to ask for access to or deletion of your data.">
+<meta name="description" content="How intellible.io uses Google Analytics, Apollo.io and Microsoft Clarity, how we handle data from the tools our clients connect, and how to ask for access to or deletion of your data.">
 <link rel="canonical" href="https://www.intellible.io/privacy">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.intellible.io/privacy">
@@ -37,7 +37,7 @@
    "isPartOf": { "@id": "https://www.intellible.io/#site" },
    "publisher": { "@id": "https://www.intellible.io/#org" },
    "datePublished": "2026-12-14",
-   "dateModified": "2026-12-14",
+   "dateModified": "2026-12-17",
    "breadcrumb": { "@id": "https://www.intellible.io/privacy#breadcrumb" }
   },
   {
@@ -94,11 +94,11 @@
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span>Privacy</span></nav>
     <span class="pill gl" style="margin-bottom:18px">Privacy</span>
     <h1>Privacy</h1>
-    <p class="a-lede">What intellible.io collects when you visit, which tools do it, and the choice you have.</p>
+    <p class="a-lede">What intellible.io collects when you visit, how we handle data from the tools our clients connect, and the choices you have.</p>
   </div>
 </section>
 <div class="a-body">
-  <nav class="toc" aria-label="On this page"><a href="#who-we-are">Who we are</a><a href="#what-we-collect">What we collect on this site</a><a href="#cookies">Cookies and your choice</a><a href="#data-you-send">Data you send us</a><a href="#client-data">Client data</a><a href="#how-long">How long we keep it</a><a href="#your-rights">Your rights</a><a href="#updates">Updates</a></nav>
+  <nav class="toc" aria-label="On this page"><a href="#who-we-are">Who we are</a><a href="#what-we-collect">What we collect on this site</a><a href="#cookies">Cookies and your choice</a><a href="#data-you-send">Data you send us</a><a href="#client-data">Client data and connected tools</a><a href="#how-long">How long we keep it</a><a href="#your-rights">Your rights</a><a href="#updates">Updates</a></nav>
   <article class="prose">
 <h2 id="who-we-are">Who we are</h2>
 <p>Intellible is a win-back intelligence service for B2B teams, based in Dubai. For privacy questions, email <a href="mailto:vikrant@intellible.io">vikrant@intellible.io</a>.</p>
@@ -118,14 +118,34 @@
 <p>Your choice is saved in your browser, not in a cookie. To change it, use <button type="button" class="ck-set" data-cookie-settings>Cookie settings</button> in the footer of any page.</p>
 <h2 id="data-you-send">Data you send us</h2>
 <p>This site has no forms. "Book a call" opens our Calendly booking page, where you enter your booking details. If you email us, we receive what you send.</p>
-<h2 id="client-data">Client data</h2>
-<p>Account data that clients share with us for the win-back service is handled under each client's agreement.</p>
+<h2 id="client-data">Client data and connected tools</h2>
+<p>Clients share data with us in one of two ways: by sending us files, or by signing in to their own tools through our connector. Either way, it is handled under each client's agreement and as described here.</p>
+<h3 id="what-the-connector-reads">What the connector reads</h3>
+<p>Before anything is read, the client sees the list of fields we will read and why, and approves it. Access is read only: we never create, change or delete anything in a connected tool.</p>
+<ul>
+<li><strong>CRM</strong> (HubSpot, Pipedrive, Salesforce): deals, the companies on them, how deals moved through the pipeline, notes, logged emails and support tickets, and a few details about the contacts on those deals: name, job title, email address, phone number and whether they asked not to be contacted.</li>
+<li><strong>Data warehouse</strong> (Google BigQuery, Snowflake): a monthly count per account of one action that shows the product is in use, for example payroll runs. We receive totals only, never individual events or the people behind them.</li>
+</ul>
+<p>Emails and support tickets are read only for deals and accounts that were lost or ended, and only from a set period before that happened.</p>
+<h3 id="how-we-use-it">How we use it</h3>
+<p>Only to provide the win-back service to that client: working out why deals and accounts were lost, what has changed since, and which are worth approaching again. We do not sell client data, use it for advertising, or share it with other clients.</p>
+<ul>
+<li><strong>Reading notes and emails:</strong> to work out why a deal or account was lost, an AI model reads the relevant notes, emails and tickets. They are sent to AI model providers through OpenRouter for that purpose only.</li>
+<li><strong>Checking what has changed:</strong> we search public news and websites for each company using its name and website, through Tavily. No other client data is included in those searches.</li>
+</ul>
+<h3 id="where-it-is-stored">Where it is stored</h3>
+<p>Client data is stored in our database, hosted by Supabase. While data moves from a connected tool to our database, our integration provider Nango holds an encrypted temporary copy, hosted in the United States, which it removes within 30 days of its last update.</p>
+<h3 id="disconnecting">Disconnecting</h3>
+<p>A client can disconnect a tool at any time. We stop reading from it straight away and delete everything that came from it 30 days later, or sooner on request. We keep a record of what the client agreed to share, and of when the data was deleted.</p>
+<h3 id="google-user-data">Google user data</h3>
+<p>When a client connects Google BigQuery, we use that access only to run the read-only monthly count described above, on the dataset the client chooses. Intellible's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 <h2 id="how-long">How long we keep it</h2>
 <p>Google Analytics data is kept for the retention period set in our Google Analytics settings. Apollo.io and Microsoft Clarity keep data under their own retention policies.</p>
+<p>Data from a connected tool is kept while the tool stays connected and the client's agreement is in place, and deleted 30 days after the tool is disconnected or the agreement ends.</p>
 <h2 id="your-rights">Your rights</h2>
-<p>To ask what data we hold about you, or to have it deleted, email <a href="mailto:vikrant@intellible.io">vikrant@intellible.io</a>.</p>
+<p>To ask what data we hold about you, or to have it deleted, email <a href="mailto:vikrant@intellible.io">vikrant@intellible.io</a>. If your details reached us through one of our clients' tools, you can also ask that client directly.</p>
 <h2 id="updates">Updates</h2>
-<p>Last updated 14 December 2026.</p>
+<p>Last updated 17 December 2026.</p>
   </article>
 </div>
   <footer class="wrap foot">
