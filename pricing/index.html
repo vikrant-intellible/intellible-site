@@ -167,6 +167,7 @@
 .plan .btn{margin-top:auto;width:100%;height:46px}
 .hl{border-radius:26px;background:radial-gradient(110% 80% at 85% 0%,#ffd28a 0,rgba(255,210,138,0) 55%),radial-gradient(90% 70% at 0% 100%,#ffb43d 0,rgba(255,180,61,0) 60%),#f8e4c0}
 @media (max-width:900px){.plans{grid-template-columns:1fr}.plan{min-height:0}}
+.sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;clip-path:inset(50%)!important;white-space:nowrap!important;border:0!important}
 </style>
 <section class="screen" aria-labelledby="price-title">
   <div class="wrap">
@@ -179,8 +180,8 @@
         <div class="plan g">
           <div class="disp">Win-back audit</div>
           <div class="fcr">Founding client rate</div>
-          <div class="disp was"><s>US$1,200</s></div>
-          <div class="disp price now">US$599<span>, one-off Win-back audit</span></div>
+          <div class="disp was"><span class="sr-only">Was </span><s>US$1,200</s></div>
+          <div class="disp price now"><span class="sr-only">Now </span>US$599<span>, one-off Win-back audit</span></div>
           <div style="margin-top:4px;font-size:13px;color:var(--olive)">excl. VAT</div>
           <ul>
             <li><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="#c54616" stroke-width="1.8"><path d="M2.5 7.5 5.5 10.5 11.5 3.5"/></svg><b style="font-weight:600">Churned customers and closed-lost deals, both included</b></li>
