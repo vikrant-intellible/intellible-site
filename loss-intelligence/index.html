@@ -104,26 +104,49 @@
 
 <main>
 <style>
-.li-hero{padding-bottom:0}
-.li-hero::before{display:none}
-.li-hero .wrap{text-align:center;display:flex;flex-direction:column;align-items:center}
-.li-hero .crumbs{justify-content:center}
-.li-hero h1{margin:0 auto;max-width:860px}
-.li-hero .a-lede{margin-left:auto;margin-right:auto;max-width:640px}
-.li-ribbon{position:relative;display:block;width:calc(100% + 2 * var(--pad));max-width:none;margin:clamp(8px,2vw,24px) calc(-1 * var(--pad)) 0;height:clamp(120px,17vw,220px);pointer-events:none}
-.li-sec{padding:clamp(56px,8vw,104px) var(--pad)}
-.li-sec .wrap>h2{max-width:760px}
-.li-lede{margin:16px 0 0;max-width:600px;font-size:clamp(16px,1.4vw,18px);line-height:1.55;color:var(--olive)}
+/* layout */
+.li-sec{padding:clamp(72px,10vw,136px) var(--pad)}
+.li-sec h2{font-size:clamp(32px,4.2vw,52px);line-height:1.05;letter-spacing:-.03em}
+.li-lede{margin:18px 0 0;max-width:520px;font-size:clamp(16px,1.4vw,18px);line-height:1.55;color:var(--olive)}
 .rv.mo{transition:opacity .6s ease,transform .6s ease}
 .rv.mo.pre{transition:none;opacity:0;transform:translateY(16px)}
+.lbl{display:block;font-size:11px;letter-spacing:.04em;color:var(--muted)}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:500;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.75);border:1px solid rgba(205,201,181,.7);color:var(--olive);white-space:nowrap}
+.chip.hot{background:#fff1d6;border-color:rgba(255,157,0,.55);color:#6b3a00}
+.chip.ink{background:var(--ink);border-color:var(--ink);color:var(--cream)}
+.dec{display:inline-flex;align-self:flex-start;font-size:12px;font-weight:600;padding:5px 12px;border-radius:999px;background:#fff1d6;border:1px solid rgba(255,157,0,.6);color:#6b3a00;white-space:nowrap}
+.av{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:999px;background:var(--ink);color:var(--cream);font-size:11px;font-weight:600;letter-spacing:.02em}
+.sk{display:block;height:7px;border-radius:999px;background:rgba(49,44,33,.14)}
+.mk{border-radius:18px;padding:16px;background:rgba(255,255,255,.86);border:1px solid rgba(255,255,255,.9);box-shadow:0 18px 40px rgba(140,70,0,.16);color:var(--ink2);font-size:13px;line-height:1.35}
+.field{margin-top:8px;height:42px;border-radius:12px;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 14px;background:#fff;border:1px solid rgba(205,201,181,.9);font-size:15px;font-weight:500;color:var(--ink)}
+
+/* hero */
+.li-hero{padding-bottom:clamp(24px,4vw,48px)}
+.li-hero::before{display:none}
+.hero2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(32px,5vw,72px);align-items:center}
+.li-hero h1{font-size:clamp(40px,5.4vw,72px);line-height:1.02;letter-spacing:-.035em}
+.li-hero .a-lede{max-width:500px}
+.hero-cta{margin-top:30px}
+.hero-art{min-height:clamp(420px,42vw,540px);border-radius:32px;padding:clamp(22px,3vw,40px);display:flex;align-items:center;justify-content:flex-start}
+.win{position:relative;width:min(380px,82%);border-radius:20px;overflow:hidden;background:rgba(255,255,255,.88);box-shadow:0 24px 60px rgba(140,70,0,.2)}
+.win-bar{display:flex;gap:6px;padding:12px 14px;border-bottom:1px solid var(--line)}
+.win-bar i{width:9px;height:9px;border-radius:999px;background:#e6e1d0}
+.win-body{padding:16px 18px 20px;display:grid;gap:12px}
+.acct{display:flex;align-items:center;gap:10px;font-size:14px}
+.note{border-radius:12px;padding:12px;background:#fbfaf6;border:1px solid var(--line);display:grid;gap:7px}
+.note .chip{justify-self:start}
+.real{position:absolute;right:clamp(14px,3vw,36px);bottom:clamp(28px,5vw,64px);width:min(240px,62%);display:grid;gap:10px}
+.js:not(.rm) .real{animation:bob 6s ease-in-out infinite}
+.real .rr{display:flex;align-items:center;gap:8px;font-size:17px;font-weight:600;color:var(--ink)}
+.real .rr svg{flex:none}
+.flow{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
 
 /* what your CRM says */
-.says{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:center}
-.pick-stage{height:clamp(300px,36vw,380px);display:grid;place-items:center;padding:24px}
-.flip{width:min(400px,100%);display:grid;grid-template-columns:1fr 1fr;gap:12px;outline:none;border-radius:22px}
-.face{border-radius:22px;padding:20px 22px;min-height:132px}
-.face .lbl{display:block;font-size:12px;letter-spacing:.02em;color:var(--muted)}
-.field{margin-top:10px;height:46px;border-radius:14px;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 14px;background:rgba(255,255,255,.7);border:1px solid rgba(205,201,181,.8);font-size:16px;font-weight:500;color:var(--ink)}
+.says{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:center}
+.pick-stage{min-height:clamp(360px,36vw,440px);border-radius:32px;display:grid;place-items:center;align-content:center;gap:18px;padding:28px}
+.flip{width:min(420px,100%);display:grid;grid-template-columns:1fr 1fr;gap:12px;outline:none;border-radius:20px}
+.face{border-radius:20px;padding:18px 20px}
 .face.back .field{background:var(--ink);border-color:var(--ink);color:var(--cream)}
 .face.back .field i{width:8px;height:8px;border-radius:999px;background:var(--sun);flex:none}
 .js:not(.rm) .flip{display:block;perspective:900px;cursor:pointer}
@@ -132,139 +155,293 @@
 .js:not(.rm) .face.back{transform:rotateX(180deg)}
 .js:not(.rm) .flip:hover .flip-in,.js:not(.rm) .flip:focus-visible .flip-in,.js:not(.rm) .flip.on .flip-in{transform:rotateX(180deg)}
 .flip-in{display:contents}
-.js:not(.rm) .flip:focus-visible{outline:2px solid var(--sun);outline-offset:6px}
+.js:not(.rm) .flip:focus-visible{outline:2px solid var(--ink);outline-offset:6px}
+.says .note{width:min(420px,100%);background:rgba(255,255,255,.8)}
 
-/* seven questions */
-.hl{border-radius:26px;background:radial-gradient(110% 80% at 85% 0%,#ffd28a 0,rgba(255,210,138,0) 55%),radial-gradient(90% 70% at 0% 100%,#ffb43d 0,rgba(255,180,61,0) 60%),#f8e4c0}
-.qs{margin-top:40px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
-.qs>*{grid-column:span 2}
-.qs>:nth-child(7){grid-column:3/5}
-.q{height:100%;border-radius:26px;padding:26px;display:flex;flex-direction:column}
-.hl>.q{height:100%}
-.q .n{font-family:Archivo,sans-serif;font-size:14px;color:#c54616}
-.q h3{margin-top:12px;font-size:clamp(21px,1.8vw,24px);line-height:1.18;letter-spacing:-.01em}
-.q ul{list-style:none;margin:16px 0 22px;padding:0;display:grid;gap:9px;font-size:14px;line-height:1.45;color:var(--olive)}
-.q li{display:flex;gap:10px;align-items:flex-start}
-.q li::before{content:"";flex:none;width:6px;height:6px;margin-top:7px;border-radius:999px;background:var(--sun)}
-.dec{margin-top:auto;align-self:flex-start;font-size:12px;font-weight:600;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.55);border:1px solid rgba(255,183,90,.65);color:#6b3a00}
-.qs.mo>*{transition:opacity .5s ease calc(var(--k)*80ms),transform .5s ease calc(var(--k)*80ms)}
-.qs.mo.pre>*{transition:none;opacity:0;transform:translateY(16px)}
+/* seven questions: Handhold-style tiles */
+.qgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(36px,4vw,52px) clamp(16px,2vw,24px)}
+.qhead{grid-row:span 2;align-self:start;position:sticky;top:calc(var(--head) + 40px);padding-right:clamp(0px,2vw,24px)}
+.qt{display:flex;flex-direction:column;gap:14px}
+.qart{aspect-ratio:1/.86;border-radius:26px;display:grid;place-items:center;padding:clamp(18px,2vw,26px)}
+.qart .mk{width:100%;max-width:290px}
+.qt h3{font-size:clamp(20px,1.7vw,23px);line-height:1.15;letter-spacing:-.015em;margin-top:6px}
+.soft1{background:radial-gradient(90% 80% at 20% 15%,#fff1d6 0,rgba(255,241,214,0) 60%),radial-gradient(90% 90% at 90% 90%,#ffb43d 0,rgba(255,180,61,0) 62%),#f8e1b8}
+.soft2{background:radial-gradient(90% 80% at 85% 10%,#ffe2b0 0,rgba(255,226,176,0) 60%),radial-gradient(90% 90% at 10% 95%,#ff9d00 0,rgba(255,157,0,0) 58%),#f6d7a6}
+.soft3{background:radial-gradient(90% 80% at 50% 0%,#fff6e6 0,rgba(255,246,230,0) 62%),radial-gradient(80% 80% at 95% 80%,#e9a25a 0,rgba(233,162,90,0) 60%),radial-gradient(80% 80% at 0% 90%,#ffcf7a 0,rgba(255,207,122,0) 60%),#f3dcb8}
+.bars{display:grid;gap:9px;margin-top:10px}
+.bar{display:grid;grid-template-columns:118px 1fr;align-items:center;gap:8px;font-size:12px;color:var(--olive)}
+.bar i{display:block;height:10px;border-radius:999px;background:linear-gradient(90deg,#ff9d00,#ffcf7a);width:var(--w)}
+.bar.mute i{background:rgba(49,44,33,.16)}
+.mk-h{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.mk-h b{font-weight:600;font-size:13px}
+.spark{display:block;width:100%;height:58px;margin:10px 0 8px}
+.quote{position:relative;border-radius:14px 14px 14px 4px;padding:10px 12px;background:var(--ink);color:var(--cream);font-size:13px;line-height:1.35}
+.stack{display:flex;height:12px;border-radius:999px;overflow:hidden;margin-top:9px}
+.stack i{display:block;height:100%}
+.stack i:nth-child(1){background:#ff9d00}.stack i:nth-child(2){background:#e34608}.stack i:nth-child(3){background:#ffd28a}
+.fun{display:grid;gap:6px;justify-items:center}
+.fun i{display:block;height:16px;border-radius:6px;background:rgba(49,44,33,.14)}
+.fun i.on{background:linear-gradient(90deg,#ff9d00,#e34608)}
+.fun-row{display:flex;align-items:center;gap:8px;width:100%;justify-content:center}
+.logo{flex:none;width:28px;height:28px;display:grid;place-items:center}
+.rival{display:flex;align-items:center;gap:10px;padding:8px 0}
+.rival+.rival{border-top:1px solid var(--line)}
+.rival .sk{flex:1}
+.chk{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 0;font-size:12px;color:var(--olive)}
+.chk+.chk{border-top:1px solid var(--line)}
+.dot{width:16px;height:16px;border-radius:999px;display:grid;place-items:center;flex:none;background:#ffe2b0}
+.dot.no{background:none;border:1.5px dashed rgba(49,44,33,.35)}
+.tline{position:relative;height:54px;margin-top:12px}
+.tline::before{content:"";position:absolute;left:4px;right:4px;top:26px;height:2px;border-radius:2px;background:rgba(49,44,33,.16)}
+.tline .chip{position:absolute;top:0;transform:translateX(-50%)}
+.tline .pt{position:absolute;top:22px;width:10px;height:10px;margin-left:-5px;border-radius:999px;background:#e34608;box-shadow:0 0 0 4px rgba(227,70,8,.18)}
+.qt.mo{transition:opacity .5s ease calc(var(--k)*80ms),transform .5s ease calc(var(--k)*80ms)}
+.qt.mo.pre{transition:none;opacity:0;transform:translateY(16px)}
 
 /* together: dark band */
 .dark{position:relative;overflow:hidden;background:#010001;color:var(--cream)}
-.dark .stars{position:absolute;inset:0;width:100%;height:100%;max-width:none;opacity:.9}
+.dark .stars{position:absolute;inset:0;width:100%;height:100%;max-width:none;opacity:.45}
 .dark .wrap{position:relative}
-.dark h2{color:var(--cream)}
-.ins{margin:40px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;counter-reset:ins}
-.ins li{grid-column:span 2;border-radius:22px;padding:24px;background:linear-gradient(135deg,rgba(255,255,255,.09),rgba(255,255,255,.03));border:1px solid rgba(238,234,220,.16);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);font-size:15px;line-height:1.55;color:var(--cream)}
+.dark h2{color:var(--cream);max-width:720px}
+.ins{margin:clamp(36px,5vw,56px) 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+.ins li{grid-column:span 2;display:flex;flex-direction:column;border-radius:26px;overflow:hidden;background:#15110d;border:1px solid rgba(238,234,220,.12)}
 .ins li:nth-child(4),.ins li:nth-child(5){grid-column:span 3}
-.ins li::before{counter-increment:ins;content:"0" counter(ins);display:block;margin-bottom:12px;font-family:Archivo,sans-serif;font-size:14px;color:var(--sun)}
-.ins.mo>li{transition:opacity .5s ease calc(var(--k)*80ms),transform .5s ease calc(var(--k)*80ms)}
-.ins.mo.pre>li{transition:none;opacity:0;transform:translateY(16px)}
-.life{position:relative;margin-top:22px;height:58px}
-.life::before{content:"";position:absolute;left:0;right:0;top:22px;height:1px;background:rgba(238,234,220,.4)}
-.life .sale{position:absolute;left:50%;top:14px;width:1px;height:17px;background:rgba(238,234,220,.6)}
-.life .pt{position:absolute;top:0;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;font-size:12px;color:var(--cream)}
-.life .pt b{font-weight:500;padding:1px 8px;border-radius:999px;background:#c54616;color:#fff;font-size:11px}
-.life .pt i{margin-top:4px;width:9px;height:9px;border-radius:999px;background:var(--sun);box-shadow:0 0 0 4px rgba(255,157,0,.2)}
-.life .tl{position:absolute;bottom:0;font-size:12px;color:rgba(238,234,220,.78)}
+.iv{position:relative;height:172px;display:grid;place-items:center;padding:20px;background:radial-gradient(80% 90% at 20% 0%,rgba(255,157,0,.32) 0,rgba(255,157,0,0) 62%),radial-gradient(70% 90% at 100% 100%,rgba(227,70,8,.3) 0,rgba(227,70,8,0) 60%),#211a12}
+.ins p{margin:0;padding:20px 24px 24px;font-family:Archivo,sans-serif;font-weight:500;font-size:clamp(18px,1.5vw,21px);line-height:1.28;letter-spacing:-.01em;color:var(--cream)}
+.dk{border-radius:14px;padding:12px 14px;background:rgba(238,234,220,.1);border:1px solid rgba(238,234,220,.18);font-size:13px;color:var(--cream)}
+.dk-row{display:flex;align-items:center;gap:14px}
+.tog{display:inline-flex;align-items:center;gap:10px;font-size:13px;color:rgba(238,234,220,.85)}
+.tog i{position:relative;width:38px;height:22px;border-radius:999px;background:rgba(238,234,220,.2)}
+.tog i::after{content:"";position:absolute;left:3px;top:3px;width:16px;height:16px;border-radius:999px;background:var(--cream)}
+.life{position:relative;width:100%;height:76px}
+.life::before{content:"";position:absolute;left:0;right:0;top:34px;height:1px;background:rgba(238,234,220,.45)}
+.life .sale{position:absolute;left:50%;top:26px;width:1px;height:17px;background:rgba(238,234,220,.7)}
+.life .pt{position:absolute;top:0;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:6px}
+.life .pt b{font-weight:600;padding:2px 9px;border-radius:999px;background:#ff9d00;color:#1a0f00;font-size:11px}
+.life .pt i{width:10px;height:10px;border-radius:999px;background:var(--sun);box-shadow:0 0 0 5px rgba(255,157,0,.22)}
+.life .tl{position:absolute;bottom:0;font-size:12px;color:rgba(238,234,220,.8)}
+.dstack{width:100%;display:grid;gap:9px}
+.dstack .stack{height:14px;margin:0}
+.legend{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px;font-size:11px;color:rgba(238,234,220,.8)}
+.legend span{display:inline-flex;align-items:center;gap:5px}
+.legend span::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--c)}
+.rv2{display:flex;gap:16px;align-items:center}
+.rv2 .dk{display:flex;align-items:center;gap:10px}
+.rv2 .dk.dim{opacity:.55}
+.rv2 .dk.hot{border-color:rgba(255,157,0,.6);background:rgba(255,157,0,.14)}
+.cal{width:150px;border-radius:14px;overflow:hidden;background:rgba(238,234,220,.1);border:1px solid rgba(238,234,220,.18)}
+.cal-h{padding:7px 12px;background:#ff9d00;color:#1a0f00;font-size:12px;font-weight:600}
+.cal-g{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;padding:12px}
+.cal-g i{height:7px;border-radius:2px;background:rgba(238,234,220,.2)}
+.cal-g i.x{position:relative;background:none;outline:1.5px solid #ff9d00;outline-offset:1px}
+.strike{position:absolute;left:50%;top:50%;width:170px;height:2px;margin-left:-85px;background:#e34608;transform:rotate(-14deg)}
+.ins>li.mo{transition:opacity .5s ease calc(var(--k)*80ms),transform .5s ease calc(var(--k)*80ms)}
+.ins>li.mo.pre{transition:none;opacity:0;transform:translateY(16px)}
 
-/* decisions by team */
-.teams{margin-top:36px}
-.tablist{display:none;flex-wrap:wrap;gap:6px}
-.js .tablist{display:flex}
-.tablist button{all:unset;box-sizing:border-box;font-size:14px;font-weight:500;padding:9px 16px;border-radius:999px;color:var(--muted);cursor:pointer;border:1px solid var(--line)}
-.tablist button[aria-selected=true]{background:var(--ink);color:var(--cream);border-color:var(--ink)}
-.tablist button:focus-visible{outline:2px solid var(--sun);outline-offset:3px}
-.tpanels{display:grid;gap:10px}
-.js .tpanels{margin-top:18px}
-.tpanel{border-radius:22px;padding:24px 26px}
-.tpanel h3{font-size:20px}
-.tpanel p{margin:8px 0 0;max-width:720px;font-size:clamp(16px,1.5vw,19px);line-height:1.5;color:var(--ink2)}
-.js .tpanel:not(.on){display:none}
-.js .tpanel h3{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.js .tpanel p{margin-top:0}
-.tpanel:focus-visible{outline:2px solid var(--sun)}
+/* decisions by team: stacked cards + sticky index */
+.teams{margin-top:clamp(32px,4vw,48px);display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:clamp(24px,4vw,64px);align-items:start}
+.tcards{display:grid;gap:20px}
+.tcard{scroll-margin-top:calc(var(--head) + 24px);border-radius:30px;padding:clamp(26px,3.4vw,44px);background:linear-gradient(160deg,#f6f1e6,#efe8d8);border:1px solid rgba(205,201,181,.55);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,250px);gap:clamp(20px,3vw,40px);align-items:end;min-height:280px}
+.tcard .pill{align-self:start;background:rgba(255,255,255,.7);border:1px solid rgba(205,201,181,.6)}
+.tcard h3{margin-top:clamp(48px,6vw,88px);font-size:clamp(24px,2.5vw,32px);line-height:1.12;max-width:460px}
+.tcard .mk{align-self:center;box-shadow:0 14px 34px rgba(140,70,0,.12)}
+.tidx{position:sticky;top:calc(var(--head) + 32px);display:grid}
+.tidx a{display:flex;align-items:center;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--faint);transition:color .2s}
+.tidx a::after{content:"";width:8px;height:8px;border-radius:999px;background:var(--sun);opacity:0;transition:opacity .2s}
+.tidx a:hover,.tidx a.on{color:var(--ink)}
+.tidx a.on::after{opacity:1}
+.split{display:flex;height:14px;border-radius:999px;overflow:hidden;margin:10px 0 8px}
+.split i:first-child{background:#ff9d00}.split i:last-child{background:rgba(49,44,33,.18)}
+.split-l{display:flex;justify-content:space-between;font-size:11px;color:var(--muted)}
+.pipe{display:grid;grid-template-columns:repeat(6,1fr);gap:5px;align-items:end;height:60px;margin:10px 0}
+.pipe i{display:block;border-radius:5px;background:linear-gradient(180deg,#ffcf7a,#ff9d00)}
+.pipe i.dead{background:repeating-linear-gradient(135deg,rgba(49,44,33,.12) 0 4px,rgba(49,44,33,.04) 4px 8px)}
+.tcards .rv.mo{transition-duration:.5s}
 
 /* then, who is worth calling back */
-.then{padding:clamp(40px,6vw,72px) clamp(20px,4vw,56px);text-align:center;display:flex;flex-direction:column;align-items:center}
-.then .li-lede{margin-left:auto;margin-right:auto;color:var(--olive)}
-.then .btn{margin-top:24px}
+.then{border-radius:32px;padding:clamp(28px,5vw,64px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.then .btn{margin-top:26px}
+.lead-card{width:100%;max-width:440px;justify-self:center;padding:18px}
+.lead-row{display:flex;align-items:center;gap:12px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.lead-row .who{display:grid;flex:1;font-size:14px}
+.lead-row .who span{font-size:12px;color:var(--muted)}
+.lead-f{display:grid;grid-template-columns:104px 1fr;align-items:center;gap:10px;padding:10px 0;font-size:12px;color:var(--muted)}
+.lead-f+.lead-f{border-top:1px dashed var(--line)}
 
-@media (max-width:900px){
-  .says{grid-template-columns:1fr}
-  .qs,.ins{grid-template-columns:1fr}
-  .qs>*,.qs>:nth-child(7),.ins li,.ins li:nth-child(4),.ins li:nth-child(5){grid-column:auto}
-  .pick-stage{height:300px}
+@media (max-width:980px){
+  .qgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .qhead{grid-row:auto;grid-column:1/-1;position:static}
+  .teams{grid-template-columns:1fr}
+  .tidx{display:none}
 }
-@media (max-width:480px){.flip{grid-template-columns:1fr}.pick-stage{height:380px}.js:not(.rm) .pick-stage{height:260px}}
+@media (max-width:900px){
+  .hero2,.says,.then{grid-template-columns:1fr}
+  .ins{grid-template-columns:1fr}
+  .ins li,.ins li:nth-child(4),.ins li:nth-child(5){grid-column:auto}
+  .tcard{grid-template-columns:1fr;min-height:0}
+  .tcard h3{margin-top:24px}
+  .tcard .mk{max-width:320px}
+}
+@media (max-width:600px){
+  .qgrid{grid-template-columns:1fr}
+  .hero-art{min-height:440px;padding:20px}
+  .win{width:88%}
+  .real{width:min(220px,66%)}
+  .flip{grid-template-columns:1fr}
+}
+@media (max-width:980px){.qt.mo,.ins>li.mo{transition-delay:0s}}
 </style>
 
 <section class="a-hero li-hero" aria-labelledby="li-title">
-  <div class="wrap">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span>Loss intelligence</span></nav>
-    <h1 id="li-title">The real reasons you lose deals and customers</h1>
-    <p class="a-lede">We read every closed-lost deal and churned account, including the notes nobody opens, and turn them into short reports. Each one ends in a decision for sales, CS, product or the board.</p>
-    <svg class="li-ribbon" aria-hidden="true" viewBox="0 0 1280 260" preserveAspectRatio="none">
-      <defs>
-        <linearGradient id="gSol" x1="0" x2="1"><stop offset="0" stop-color="#ffcf7a"/><stop offset=".45" stop-color="#ff9d00"/><stop offset=".75" stop-color="#ffd9a0"/><stop offset="1" stop-color="#ffb43d"/></linearGradient>
-        <linearGradient id="gEmber" x1="0" x2="1"><stop offset="0" stop-color="#e34608" stop-opacity=".9"/><stop offset=".5" stop-color="#ff7a3d" stop-opacity=".15"/><stop offset="1" stop-color="#e34608" stop-opacity=".85"/></linearGradient>
-        <linearGradient id="gCream" x1="0" x2="1"><stop offset="0" stop-color="#eeeadc"/><stop offset=".5" stop-color="#fff4dc"/><stop offset="1" stop-color="#e8dcc0"/></linearGradient>
-        <filter id="soft" x="-5%" y="-30%" width="110%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
-      </defs>
-      <g filter="url(#soft)">
-        <path d="M0 150 C160 70 300 60 470 120 S800 200 980 110 S1200 50 1280 80 L1280 120 C1200 100 1110 110 980 150 S640 230 470 160 S150 110 0 190 Z" fill="url(#gCream)"/>
-        <path d="M0 110 C180 170 330 190 520 130 S860 60 1040 140 S1220 190 1280 160 L1280 190 C1210 220 1120 190 1040 170 S800 100 520 165 S170 200 0 140 Z" fill="url(#gSol)" opacity=".9"/>
-        <path d="M0 175 C120 140 260 110 380 150 S620 220 760 150 S1020 70 1150 130 S1260 160 1280 150 L1280 165 C1240 175 1180 165 1150 150 S960 110 760 175 S520 200 380 175 S140 165 0 195 Z" fill="url(#gEmber)"/>
-      </g>
-    </svg>
-  </div>
-</section>
-
-<section class="li-sec" aria-labelledby="says-title">
-  <div class="wrap says">
-    <div class="rv" data-motion>
-      <h2 id="says-title">What your CRM says, and what happened</h2>
-      <p class="li-lede">Your picklist says "Price". The notes often say something else: a missing integration, a champion who left, a product nobody switched on. We read both and show you where they disagree.</p>
+  <div class="wrap hero2">
+    <div>
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span>Loss intelligence</span></nav>
+      <h1 id="li-title">The real reasons you lose deals and customers</h1>
+      <p class="a-lede">We read every closed-lost deal and churned account, including the notes nobody opens, and turn them into short reports. Each one ends in a decision for sales, CS, product or the board.</p>
+      <div class="hero-cta"><a class="btn btn-dark" href="https://calendly.com/vikrant-intellible/30min">Book a call</a></div>
     </div>
-    <div class="stage warm1 pick-stage">
-      <div class="flip" data-flip>
-        <div class="flip-in">
-          <div class="face front g"><span class="lbl">Closed lost reason</span><div class="field">Price<svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="#312c21" stroke-width="1.6"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></div></div>
-          <div class="face back g"><span class="lbl">The notes</span><div class="field">Missing integration<i aria-hidden="true"></i></div></div>
+    <div class="stage warm1 hero-art">
+      <svg class="flow" aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M58 52 C70 52 72 66 80 70" stroke="#fff" stroke-opacity=".85" stroke-width=".5" stroke-dasharray="1.2 1.4" fill="none" vector-effect="non-scaling-stroke"/></svg>
+      <div class="win">
+        <div class="win-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="win-body">
+          <div class="acct"><span class="av">HR</span><b>Harbour Retail</b></div>
+          <div><span class="lbl">Closed lost reason</span><div class="field">Price<svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="#312c21" stroke-width="1.6"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></div></div>
+          <span class="lbl">Notes</span>
+          <div class="note"><span class="sk" style="width:88%"></span><span class="chip">went quiet</span><span class="sk" style="width:62%"></span></div>
+          <div class="note"><span class="sk" style="width:74%"></span><span class="chip hot">Champion left</span><span class="sk" style="width:80%"></span></div>
         </div>
+      </div>
+      <div class="mk real">
+        <span class="lbl">Real reason</span>
+        <div class="rr"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#e34608" stroke-width="2"><path d="M3 8.5 6.5 12 13 4.5"/></svg>Champion left</div>
+        <span class="dec">Call now</span>
       </div>
     </div>
   </div>
 </section>
 
-<section class="li-sec" style="padding-top:0" aria-labelledby="qs-title">
-  <div class="wrap">
-    <h2 id="qs-title" class="rv" data-motion>Seven questions, answered from your own data</h2>
-    <div class="qs" data-motion>
-      <div class="hl" style="--k:0"><article class="q g"><span class="n">01</span><h3>Why do we actually lose?</h3><ul><li>Loss reasons ranked by revenue.</li><li>Your CRM's version against the notes.</li><li>The losses nobody explained, counted and valued.</li></ul><span class="dec">Decision: fix the pitch</span></article></div>
-      <article class="q gl" style="--k:1"><span class="n">02</span><h3>Why do customers leave?</h3><ul><li>Churn you caused against churn they chose.</li><li>Customers who paid but never switched it on.</li><li>Accounts still paying with usage gone flat.</li></ul><span class="dec">Decision: step in early</span></article>
-      <article class="q gl" style="--k:2"><span class="n">03</span><h3>What should we build next?</h3><ul><li>Features you lost deals over, priced.</li><li>Features you already had when they left.</li><li>The customer's own words for the gap.</li></ul><span class="dec">Decision: rank the roadmap</span></article>
-      <article class="q gl" style="--k:3"><span class="n">04</span><h3>Where do deals die?</h3><ul><li>Losses and value by stage.</li><li>Deals that stalled far past normal.</li><li>Deals that died weeks before anyone marked them lost.</li></ul><span class="dec">Decision: fix the stage</span></article>
-      <article class="q gl" style="--k:4"><span class="n">05</span><h3>Who do we lose to?</h3><ul><li>Revenue lost per rival.</li><li>The stage where each one wins.</li><li>Who takes your customers against who beats you in deals.</li></ul><span class="dec">Decision: know the rival</span></article>
-      <article class="q gl" style="--k:5"><span class="n">06</span><h3>Can we trust our data?</h3><ul><li>A CRM health scorecard.</li><li>The deals we could not assess because fields were empty.</li><li>A better lost-reason picklist for next year.</li></ul><span class="dec">Decision: fund the cleanup</span></article>
-      <article class="q gl" style="--k:6"><span class="n">07</span><h3>What runs across the whole base?</h3><ul><li>The same reason before and after the sale.</li><li>Losses clustered around seasonal dips and year end.</li><li>Companies lost as a deal and again as a customer.</li></ul><span class="dec">Decision: choose where to focus</span></article>
+<section class="li-sec" aria-labelledby="says-title">
+  <div class="wrap says">
+    <div class="stage warm2 pick-stage">
+      <div class="flip" data-flip>
+        <div class="flip-in">
+          <div class="face front mk"><span class="lbl">Closed lost reason</span><div class="field">Price<svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="#312c21" stroke-width="1.6"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></div></div>
+          <div class="face back mk"><span class="lbl">The notes</span><div class="field">Missing integration<i aria-hidden="true"></i></div></div>
+        </div>
+      </div>
+      <div class="note mk"><span class="sk" style="width:70%"></span><span class="chip hot">needed an integration</span><span class="sk" style="width:84%"></span></div>
+    </div>
+    <div class="rv" data-motion>
+      <h2 id="says-title">What your CRM says, and what happened</h2>
+      <p class="li-lede">Your picklist says "Price". The notes often say something else. We read both and show you where they disagree.</p>
     </div>
   </div>
 </section>
 
+<section class="li-sec" style="padding-top:0" aria-labelledby="qs-title">
+  <div class="wrap qgrid">
+    <div class="qhead"><h2 id="qs-title">Seven questions, answered from your own data</h2></div>
+
+    <article class="qt" data-motion style="--k:0">
+      <div class="stage soft1 qart"><div class="mk">
+        <div class="mk-h"><b>Ranked by revenue</b></div>
+        <div class="bars"><div class="bar">Champion left<i style="--w:92%"></i></div><div class="bar">Missing integration<i style="--w:66%"></i></div><div class="bar mute">Price<i style="--w:40%"></i></div></div>
+      </div></div>
+      <h3>Why do we actually lose?</h3><span class="dec">Fix the pitch</span>
+    </article>
+
+    <article class="qt" data-motion style="--k:1">
+      <div class="stage soft2 qart"><div class="mk">
+        <div class="mk-h"><b>Usage</b><span class="chip hot">Still paying</span></div>
+        <svg class="spark" aria-hidden="true" viewBox="0 0 200 58" preserveAspectRatio="none"><path d="M0 40 C25 30 40 12 62 14 S96 30 112 44 S160 52 200 52" stroke="#e34608" stroke-width="2.2" fill="none"/><path d="M0 40 C25 30 40 12 62 14 S96 30 112 44 S160 52 200 52 L200 58 L0 58Z" fill="#ff9d00" fill-opacity=".14"/></svg>
+        <span class="chip">Never switched on</span>
+      </div></div>
+      <h3>Why do customers leave?</h3><span class="dec">Step in early</span>
+    </article>
+
+    <article class="qt" data-motion style="--k:2">
+      <div class="stage soft3 qart"><div class="mk">
+        <div class="quote">No multi-branch reporting</div>
+        <div class="stack" style="margin-top:14px"><i style="width:46%"></i><i style="width:30%"></i><i style="width:24%"></i></div>
+        <div class="stack" style="width:72%"><i style="width:50%"></i><i style="width:20%"></i><i style="width:30%"></i></div>
+        <div class="stack" style="width:44%"><i style="width:60%"></i><i style="width:25%"></i><i style="width:15%"></i></div>
+      </div></div>
+      <h3>What should we build next?</h3><span class="dec">Rank the roadmap</span>
+    </article>
+
+    <article class="qt" data-motion style="--k:3">
+      <div class="stage soft2 qart"><div class="mk fun">
+        <i style="width:100%"></i><i style="width:84%"></i>
+        <div class="fun-row"><i class="on" style="width:64%"></i><span class="chip hot">Stalled</span></div>
+        <i style="width:40%"></i><i style="width:24%"></i>
+      </div></div>
+      <h3>Where do deals die?</h3><span class="dec">Fix the stage</span>
+    </article>
+
+    <article class="qt" data-motion style="--k:4">
+      <div class="stage soft1 qart"><div class="mk">
+        <div class="rival"><svg class="logo" aria-hidden="true" viewBox="0 0 28 28"><circle cx="14" cy="14" r="10" fill="none" stroke="#312c21" stroke-width="4"/></svg><span class="sk" style="max-width:90px"></span><span class="chip">In deals</span></div>
+        <div class="rival"><svg class="logo" aria-hidden="true" viewBox="0 0 28 28"><path d="M14 3 26 25H2Z" fill="#e34608"/></svg><span class="sk" style="max-width:70px"></span><span class="chip hot">Takes customers</span></div>
+      </div></div>
+      <h3>Who do we lose to?</h3><span class="dec">Know the rival</span>
+    </article>
+
+    <article class="qt" data-motion style="--k:5">
+      <div class="stage soft3 qart"><div class="mk">
+        <div class="mk-h" style="margin-bottom:4px"><b>CRM health</b></div>
+        <div class="chk">Lost reason<span class="dot"><svg aria-hidden="true" width="9" height="9" viewBox="0 0 10 10" fill="none" stroke="#6b3a00" stroke-width="2"><path d="M1.5 5.5 4 8l4.5-6"/></svg></span></div>
+        <div class="chk">Notes<span class="dot"><svg aria-hidden="true" width="9" height="9" viewBox="0 0 10 10" fill="none" stroke="#6b3a00" stroke-width="2"><path d="M1.5 5.5 4 8l4.5-6"/></svg></span></div>
+        <div class="chk">Competitor<span class="dot no"></span></div>
+        <div class="chk">Stage<span class="dot no"></span></div>
+      </div></div>
+      <h3>Can we trust our data?</h3><span class="dec">Fund the cleanup</span>
+    </article>
+
+    <article class="qt" data-motion style="--k:6">
+      <div class="stage soft1 qart"><div class="mk">
+        <div class="acct"><span class="av">BL</span><b>Bridgeport Logistics</b></div>
+        <div class="tline"><span class="chip" style="left:24%">Deal</span><span class="pt" style="left:24%"></span><span class="chip hot" style="left:76%">Customer</span><span class="pt" style="left:76%"></span></div>
+      </div></div>
+      <h3>What runs across the whole base?</h3><span class="dec">Choose where to focus</span>
+    </article>
+  </div>
+</section>
+
 <section class="li-sec dark" aria-labelledby="tog-title">
-  <svg class="stars" aria-hidden="true" viewBox="0 0 1200 720" preserveAspectRatio="xMidYMid slice"><path d="M250 210L238 230M250 210L237 195M250 210L210 203M250 210L296 224M250 210L294 218M250 210L271 218M250 210L188 235M250 210L273 228M250 210L197 166M560 470L522 454M560 470L581 468M560 470L583 448M560 470L576 486M560 470L535 521M560 470L583 509M560 470L534 445M560 470L539 465M560 470L589 479M880 200L861 168M880 200L859 240M880 200L845 208M880 200L897 153M880 200L882 243M880 200L809 191M880 200L875 172M880 200L905 197M880 200L823 226M1040 520L1068 552M1040 520L1098 532M1040 520L1045 477M1040 520L1067 499M1040 520L1022 479M1040 520L999 502M1040 520L1081 468M1040 520L982 528M1040 520L1097 538M420 610L372 559M420 610L436 584M420 610L375 641M420 610L466 615M420 610L432 628M420 610L481 629M420 610L443 629M420 610L364 646M420 610L460 628" stroke="#eeeadc" stroke-opacity=".14" stroke-width="1" fill="none"/><path d="M250 210L880 200M880 200L560 470M560 470L1040 520M1040 520L420 610M420 610L560 470" stroke="#ff9d00" stroke-opacity=".22" stroke-width="1" stroke-dasharray="3 6" fill="none"/><g fill="#eeeadc" fill-opacity=".28"><circle cx="1125" cy="284" r="1.2"/><circle cx="280" cy="440" r="1.2"/><circle cx="1126" cy="285" r="1.2"/><circle cx="850" cy="367" r="1.2"/><circle cx="779" cy="236" r="1.2"/><circle cx="309" cy="84" r="1.2"/><circle cx="360" cy="154" r="1.2"/><circle cx="475" cy="674" r="1.2"/><circle cx="477" cy="12" r="1.2"/><circle cx="993" cy="603" r="1.2"/><circle cx="373" cy="269" r="1.2"/><circle cx="577" cy="4" r="1.2"/><circle cx="298" cy="429" r="1.2"/><circle cx="1094" cy="378" r="1.2"/><circle cx="1159" cy="326" r="1.2"/><circle cx="257" cy="707" r="1.2"/><circle cx="1055" cy="632" r="1.2"/><circle cx="110" cy="467" r="1.2"/><circle cx="1145" cy="401" r="1.2"/><circle cx="815" cy="408" r="1.2"/><circle cx="807" cy="106" r="1.2"/><circle cx="986" cy="649" r="1.2"/><circle cx="820" cy="63" r="1.2"/><circle cx="390" cy="68" r="1.2"/><circle cx="427" cy="451" r="1.2"/><circle cx="332" cy="112" r="1.2"/><circle cx="696" cy="615" r="1.2"/><circle cx="107" cy="104" r="1.2"/><circle cx="0" cy="580" r="1.2"/><circle cx="309" cy="549" r="1.2"/><circle cx="207" cy="372" r="1.2"/><circle cx="52" cy="72" r="1.2"/><circle cx="425" cy="628" r="1.2"/><circle cx="770" cy="152" r="1.2"/><circle cx="516" cy="355" r="1.2"/><circle cx="745" cy="485" r="1.2"/><circle cx="251" cy="118" r="1.2"/><circle cx="999" cy="477" r="1.2"/><circle cx="983" cy="495" r="1.2"/><circle cx="638" cy="87" r="1.2"/><circle cx="295" cy="104" r="1.2"/><circle cx="701" cy="271" r="1.2"/><circle cx="980" cy="708" r="1.2"/><circle cx="330" cy="528" r="1.2"/><circle cx="47" cy="210" r="1.2"/><circle cx="1081" cy="370" r="1.2"/></g><g fill="#ff9d00"><circle cx="238" cy="230" r="2"/><circle cx="237" cy="195" r="3"/><circle cx="210" cy="203" r="3"/><circle cx="296" cy="224" r="2"/><circle cx="294" cy="218" r="3"/><circle cx="271" cy="218" r="2.4"/><circle cx="188" cy="235" r="3"/><circle cx="273" cy="228" r="2"/><circle cx="197" cy="166" r="3"/><circle cx="250" cy="210" r="5"/><circle cx="250" cy="210" r="14" fill-opacity=".18"/></g><g fill="#e34608"><circle cx="522" cy="454" r="2.4"/><circle cx="581" cy="468" r="3"/><circle cx="583" cy="448" r="2.4"/><circle cx="576" cy="486" r="2"/><circle cx="535" cy="521" r="2.4"/><circle cx="583" cy="509" r="2"/><circle cx="534" cy="445" r="3"/><circle cx="539" cy="465" r="3"/><circle cx="589" cy="479" r="3"/><circle cx="560" cy="470" r="5"/><circle cx="560" cy="470" r="14" fill-opacity=".18"/></g><g fill="#ff9d00"><circle cx="861" cy="168" r="2.4"/><circle cx="859" cy="240" r="3"/><circle cx="845" cy="208" r="2"/><circle cx="897" cy="153" r="3"/><circle cx="882" cy="243" r="2"/><circle cx="809" cy="191" r="2"/><circle cx="875" cy="172" r="2.4"/><circle cx="905" cy="197" r="3"/><circle cx="823" cy="226" r="2"/><circle cx="880" cy="200" r="5"/><circle cx="880" cy="200" r="14" fill-opacity=".18"/></g><g fill="#ffb43d"><circle cx="1068" cy="552" r="2"/><circle cx="1098" cy="532" r="3"/><circle cx="1045" cy="477" r="2.4"/><circle cx="1067" cy="499" r="2.4"/><circle cx="1022" cy="479" r="3"/><circle cx="999" cy="502" r="2"/><circle cx="1081" cy="468" r="2"/><circle cx="982" cy="528" r="2.4"/><circle cx="1097" cy="538" r="2.4"/><circle cx="1040" cy="520" r="5"/><circle cx="1040" cy="520" r="14" fill-opacity=".18"/></g><g fill="#ff9d00"><circle cx="372" cy="559" r="2.4"/><circle cx="436" cy="584" r="2"/><circle cx="375" cy="641" r="3"/><circle cx="466" cy="615" r="3"/><circle cx="432" cy="628" r="2.4"/><circle cx="481" cy="629" r="2.4"/><circle cx="443" cy="629" r="3"/><circle cx="364" cy="646" r="2.4"/><circle cx="460" cy="628" r="2.4"/><circle cx="420" cy="610" r="5"/><circle cx="420" cy="610" r="14" fill-opacity=".18"/></g></svg>
+  <svg class="stars" aria-hidden="true" viewBox="0 0 1200 720" preserveAspectRatio="xMidYMid slice"><path d="M250 210L880 200M880 200L560 470M560 470L1040 520M1040 520L420 610M420 610L560 470" stroke="#ff9d00" stroke-opacity=".22" stroke-width="1" stroke-dasharray="3 6" fill="none"/><g fill="#eeeadc" fill-opacity=".28"><circle cx="1125" cy="284" r="1.2"/><circle cx="280" cy="440" r="1.2"/><circle cx="850" cy="367" r="1.2"/><circle cx="779" cy="236" r="1.2"/><circle cx="309" cy="84" r="1.2"/><circle cx="360" cy="154" r="1.2"/><circle cx="475" cy="674" r="1.2"/><circle cx="477" cy="12" r="1.2"/><circle cx="993" cy="603" r="1.2"/><circle cx="373" cy="269" r="1.2"/><circle cx="577" cy="4" r="1.2"/><circle cx="1094" cy="378" r="1.2"/><circle cx="1159" cy="326" r="1.2"/><circle cx="257" cy="707" r="1.2"/><circle cx="1055" cy="632" r="1.2"/><circle cx="110" cy="467" r="1.2"/><circle cx="807" cy="106" r="1.2"/><circle cx="820" cy="63" r="1.2"/><circle cx="390" cy="68" r="1.2"/><circle cx="107" cy="104" r="1.2"/><circle cx="207" cy="372" r="1.2"/><circle cx="52" cy="72" r="1.2"/><circle cx="770" cy="152" r="1.2"/><circle cx="638" cy="87" r="1.2"/><circle cx="1081" cy="370" r="1.2"/></g><g fill="#ff9d00"><circle cx="250" cy="210" r="4"/><circle cx="880" cy="200" r="4"/><circle cx="1040" cy="520" r="4"/></g><g fill="#e34608"><circle cx="560" cy="470" r="4"/><circle cx="420" cy="610" r="4"/></g></svg>
   <div class="wrap">
     <h2 id="tog-title" class="rv" data-motion>What shows up when you put them together</h2>
-    <ol class="ins" data-motion>
-      <li style="--k:0">Customers who said "price" but never switched the product on. They left over onboarding and blamed the invoice.</li>
-      <li style="--k:1">Price that loses you deals and customers is a pricing problem. Price that only loses deals is a positioning problem.
-        <div class="life" aria-hidden="true"><span class="pt" style="left:25%"><b>Price</b><i></i></span><span class="sale"></span><span class="pt" style="left:75%"><b>Price</b><i></i></span><span class="tl" style="left:0">Before the sale</span><span class="tl" style="right:0">After the sale</span></div>
+    <ol class="ins">
+      <li data-motion style="--k:0">
+        <div class="iv"><div class="dk-row"><span class="dk">"price"</span><span class="tog"><i aria-hidden="true"></i>Never switched on</span></div></div>
+        <p>They left over onboarding and blamed the invoice.</p>
       </li>
-      <li style="--k:2">One number per missing feature, adding up lost deals, lost customers and blocked win-backs. A roadmap that argues for itself.</li>
-      <li style="--k:3">The competitor you think you have, and the one taking your customers.</li>
-      <li style="--k:4">Revenue lost because nobody chased the renewal. Usually the cheapest thing to fix.</li>
+      <li data-motion style="--k:1">
+        <div class="iv"><div class="life"><span class="pt" style="left:22%"><b>Price</b><i></i></span><span class="sale"></span><span class="pt" style="left:78%"><b>Price</b><i></i></span><span class="tl" style="left:0">Before the sale</span><span class="tl" style="right:0">After the sale</span></div></div>
+        <p>Deals and customers: a pricing problem. Deals only: positioning.</p>
+      </li>
+      <li data-motion style="--k:2">
+        <div class="iv"><div class="dstack">
+          <div class="stack"><i style="width:44%"></i><i style="width:34%"></i><i style="width:22%"></i></div>
+          <div class="stack" style="width:70%"><i style="width:40%"></i><i style="width:35%"></i><i style="width:25%"></i></div>
+          <div class="stack" style="width:42%"><i style="width:55%"></i><i style="width:20%"></i><i style="width:25%"></i></div>
+          <div class="legend"><span style="--c:#ff9d00">Deals</span><span style="--c:#e34608">Customers</span><span style="--c:#ffd28a">Win-backs</span></div>
+        </div></div>
+        <p>One number per missing feature. A roadmap that argues for itself.</p>
+      </li>
+      <li data-motion style="--k:3">
+        <div class="iv"><div class="rv2">
+          <span class="dk dim"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 28 28"><circle cx="14" cy="14" r="10" fill="none" stroke="#eeeadc" stroke-width="4"/></svg><span class="sk" style="width:56px;background:rgba(238,234,220,.35)"></span></span>
+          <svg aria-hidden="true" width="26" height="12" viewBox="0 0 26 12" fill="none" stroke="#ff9d00" stroke-width="1.6"><path d="M0 6h23M18 1.5 23 6l-5 4.5"/></svg>
+          <span class="dk hot"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 28 28"><path d="M14 3 26 25H2Z" fill="#ff9d00"/></svg><span class="sk" style="width:56px;background:rgba(255,157,0,.55)"></span></span>
+        </div></div>
+        <p>The competitor you think you have, and the one taking your customers.</p>
+      </li>
+      <li data-motion style="--k:4">
+        <div class="iv"><div class="cal" style="position:relative"><div class="cal-h">Renewal</div><div class="cal-g" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="x"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="strike" aria-hidden="true"></span></div></div>
+        <p>Nobody chased the renewal. Usually the cheapest thing to fix.</p>
+      </li>
     </ol>
   </div>
 </section>
@@ -272,18 +449,24 @@
 <section class="li-sec" aria-labelledby="teams-title">
   <div class="wrap">
     <h2 id="teams-title" class="rv" data-motion>Decisions by team</h2>
-    <div class="teams" data-tabs>
-      <div class="tablist" aria-label="Decisions by team">
-        <button type="button" id="tab-product">Product</button><button type="button" id="tab-pricing">Pricing</button><button type="button" id="tab-sales">Sales</button><button type="button" id="tab-cs">Customer success</button><button type="button" id="tab-forecasting">Forecasting</button><button type="button" id="tab-board">Board</button>
+    <div class="teams">
+      <div class="tcards">
+        <article class="tcard rv" data-motion id="team-product"><div><span class="pill">Product</span><h3>Which feature to build next, argued in revenue.</h3></div>
+          <div class="mk"><div class="bars" style="margin:0"><div class="bar">Build next<i style="--w:90%"></i></div><div class="bar mute">&nbsp;<i style="--w:56%"></i></div><div class="bar mute">&nbsp;<i style="--w:30%"></i></div></div></div></article>
+        <article class="tcard rv" data-motion id="team-pricing"><div><span class="pill">Pricing</span><h3>Whether you have a price or value problem.</h3></div>
+          <div class="mk"><div class="mk-h"><b>Usage</b><span class="chip hot">Never uses</span></div><div class="split"><i style="width:18%"></i><i style="width:82%"></i></div></div></article>
+        <article class="tcard rv" data-motion id="team-sales"><div><span class="pill">Sales</span><h3>Which stage to redesign, and where to tighten qualification.</h3></div>
+          <div class="mk fun"><i style="width:100%"></i><div class="fun-row"><i class="on" style="width:70%"></i><span class="chip hot">Redesign</span></div><i style="width:46%"></i><i style="width:28%"></i></div></article>
+        <article class="tcard rv" data-motion id="team-cs"><div><span class="pill">Customer success</span><h3>Which live accounts to step in on now.</h3></div>
+          <div class="mk"><div class="acct"><span class="av">FF</span><b>Falcon Freight</b></div><div style="margin-top:12px"><span class="dec">Step in early</span></div></div></article>
+        <article class="tcard rv" data-motion id="team-forecasting"><div><span class="pill">Forecasting</span><h3>How much of the pipeline is already dead.</h3></div>
+          <div class="mk"><div class="pipe" aria-hidden="true"><i style="height:90%"></i><i class="dead" style="height:70%"></i><i style="height:76%"></i><i class="dead" style="height:52%"></i><i class="dead" style="height:64%"></i><i style="height:40%"></i></div><span class="chip ink">Close or kill</span></div></article>
+        <article class="tcard rv" data-motion id="team-board"><div><span class="pill">Board</span><h3>"Why did we miss", answered with evidence.</h3></div>
+          <div class="mk"><span class="lbl">Churn</span><div class="split"><i style="width:58%"></i><i style="width:42%"></i></div><div class="split-l"><span>Preventable</span><span>Structural</span></div></div></article>
       </div>
-      <div class="tpanels">
-        <div class="tpanel gl on" id="panel-product"><h3>Product</h3><p>Which feature to build next, argued in revenue. Which gaps nobody actually loses deals over.</p></div>
-        <div class="tpanel gl" id="panel-pricing"><h3>Pricing</h3><p>Whether you have a price problem or a value problem. Which segment pays for something it never uses.</p></div>
-        <div class="tpanel gl" id="panel-sales"><h3>Sales</h3><p>Which stage to redesign, and where to tighten qualification.</p></div>
-        <div class="tpanel gl" id="panel-cs"><h3>Customer success</h3><p>Which live accounts to step in on now, and whether onboarding or support causes more churn.</p></div>
-        <div class="tpanel gl" id="panel-forecasting"><h3>Forecasting</h3><p>How much of the current pipeline is already dead, and when to force a close-or-kill call.</p></div>
-        <div class="tpanel gl" id="panel-board"><h3>Board</h3><p>An answer to "why did we miss" with evidence, and churn split into preventable and structural.</p></div>
-      </div>
+      <nav class="tidx" aria-label="Teams">
+        <a href="#team-product">Product</a><a href="#team-pricing">Pricing</a><a href="#team-sales">Sales</a><a href="#team-cs">Customer success</a><a href="#team-forecasting">Forecasting</a><a href="#team-board">Board</a>
+      </nav>
     </div>
   </div>
 </section>
@@ -291,9 +474,18 @@
 <section class="li-sec" style="padding-top:0" aria-labelledby="then-title">
   <div class="wrap">
     <div class="stage warm3 then">
-      <h2 id="then-title">Then, who is worth calling back</h2>
-      <p class="li-lede">Once you know why, we rank the accounts worth reopening: why now, who to contact, the opening line, and the objections to expect. Same audit.</p>
-      <a class="btn btn-dark" href="/how-it-works">See how it works</a>
+      <div class="mk lead-card">
+        <div class="lead-row"><span class="av">HR</span><span class="who"><b>Harbour Retail</b><span>Champion left</span></span><span class="dec">Winnable</span></div>
+        <div class="lead-f">Why now<span class="sk" style="width:86%"></span></div>
+        <div class="lead-f">Who to contact<span class="sk" style="width:62%"></span></div>
+        <div class="lead-f">Opening line<span class="sk" style="width:92%"></span></div>
+        <div class="lead-f">Objections<span class="sk" style="width:74%"></span></div>
+      </div>
+      <div class="rv" data-motion>
+        <h2 id="then-title">Then, who is worth calling back</h2>
+        <p class="li-lede">Once you know why, we rank the accounts worth reopening. Same audit.</p>
+        <a class="btn btn-dark" href="/how-it-works">See how it works</a>
+      </div>
     </div>
   </div>
 </section>

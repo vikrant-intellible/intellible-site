@@ -1,4 +1,4 @@
-// /loss-intelligence: picklist flip and team tabs. Content is complete without this file.
+// /loss-intelligence: picklist flip and the sticky team index. Content is complete without this file.
 {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -7,6 +7,7 @@
   if (flip && !reduce) {
     flip.tabIndex = 0;
     flip.setAttribute('role', 'button');
+    flip.setAttribute('aria-label', 'Closed lost reason: Price. The notes: Missing integration');
     const toggle = () => flip.classList.toggle('on');
     flip.addEventListener('click', toggle);
     flip.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); } });
@@ -21,37 +22,26 @@
     }
   }
 
-  // Tabs: without JS every panel shows, stacked, with its team name.
-  document.querySelectorAll('[data-tabs]').forEach(box => {
-    const list = box.querySelector('.tablist');
-    const tabs = [...list.querySelectorAll('button')];
-    const panels = tabs.map(t => document.getElementById(t.id.replace('tab-', 'panel-')));
-    list.setAttribute('role', 'tablist');
-    tabs.forEach((t, i) => {
-      t.setAttribute('role', 'tab');
-      t.setAttribute('aria-controls', panels[i].id);
-      panels[i].setAttribute('role', 'tabpanel');
-      panels[i].setAttribute('aria-labelledby', t.id);
-      panels[i].tabIndex = 0;
+  // Team index: highlight the card in view; clicking scrolls to it (plain anchors without JS).
+  const links = [...document.querySelectorAll('.tidx a')];
+  if (links.length && 'IntersectionObserver' in window) {
+    const set = id => links.forEach(l => {
+      const on = l.getAttribute('href') === '#' + id;
+      l.classList.toggle('on', on);
+      if (on) l.setAttribute('aria-current', 'true'); else l.removeAttribute('aria-current');
     });
-    const select = (i, focus) => {
-      tabs.forEach((t, j) => {
-        t.setAttribute('aria-selected', j === i);
-        t.tabIndex = j === i ? 0 : -1;
-        panels[j].classList.toggle('on', j === i);
-      });
-      if (focus) tabs[i].focus();
-    };
-    tabs.forEach((t, i) => {
-      t.addEventListener('click', () => select(i));
-      t.addEventListener('keydown', e => {
-        const n = tabs.length;
-        const k = { ArrowRight: i + 1, ArrowDown: i + 1, ArrowLeft: i - 1 + n, ArrowUp: i - 1 + n, Home: 0, End: n - 1 }[e.key];
-        if (k === undefined) return;
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) set(e.target.id); }),
+      { rootMargin: '-40% 0px -55% 0px' });
+    links.forEach(l => {
+      const card = document.querySelector(l.getAttribute('href'));
+      if (!card) return;
+      io.observe(card);
+      l.addEventListener('click', e => {
         e.preventDefault();
-        select(k % n, true);
+        card.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+        history.replaceState(null, '', l.getAttribute('href'));
+        set(card.id);
       });
     });
-    select(0);
-  });
+  }
 }
