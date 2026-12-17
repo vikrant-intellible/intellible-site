@@ -1,0 +1,17 @@
+# Intellible demo script v3 (approved by Vikrant, 4 Dec 2026). About 115 s, 12 scenes.
+Sample account: Meridian Pay (fictional). All rival and product names are fictional.
+
+| # | Time | On screen | Voiceover (exact) |
+|---|---|---|---|
+| 1 | 0:00 | Funnel: 181 lost deals narrowing to 13 "Winnable now" worth AED 776,700, every other deal in a named pile. Small "Sample account" label | Your CRM is full of lost deals and churned customers. Intellible tells you which ones to call this week, and why. |
+| 2 | 0:09 | CRM sign-in or file upload, then a short "Mapped" confirmation | Connect your CRM or send an export. That's all we need from you. |
+| 3 | 0:17 | Clean-up: duplicates merged, "already back in play" removed, a live customer's twin held for review, an opt-out shown as a note | First we clean. Duplicates, deals already back in play and live customers come out. Opt-outs are respected. |
+| 4 | 0:27 | Identity: one company renamed, one acquired with its parent shown, one closed | Then we confirm who each company is today. Renamed, acquired or closed. |
+| 5 | 0:35 | Two witnesses: the CRM says "No budget", a quote from the notes says "went with a cheaper rival", and the deal path shows a stall after the demo. Badge: "Confirmed" | Next, why they really left. We read the notes and check them against how the deal or the account actually behaved. When both agree, the reason is confirmed. |
+| 6 | 0:48 | Live signal feed per account: funding round, new job posts, new head of sales, rival price change, feature shipped. Each tagged with its date, its source and "Matched to this company" | Then what has changed since. We track the web for every account: funding, hiring, leadership moves, rival news. A signal only counts if it is dated after the loss, about the right company, and answers why they left. |
+| 7 | 1:04 | Ranked list with scores and piles (Winnable now, Find out first, Watch, Waiting for the date they gave, Rival likely locked in), each with an owner and a next check date | Every account lands in one pile, with an owner. The ones not ready yet come back on their own when the time is right. |
+| 8 | 1:14 | One account brief: why they were lost, with the quote, why now, the opening angle "Since they said no…", what to ask, and a contact note | Open any account: why they left, in their own words, why now, how to open the call and what to ask. |
+| 9 | 1:24 | Rehearsal: four seats (owner, finance, new leader, devil's advocate), three objections, starting answers, "Decide before the call" | Before anyone dials, the call is rehearsed. A simulated buying committee raises the objections, with a starting answer for each. |
+| 10 | 1:34 | Bonus insights in three panels: real top churn reasons ("For CS"), missing features with revenue at stake ("For product"), reasons and segments for campaigns ("For marketing") | You also get the bigger picture. Why customers really leave, so your CS team can protect against it. Which missing features cost you revenue, and how much. And the context your marketing team needs to build win-back campaigns. |
+| 11 | 1:48 | List sent to the CRM, then calls made in the client's name and meetings landing on a week calendar | The list goes into your CRM. Then we call the winnable accounts in your name and book the meetings. |
+| 12 | 1:58 | End card: INTELLIBLE, "Win back what left.", Book a strategy call | Intellible. Win back what left. |

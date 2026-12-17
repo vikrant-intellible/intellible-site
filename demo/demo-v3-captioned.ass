@@ -1,0 +1,45 @@
+[Script Info]
+; Intellible demo v3 burned-in captions. Source: demo-v3.srt (exact wording, reflowed only).
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+; Ink box #2C2B2C (solid), text #F6F6F1. BorderStyle 3 = opaque box; Outline = padding.
+Style: Cap,Inter Tight,44,&H00F1F6F6,&H00F1F6F6,&H002C2B2C,&H002C2B2C,0,0,0,0,100,100,0,0,3,11,0,2,200,200,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.25,0:00:03.64,Cap,,0,0,0,,Your CRM is full of lost\Ndeals and churned customers.
+Dialogue: 0,0:00:04.59,0:00:07.88,Cap,,0,0,0,,Intellible tells you which ones\Nto call this week, and why.
+Dialogue: 0,0:00:09.60,0:00:12.33,Cap,,0,0,0,,Connect your CRM or send an export.
+Dialogue: 0,0:00:13.18,0:00:14.79,Cap,,0,0,0,,That's all we need from you.
+Dialogue: 0,0:00:16.33,0:00:17.68,Cap,,0,0,0,,First we clean.
+Dialogue: 0,0:00:18.53,0:00:22.82,Cap,,0,0,0,,Duplicates, deals already back in\Nplay and live customers come out.
+Dialogue: 0,0:00:23.43,0:00:24.64,Cap,,0,0,0,,Opt-outs are respected.
+Dialogue: 0,0:00:26.48,0:00:29.19,Cap,,0,0,0,,Then we confirm who each company is today.
+Dialogue: 0,0:00:30.10,0:00:32.11,Cap,,0,0,0,,Renamed, acquired or closed.
+Dialogue: 0,0:00:33.81,0:00:36.02,Cap,,0,0,0,,Next, why they really left.
+Dialogue: 0,0:00:36.85,0:00:40.86,Cap,,0,0,0,,We read the notes and check them against how\Nthe deal or the account actually behaved.
+Dialogue: 0,0:00:41.71,0:00:44.12,Cap,,0,0,0,,When both agree, the reason is confirmed.
+Dialogue: 0,0:00:46.12,0:00:47.77,Cap,,0,0,0,,Then what has changed since.
+Dialogue: 0,0:00:48.52,0:00:53.89,Cap,,0,0,0,,We track the web for every account: funding,\Nhiring, leadership moves, rival news.
+Dialogue: 0,0:00:54.72,0:00:57.37,Cap,,0,0,0,,A signal only counts if it is dated after the loss,
+Dialogue: 0,0:00:57.44,0:01:00.21,Cap,,0,0,0,,about the right company, and answers why they left.
+Dialogue: 0,0:01:02.13,0:01:05.00,Cap,,0,0,0,,Every account lands in\None pile, with an owner.
+Dialogue: 0,0:01:05.79,0:01:09.02,Cap,,0,0,0,,The ones not ready yet come back on\Ntheir own when the time is right.
+Dialogue: 0,0:01:10.66,0:01:13.80,Cap,,0,0,0,,Open any account: why they\Nleft, in their own words,
+Dialogue: 0,0:01:13.84,0:01:16.99,Cap,,0,0,0,,why now, how to open the\Ncall and what to ask.
+Dialogue: 0,0:01:18.69,0:01:21.92,Cap,,0,0,0,,Before anyone dials,\Nthe call is rehearsed.
+Dialogue: 0,0:01:22.35,0:01:26.84,Cap,,0,0,0,,A simulated buying committee raises the\Nobjections, with a starting answer for each.
+Dialogue: 0,0:01:28.62,0:01:30.51,Cap,,0,0,0,,You also get the bigger picture.
+Dialogue: 0,0:01:31.34,0:01:35.59,Cap,,0,0,0,,Why customers really leave, so your\NCS team can protect against it.
+Dialogue: 0,0:01:36.10,0:01:39.19,Cap,,0,0,0,,Which missing features cost\Nyou revenue, and how much.
+Dialogue: 0,0:01:39.58,0:01:43.63,Cap,,0,0,0,,And the context your marketing team\Nneeds to build win-back campaigns.
+Dialogue: 0,0:01:45.68,0:01:47.99,Cap,,0,0,0,,The list goes into your CRM.
+Dialogue: 0,0:01:48.64,0:01:51.73,Cap,,0,0,0,,Then we call the winnable accounts\Nin your name and book the meetings.
+Dialogue: 0,0:01:53.59,0:01:54.63,Cap,,0,0,0,,Intellible.
+Dialogue: 0,0:01:54.67,0:01:56.64,Cap,,0,0,0,,Win back what left.
