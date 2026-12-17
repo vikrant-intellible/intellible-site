@@ -242,11 +242,13 @@
 /* decisions by team: stacked cards + sticky index */
 .teams{margin-top:clamp(32px,4vw,48px);display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:clamp(24px,4vw,64px);align-items:start}
 .tcards{display:grid;gap:20px}
-.tcard{scroll-margin-top:calc(var(--head) + 24px);border-radius:30px;padding:clamp(26px,3.4vw,44px);background:linear-gradient(160deg,#f6f1e6,#efe8d8);border:1px solid rgba(205,201,181,.55);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,250px);gap:clamp(20px,3vw,40px);align-items:end;min-height:280px}
+.teams-sec{position:relative;background-color:var(--bg);background-image:radial-gradient(38% 30% at 14% 30%,rgba(255,180,61,.95) 0,rgba(255,180,61,0) 70%),radial-gradient(36% 30% at 66% 62%,rgba(255,122,61,.75) 0,rgba(255,122,61,0) 70%),radial-gradient(34% 26% at 36% 92%,rgba(255,200,110,.85) 0,rgba(255,200,110,0) 70%);background-size:100% 700px;background-repeat:repeat-y;background-position:0 200px}
+.tcard{scroll-margin-top:calc(var(--head) + 24px);border-radius:30px;padding:clamp(26px,3.4vw,44px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,250px);gap:clamp(20px,3vw,40px);align-items:end;min-height:280px}
 .tcard .pill{align-self:start;background:rgba(255,255,255,.7);border:1px solid rgba(205,201,181,.6)}
 .tcard h3{margin-top:clamp(48px,6vw,88px);font-size:clamp(24px,2.5vw,32px);line-height:1.12;max-width:460px}
 .tcard .mk{align-self:center;box-shadow:0 14px 34px rgba(140,70,0,.12)}
-.tidx{position:sticky;top:calc(var(--head) + 32px);display:grid}
+.tidx{position:sticky;top:calc(var(--head) + 32px);display:grid;padding:6px 20px;border-radius:22px}
+.tidx a:last-child{border-bottom:0}
 .tidx a{display:flex;align-items:center;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--faint);transition:color .2s}
 .tidx a::after{content:"";width:8px;height:8px;border-radius:999px;background:var(--sun);opacity:0;transition:opacity .2s}
 .tidx a:hover,.tidx a.on{color:var(--ink)}
@@ -461,25 +463,25 @@
   </div>
 </section>
 
-<section class="li-sec" aria-labelledby="teams-title">
+<section class="li-sec teams-sec" aria-labelledby="teams-title">
   <div class="wrap">
     <h2 id="teams-title" class="rv" data-motion>Decisions by team</h2>
     <div class="teams">
       <div class="tcards">
-        <article class="tcard rv" data-motion id="team-product"><div><span class="pill">Product</span><h3>Which feature to build next.</h3></div>
+        <article class="tcard g rv" data-motion id="team-product"><div><span class="pill">Product</span><h3>Which feature to build next.</h3></div>
           <div class="mk"><div class="bars" style="margin:0"><div class="bar">Next<i style="--w:90%"></i></div><div class="bar mute">&nbsp;<i style="--w:56%"></i></div><div class="bar mute">&nbsp;<i style="--w:30%"></i></div></div></div></article>
-        <article class="tcard rv" data-motion id="team-pricing"><div><span class="pill">Pricing</span><h3>Price problem, or value problem?</h3></div>
+        <article class="tcard g rv" data-motion id="team-pricing"><div><span class="pill">Pricing</span><h3>Price problem, or value problem?</h3></div>
           <div class="mk"><div class="mk-h"><b>Usage</b><span class="chip hot">Unused</span></div><div class="split"><i style="width:18%"></i><i style="width:82%"></i></div></div></article>
-        <article class="tcard rv" data-motion id="team-sales"><div><span class="pill">Sales</span><h3>Which stage to redesign.</h3></div>
+        <article class="tcard g rv" data-motion id="team-sales"><div><span class="pill">Sales</span><h3>Which stage to redesign.</h3></div>
           <div class="mk fun"><i style="width:100%"></i><div class="fun-row"><i class="on" style="width:70%"></i><span class="chip hot">Redesign</span></div><i style="width:46%"></i><i style="width:28%"></i></div></article>
-        <article class="tcard rv" data-motion id="team-cs"><div><span class="pill">Customer success</span><h3>Which accounts to call now.</h3></div>
+        <article class="tcard g rv" data-motion id="team-cs"><div><span class="pill">Customer success</span><h3>Which accounts to call now.</h3></div>
           <div class="mk"><div class="acct"><span class="av">FF</span><b>Falcon Freight</b></div><div style="margin-top:12px"><span class="dec">Step in early</span></div></div></article>
-        <article class="tcard rv" data-motion id="team-forecasting"><div><span class="pill">Forecasting</span><h3>How much pipeline is already dead.</h3></div>
+        <article class="tcard g rv" data-motion id="team-forecasting"><div><span class="pill">Forecasting</span><h3>How much pipeline is already dead.</h3></div>
           <div class="mk"><div class="pipe" aria-hidden="true"><i style="height:90%"></i><i class="dead" style="height:70%"></i><i style="height:76%"></i><i class="dead" style="height:52%"></i><i class="dead" style="height:64%"></i><i style="height:40%"></i></div><span class="chip ink">Close or kill</span></div></article>
-        <article class="tcard rv" data-motion id="team-board"><div><span class="pill">Board</span><h3>Why we missed, backed by evidence.</h3></div>
+        <article class="tcard g rv" data-motion id="team-board"><div><span class="pill">Board</span><h3>Why we missed, backed by evidence.</h3></div>
           <div class="mk"><span class="lbl">Churn</span><div class="split"><i style="width:58%"></i><i style="width:42%"></i></div><div class="split-l"><span>Preventable</span><span>Structural</span></div></div></article>
       </div>
-      <nav class="tidx" aria-label="Teams">
+      <nav class="tidx gl" aria-label="Teams">
         <a href="#team-product">Product</a><a href="#team-pricing">Pricing</a><a href="#team-sales">Sales</a><a href="#team-cs">Customer success</a><a href="#team-forecasting">Forecasting</a><a href="#team-board">Board</a>
       </nav>
     </div>
