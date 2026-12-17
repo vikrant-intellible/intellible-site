@@ -8,13 +8,13 @@
 <script defer src="/analytics.js"></script>
 <script defer src="/assets/consent.js"></script>
 <title>Pricing · Intellible</title>
-<meta name="description" content="One Win-back audit covers your churned customers and your closed-lost deals. US$1,200 one-off, excl. VAT.">
+<meta name="description" content="One Win-back audit covers your churned customers and your closed-lost deals. US$599 founding client rate, one-off, excl. VAT.">
 <link rel="canonical" href="https://www.intellible.io/pricing">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.intellible.io/pricing">
 <meta property="og:site_name" content="Intellible">
 <meta property="og:title" content="Pricing · Intellible">
-<meta property="og:description" content="One Win-back audit covers your churned customers and your closed-lost deals. US$1,200 one-off, excl. VAT.">
+<meta property="og:description" content="One Win-back audit covers your churned customers and your closed-lost deals. US$599 founding client rate, one-off, excl. VAT.">
 <meta property="og:image" content="https://www.intellible.io/og-v2.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#fbfaf6">
@@ -31,7 +31,7 @@
    "@id": "https://www.intellible.io/pricing#page",
    "url": "https://www.intellible.io/pricing",
    "name": "Pricing · Intellible",
-   "description": "One Win-back audit covers your churned customers and your closed-lost deals. US$1,200 one-off, excl. VAT.",
+   "description": "One Win-back audit covers your churned customers and your closed-lost deals. US$599 founding client rate, one-off, excl. VAT.",
    "isPartOf": {
     "@id": "https://www.intellible.io/#site"
    },
@@ -59,13 +59,13 @@
     "@type": "Offer",
     "@id": "https://www.intellible.io/pricing#offer",
     "name": "Win-back audit",
-    "price": "1200",
+    "price": "599",
     "priceCurrency": "USD",
-    "description": "US$1,200 one-off, excl. VAT.",
+    "description": "US$599 founding client rate, one-off, excl. VAT.",
     "url": "https://www.intellible.io/pricing",
     "priceSpecification": {
      "@type": "UnitPriceSpecification",
-     "price": "1200",
+     "price": "599",
      "priceCurrency": "USD",
      "valueAddedTaxIncluded": false
     }
@@ -155,6 +155,11 @@
 .plan{min-height:clamp(440px,62svh,540px);border-radius:26px;padding:28px;display:flex;flex-direction:column}
 .plan .disp{font-size:24px;letter-spacing:-.01em}
 .plan .price{margin-top:20px;font-size:clamp(40px,4vw,48px)}
+.plan .fcr{margin-top:20px;font-size:13px;color:var(--olive)}
+.plan .was{margin-top:6px;font-size:22px;color:var(--muted)}
+.plan .was s{text-decoration:line-through;text-decoration-thickness:1.5px}
+.plan .price.now{margin-top:2px}
+.plan .price.now span{font:400 15px/1.4 "Inter Tight","Helvetica Neue",Arial,sans-serif;letter-spacing:0;color:var(--olive)}
 .plan ul{list-style:none;margin:22px 0 28px;padding:0;display:grid;gap:11px;font-size:14px}
 .plan li{display:flex;gap:10px;align-items:flex-start}
 .plan li svg{margin-top:3px;flex:none}
@@ -162,6 +167,7 @@
 .plan .btn{margin-top:auto;width:100%;height:46px}
 .hl{border-radius:26px;background:radial-gradient(110% 80% at 85% 0%,#ffd28a 0,rgba(255,210,138,0) 55%),radial-gradient(90% 70% at 0% 100%,#ffb43d 0,rgba(255,180,61,0) 60%),#f8e4c0}
 @media (max-width:900px){.plans{grid-template-columns:1fr}.plan{min-height:0}}
+.sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;clip-path:inset(50%)!important;white-space:nowrap!important;border:0!important}
 </style>
 <section class="screen" aria-labelledby="price-title">
   <div class="wrap">
@@ -173,8 +179,10 @@
       <div class="hl">
         <div class="plan g">
           <div class="disp">Win-back audit</div>
-          <div class="disp price">US$1,200</div>
-          <div style="margin-top:4px;font-size:13px;color:var(--olive)">one-off, excl. VAT</div>
+          <div class="fcr">Founding client rate</div>
+          <div class="disp was"><span class="sr-only">Was </span><s>US$1,200</s></div>
+          <div class="disp price now"><span class="sr-only">Now </span>US$599<span>, one-off Win-back audit</span></div>
+          <div style="margin-top:4px;font-size:13px;color:var(--olive)">excl. VAT</div>
           <ul>
             <li><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="#c54616" stroke-width="1.8"><path d="M2.5 7.5 5.5 10.5 11.5 3.5"/></svg><b style="font-weight:600">Churned customers and closed-lost deals, both included</b></li>
             <li><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="#c54616" stroke-width="1.8"><path d="M2.5 7.5 5.5 10.5 11.5 3.5"/></svg>Ranked call list of the ones worth calling</li>
