@@ -57,6 +57,19 @@
     }, { threshold: .25 }).observe(closeSec);
   }
 
+  // Motion on scroll: [data-motion] is in its final state by default. Only when motion is allowed,
+  // and the element is still below the fold, it gets a start state, then plays once in view.
+  if (!reduce && 'IntersectionObserver' in window) {
+    const io3 = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.remove('pre'); io3.unobserve(e.target); }
+    }), { threshold: .3 });
+    document.querySelectorAll('[data-motion]').forEach(m => {
+      if (m.getBoundingClientRect().top < innerHeight) return;
+      m.classList.add('mo', 'pre');
+      io3.observe(m);
+    });
+  }
+
   // Hero video: set up inline in index.html, right after the element, so the poster (LCP) loads early.
 
   // Full demo in a dialog, with sound and controls.

@@ -51,20 +51,8 @@
    "disambiguatingDescription": "Intellible is a B2B win-back intelligence service based in Dubai. Not to be confused with the word \"intelligible\".",
    "areaServed": [
     {
-     "@type": "Country",
-     "name": "United Arab Emirates"
-    },
-    {
-     "@type": "Country",
-     "name": "Saudi Arabia"
-    },
-    {
      "@type": "Place",
-     "name": "Gulf Cooperation Council (GCC)"
-    },
-    {
-     "@type": "Place",
-     "name": "European Union (EU)"
+     "name": "Worldwide"
     }
    ],
    "sameAs": [
@@ -107,20 +95,8 @@
    "description": "Intellible is a win-back intelligence service for B2B teams. We find which lost accounts are worth winning back, why they left, what's changed and how to open the call. Your team makes the call.",
    "areaServed": [
     {
-     "@type": "Country",
-     "name": "United Arab Emirates"
-    },
-    {
-     "@type": "Country",
-     "name": "Saudi Arabia"
-    },
-    {
      "@type": "Place",
-     "name": "Gulf Cooperation Council (GCC)"
-    },
-    {
-     "@type": "Place",
-     "name": "European Union (EU)"
+     "name": "Worldwide"
     }
    ],
    "audience": {
@@ -186,7 +162,7 @@
      "name": "What does it cost?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "The Win-back audit is US$599 founding client rate, one-off, excluding VAT. It covers churned customers and closed-lost deals."
+      "text": "The Win-back audit is US$599 early access pricing, one-off, excluding VAT. It covers churned customers and closed-lost deals."
      }
     },
     {
@@ -366,6 +342,7 @@ html.article{scroll-snap-type:none!important}
   <a class="mark" href="/" aria-label="Intellible home">INTELLIBLE</a>
   <nav class="nav" aria-label="Main">
     <a href="/how-it-works">How it works</a>
+    <a href="/loss-intelligence">Loss intelligence</a>
     <a href="/pricing">Pricing</a>
     <a href="#faq">FAQ</a>
     <a class="btn btn-dark" href="https://calendly.com/vikrant-intellible/30min">Book a call</a>
@@ -377,7 +354,9 @@ html.article{scroll-snap-type:none!important}
 <style>
 .hero{justify-content:flex-start;padding-top:calc(var(--head) + 32px);padding-bottom:0}
 .hero-copy{position:relative;z-index:2;text-align:center;display:flex;flex-direction:column;align-items:center}
-.hero-copy p{margin:18px 0 0;font-size:clamp(15px,1.3vw,17px);line-height:1.45;color:var(--olive);max-width:430px}
+.hero-copy h1{max-width:1000px}
+.hero-sub-line{display:block;margin-top:.3em;font-size:clamp(22px,3.3vw,40px);line-height:1.12;letter-spacing:-.02em;color:var(--ink)}
+.hero-copy p{margin:18px 0 0;font-size:clamp(15px,1.3vw,17px);line-height:1.45;color:var(--olive);max-width:600px}
 .hero-ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:22px}
 .ribbon{position:absolute;left:0;width:100%;top:clamp(300px,42svh,360px);height:260px;z-index:1;pointer-events:none}
 .hero-frame{position:relative;z-index:2;margin:40px auto 0;width:min(880px,100%);aspect-ratio:16/9;padding:10px;border-radius:28px}
@@ -390,15 +369,16 @@ html.article{scroll-snap-type:none!important}
 .askbar a:first-child{width:min(340px,58vw);height:44px;display:flex;align-items:center;gap:10px;padding:0 6px 0 16px;border-radius:999px;font-size:14px;color:var(--muted)}
 .askbar a:first-child span{flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;transition:opacity .25s}
 .askbar b{width:32px;height:32px;flex:none;border-radius:999px;background:var(--ink);display:grid;place-items:center}
+@media (max-width:700px){.hero{padding-top:calc(var(--head) + 22px)}.hero-sub-line{margin-top:.2em;line-height:1.06}.hero-copy p{margin-top:12px;font-size:14px;line-height:1.42}.hero-ctas{margin-top:16px}.hero-frame{margin-top:18px}}
 @media (min-width:900px) and (min-height:680px){.hero{height:100svh}.hero .play{bottom:auto;top:clamp(120px,22svh,190px)}}
 </style>
 <section class="screen hero" aria-labelledby="hero-title">
   <div class="hero-copy">
-    <h1 id="hero-title">Win back the customers<br>and deals you lost</h1>
-    <p>Intellible is a win-back intelligence service for B2B teams. We research every churned account and closed-lost deal, and hand you a ranked call list.</p>
+    <h1 id="hero-title">Know why you lose deals and customers. <span class="hero-sub-line">And exactly which ones you can still win back.</span></h1>
+    <p>Intellible reads your closed-lost deals and churned customers and tells you the real reasons they left, what each reason cost, and which accounts are worth calling back. A research service. Your team builds nothing.</p>
     <div class="hero-ctas">
       <a class="btn btn-dark" href="https://calendly.com/vikrant-intellible/30min"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="#ff9d00" stroke-width="1.6"><circle cx="7" cy="7" r="5.5" stroke-dasharray="2 2.6"/><circle cx="7" cy="7" r="2"/></svg>Book a call</a>
-      <a class="btn gl" href="/how-it-works">See how it works</a>
+      <a class="btn gl" href="#what-you-get">See what you get</a>
     </div>
   </div>
   <svg class="ribbon" aria-hidden="true" viewBox="0 0 1280 260" preserveAspectRatio="none">
@@ -442,44 +422,83 @@ html.article{scroll-snap-type:none!important}
 
 <!-- 2 RESULT -->
 <style>
-.stats{display:flex;flex-wrap:wrap;align-items:flex-start;gap:24px 64px;padding-top:32px}
-.stat{display:flex;gap:14px;align-items:flex-start}
-.stat .disp{font-size:clamp(34px,3.6vw,44px);line-height:1}
-.stat span:last-child{font-size:14px;line-height:1.35;color:var(--muted);max-width:130px}
-.stats p{margin:0 0 0 auto;max-width:300px;font-size:14px;line-height:1.5;color:var(--olive)}
-.funnel-stage{margin-top:32px;padding:40px 24px 32px;display:flex;flex-direction:column;align-items:center}
-.funnel{width:min(740px,100%);border-radius:24px;padding:24px 28px}
-.frow{display:flex;align-items:center;gap:18px;padding:9px 0;border-top:1px solid rgba(255,255,255,.5)}
-.frow .disp{width:52px;font-size:22px}
-.bar{height:30px;border-radius:999px;background:rgba(255,255,255,.42);border:1px solid rgba(255,255,255,.65);display:flex;align-items:center;padding-left:14px;font-size:13px;color:var(--olive);white-space:nowrap}
-.bar.hot{background:linear-gradient(90deg,#ff9d00,#e34608);color:#fff;min-width:150px}
-.stage-cta{margin-top:28px;text-align:center}
-.stage-cta small{display:block;font-size:14px;color:var(--olive);margin-bottom:8px}
-@media (max-width:700px){.stats p{margin:0}.frow{gap:12px}.frow .disp{width:40px;font-size:18px}.funnel{padding:18px}}
+.both{margin-top:28px;padding:clamp(28px,3.2vw,40px) clamp(16px,3vw,40px) clamp(20px,2.6vw,32px)}
+.both-head{text-align:center}
+.both-head small{display:block;font-size:14px;color:var(--olive);margin-bottom:8px}
+.lists{margin:28px auto 0;max-width:1040px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.list{border-radius:24px;padding:22px 24px 8px;display:flex;flex-direction:column}
+.list h3{font-size:clamp(22px,2vw,26px);line-height:1.15}
+.list p{margin:8px 0 0;font-size:14px;line-height:1.5;color:var(--olive);max-width:440px}
+.list .rows{padding-top:16px}
+.who{flex:1;display:flex;align-items:center;gap:12px}
+.who b{flex:1;font-weight:500}
+.who .tag{width:46%;font-size:12px;line-height:1.35;color:var(--muted)}
+.lrow .score{white-space:nowrap}
+.notes{display:grid;gap:6px;margin-top:16px}
+.nb{position:relative;height:24px;width:var(--w);display:flex;align-items:center;padding-left:12px;font-size:12px;color:var(--olive);white-space:nowrap}
+.nb i{position:absolute;inset:0;border-radius:999px;background:rgba(255,255,255,.45);border:1px solid rgba(255,255,255,.75);transform-origin:left center}
+.nb:first-child i{background:linear-gradient(90deg,#ffc56b,#ff9d00);border-color:rgba(255,255,255,.5)}
+.nb:first-child{color:var(--ink)}
+.nb span{position:relative}
+.nb span::before{content:"";position:absolute;inset:-4px -10px;border-radius:999px;background:rgba(255,255,255,.85);box-shadow:0 6px 16px rgba(140,70,0,.12);opacity:0;z-index:-1}
+.notes.mo .nb{transition:transform .7s cubic-bezier(.2,.7,.2,1) calc(var(--k)*80ms),opacity .4s ease calc(var(--k)*80ms)}
+.notes.mo .nb i{transition:transform .45s ease calc(.6s + var(--k)*40ms),opacity .3s ease calc(.55s + var(--k)*40ms)}
+.notes.mo .nb span::before{transition:opacity .35s ease calc(.6s + var(--k)*40ms)}
+.notes.mo.pre .nb,.notes.mo.pre .nb i,.notes.mo.pre .nb span::before{transition:none}
+.notes.mo.pre .nb{transform:translate(var(--x),var(--y)) rotate(var(--r))}
+.notes.mo.pre .nb i{transform:scaleX(0);opacity:0}
+.notes.mo.pre .nb span::before{opacity:1}
+.lists.mo>.list{transition:opacity .5s ease calc(var(--k)*80ms),transform .5s ease calc(var(--k)*80ms)}
+.lists.mo.pre>.list{transition:none;opacity:0;transform:translateY(16px)}
+.intel-band{padding:clamp(56px,8vw,96px) var(--pad);text-align:center;scroll-snap-align:center}
+.intel-band h2{max-width:760px;margin:0 auto}
+.intel-band a{display:inline-block;margin-top:16px;font-size:15px;font-weight:500;color:var(--ink);text-decoration:underline;text-decoration-color:rgba(227,70,8,.5);text-underline-offset:4px}
+.intel-band a:hover{text-decoration-color:var(--ember)}
+@media (max-width:900px){.lists{grid-template-columns:1fr}.list{padding:20px 18px 6px}}
+@media (max-width:600px){.who{flex-direction:column;align-items:flex-start;gap:1px}.who .tag{width:auto}}
 </style>
 <section class="screen" aria-labelledby="result-title">
   <div class="wrap">
     <div class="rule"></div>
-    <div class="stats">
-      <div class="stat"><span class="disp">13 <span style="color:var(--faint)">of</span> 181</span><span>lost accounts and deals worth a call</span></div>
-      <div class="stat"><span class="disp">AED 776,700</span><span>annual value at stake in those 13</span></div>
-      <p>Every other account lands in a named pile with an owner. Nothing is quietly dropped.</p>
-    </div>
-    <div class="stage warm3 funnel-stage">
-      <div class="funnel g">
-        <div style="display:flex;flex-wrap:wrap;gap:4px 8px;margin-bottom:16px;font-size:14px"><b style="font-weight:600;color:var(--ink)">Meridian Pay</b><span style="color:var(--muted)">Lost deals and churned customers</span></div>
-        <div class="frow"><span class="disp">181</span><div style="flex:1"><div class="bar" style="width:100%">All lost accounts and deals</div></div></div>
-        <div class="frow"><span class="disp">154</span><div style="flex:1"><div class="bar" style="width:85%">After clean-up</div></div></div>
-        <div class="frow"><span class="disp">149</span><div style="flex:1"><div class="bar" style="width:82%">Still trading</div></div></div>
-        <div class="frow"><span class="disp" style="color:#c54616">13</span><div style="flex:1"><div class="bar hot" style="width:18%">Winnable now</div></div></div>
-      </div>
-      <div class="stage-cta">
+    <div class="stage warm3 both">
+      <div class="both-head">
         <small>One audit, both lists</small>
-        <h2 id="result-title">181 lost. 13 worth calling.</h2>
-        <a class="btn btn-dark" style="margin-top:18px" href="https://calendly.com/vikrant-intellible/30min">Book a call</a>
+        <h2 id="result-title">First the reasons. Then the calls.</h2>
+      </div>
+      <div class="lists" data-motion>
+        <div class="list g" style="--k:0">
+          <h3>Why you lose</h3>
+          <p>Loss and churn reasons ranked by the revenue behind them, the features you lost deals over, and the stage where most money disappears.</p>
+          <div class="notes" data-motion aria-hidden="true">
+            <div class="nb" style="--w:100%;--k:0;--x:min(150px,22vw);--y:52px;--r:-5deg"><i></i><span>chose a rival</span></div>
+            <div class="nb" style="--w:84%;--k:1;--x:12px;--y:-6px;--r:4deg"><i></i><span>needed an integration</span></div>
+            <div class="nb" style="--w:66%;--k:2;--x:min(200px,30vw);--y:-24px;--r:7deg"><i></i><span>Champion left</span></div>
+            <div class="nb" style="--w:52%;--k:3;--x:min(60px,10vw);--y:-42px;--r:-3deg"><i></i><span>went quiet</span></div>
+            <div class="nb" style="--w:40%;--k:4;--x:min(250px,40vw);--y:-74px;--r:-8deg"><i></i><span>Price</span></div>
+          </div>
+          <div class="rows">
+            <div class="lrow"><span class="av">HR</span><span class="who"><b>Harbour Retail</b><span class="tag">Champion left</span></span><span class="score">Fix the pitch</span></div>
+            <div class="lrow"><span class="av">NC</span><span class="who"><b>Northfield Clinics</b><span class="tag">No multi-branch reporting</span></span><span class="score">Rank the roadmap</span></div>
+            <div class="lrow"><span class="av">FF</span><span class="who"><b>Falcon Freight</b><span class="tag">Pricing after renewal</span></span><span class="score">Step in early</span></div>
+          </div>
+        </div>
+        <div class="list g" style="--k:1">
+          <h3>Who to win back</h3>
+          <p>The accounts worth reopening, why now, who to contact, and the opening line.</p>
+          <div class="rows">
+            <div class="lrow"><span class="av">BL</span><span class="who"><b>Bridgeport Logistics</b><span class="tag">A new head of sales joined</span></span><span class="score">Call now</span></div>
+            <div class="lrow"><span class="av">FF</span><span class="who"><b>Falcon Freight</b><span class="tag">Renewal pricing has changed</span></span><span class="score">Call now</span></div>
+            <div class="lrow"><span class="av">NC</span><span class="who"><b>Northfield Clinics</b><span class="tag">Still in contract with a rival</span></span><span class="score">Wait</span></div>
+          </div>
+        </div>
       </div>
     </div>
   </div>
+</section>
+
+<section class="intel-band" aria-labelledby="intel-title">
+  <h2 id="intel-title">An AI chat reads your CRM. We find out where your CRM is wrong.</h2>
+  <a href="/loss-intelligence">See the seven reports</a>
 </section>
 
 <!-- 3-5 FEATURES -->
@@ -520,7 +539,7 @@ html.article{scroll-snap-type:none!important}
         <div class="card g" style="top:48px;left:8%;width:84%;padding-bottom:8px">
           <div style="display:flex;gap:8px;padding-bottom:12px;font-size:13px"><b style="font-weight:600">Meridian Pay</b><span style="color:var(--muted)">Churned customers</span></div>
           <div class="lrow"><span style="width:12px;color:var(--muted)">1</span><span class="av">FF</span><span style="flex:1;font-weight:500">Falcon Freight</span><span style="width:38%;font-size:12px;color:var(--muted)">Pricing after renewal</span><span class="score">92</span></div>
-          <div class="lrow"><span style="width:12px;color:var(--muted)">2</span><span class="av">NC</span><span style="flex:1;font-weight:500">Noor Clinics</span><span style="width:38%;font-size:12px;color:var(--muted)">Missing multi-branch reporting</span><span class="score">88</span></div>
+          <div class="lrow"><span style="width:12px;color:var(--muted)">2</span><span class="av">NC</span><span style="flex:1;font-weight:500">Northfield Clinics</span><span style="width:38%;font-size:12px;color:var(--muted)">Missing multi-branch reporting</span><span class="score">88</span></div>
           <div class="lrow"><span style="width:12px;color:var(--muted)">3</span><span class="av">HR</span><span style="flex:1;font-weight:500">Harbour Retail</span><span style="width:38%;font-size:12px;color:var(--muted)">Champion left</span><span class="score">84</span></div>
         </div>
         <div class="card g" style="top:62%;left:18%;width:72%;transform:translateY(-50%)"><div style="font-size:12px;color:var(--muted)">Opening line · Falcon Freight</div><div style="margin-top:4px;font-size:14px;line-height:1.4;color:var(--ink)">You left over renewal pricing. That has changed.</div></div>
@@ -544,7 +563,7 @@ html.article{scroll-snap-type:none!important}
       </div>
       <div class="vis stage warm2">
         <div class="card g" style="top:48px;left:8%;width:84%;padding:20px 22px">
-          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;align-items:baseline"><span class="disp" style="font-size:20px">Tamrah Logistics</span><span style="font-size:12px;color:var(--olive)">Lost 14 Mar · AED 96,000</span></div>
+          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;align-items:baseline"><span class="disp" style="font-size:20px">Bridgeport Logistics</span><span style="font-size:12px;color:var(--olive)">Lost 14 Mar · AED 96,000</span></div>
           <div class="lbl" style="margin-top:16px">WHY IT WAS LOST</div>
           <div style="margin-top:6px;font-size:14px;color:var(--ink)">Price. Went with a cheaper rival.</div>
           <div class="lbl" style="margin-top:16px">WHAT HAS CHANGED</div>
@@ -564,7 +583,7 @@ html.article{scroll-snap-type:none!important}
         <span class="pill gl">Both lists</span>
         <h3 id="f3">Walk into the call<br>knowing the pushback</h3>
         <div data-acc data-auto data-i="0">
-          <div class="acc open"><button type="button" aria-expanded="true">Three objections, three starting answers</button><div class="body"><div><p>A simulated buying committee argues with your pitch before your rep picks up the phone.</p></div></div></div>
+          <div class="acc open"><button type="button" aria-expanded="true">Three objections, three starting answers</button><div class="body"><div><p>Each pitch is pressure-tested against an AI-simulated version of that specific buyer before it goes to your rep.</p></div></div></div>
           <div class="acc"><button type="button" aria-expanded="false">What is still open</button><div class="body"><div><p>The objections no answer settled yet, so nobody is caught off guard.</p></div></div></div>
           <div class="acc"><button type="button" aria-expanded="false">What to decide before the call</button><div class="body"><div><p>Pricing, support or migration help: the calls your team should make first.</p></div></div></div>
         </div>
@@ -647,7 +666,7 @@ html.article{scroll-snap-type:none!important}
 .get p{margin:0;font-size:14px;line-height:1.5;color:var(--muted);max-width:270px}
 @media (max-width:900px){.gets{grid-template-columns:1fr}.get{min-height:0}}
 </style>
-<section class="screen" aria-labelledby="get-title">
+<section class="screen" id="what-you-get" aria-labelledby="get-title">
   <div class="wrap">
     <div class="rule"></div>
     <h2 id="get-title" style="margin-top:36px">A call list your team can work today</h2>
@@ -678,7 +697,7 @@ html.article{scroll-snap-type:none!important}
       <div class="acc"><button type="button" aria-expanded="false">What do you need from us?</button><div class="body"><div><p>Connect your CRM, or send a CSV or Excel export of your churned accounts and closed-lost deals.</p></div></div></div>
       <div class="acc"><button type="button" aria-expanded="false">Where does the list go?</button><div class="body"><div><p>Into your CRM, or as a file. However you prefer.</p></div></div></div>
       <div class="acc"><button type="button" aria-expanded="false">How is this different from churn prevention?</button><div class="body"><div><p>Churn prevention works on current customers. We work on the ones who already left, and the deals that never closed.</p></div></div></div>
-      <div class="acc"><button type="button" aria-expanded="false">What does it cost?</button><div class="body"><div><p>The Win-back audit is US$599 founding client rate, one-off, excluding VAT. It covers churned customers and closed-lost deals.</p></div></div></div>
+      <div class="acc"><button type="button" aria-expanded="false">What does it cost?</button><div class="body"><div><p>The Win-back audit is US$599 early access pricing, one-off, excluding VAT. It covers churned customers and closed-lost deals.</p></div></div></div>
       <div class="acc"><button type="button" aria-expanded="false">What else do we get?</button><div class="body"><div><p>The top reasons for churn and the missing features with revenue at stake.</p></div></div></div>
     </div>
   </div>
@@ -711,7 +730,7 @@ html.article{scroll-snap-type:none!important}
   </div>
   <footer class="wrap foot">
     <div><div class="mark" style="font-size:15px">INTELLIBLE</div><div style="margin-top:10px;color:var(--muted)">Win-back research for churned customers and closed-lost deals</div></div>
-    <nav aria-label="Footer"><a href="/how-it-works">How it works</a><a href="/pricing">Pricing</a><a href="/faq">FAQ</a><a href="/about">About</a><a href="/glossary">Glossary</a><a href="/win-back-intelligence">Guides</a><a href="https://www.linkedin.com/company/intellible/">LinkedIn</a><a href="https://calendly.com/vikrant-intellible/30min">Book a call</a><a href="/privacy">Privacy</a><button type="button" class="ck-set" data-cookie-settings>Cookie settings</button><span class="meta">vikrant@intellible.io · © 2026 Intellible, Dubai</span></nav>
+    <nav aria-label="Footer"><a href="/how-it-works">How it works</a><a href="/loss-intelligence">Loss intelligence</a><a href="/pricing">Pricing</a><a href="/faq">FAQ</a><a href="/about">About</a><a href="/glossary">Glossary</a><a href="/win-back-intelligence">Guides</a><a href="https://www.linkedin.com/company/intellible/">LinkedIn</a><a href="https://calendly.com/vikrant-intellible/30min">Book a call</a><a href="/privacy">Privacy</a><button type="button" class="ck-set" data-cookie-settings>Cookie settings</button><span class="meta">vikrant@intellible.io · © 2026 Intellible, Dubai</span></nav>
   </footer>
 </section>
 </main>
