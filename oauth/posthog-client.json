@@ -1,0 +1,11 @@
+{
+  "client_id": "https://www.intellible.io/oauth/posthog-client.json",
+  "client_name": "Intellible",
+  "logo_uri": "https://www.intellible.io/assets/brand/intellible-logo.png",
+  "redirect_uris": ["https://api.nango.dev/oauth/callback"],
+  "token_endpoint_auth_method": "none",
+  "com.posthog": {
+    "scopes": ["query:read", "project:read", "event_definition:read"],
+    "optional_scopes": ["group:read", "property_definition:read"]
+  }
+}
