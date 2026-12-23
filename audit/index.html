@@ -116,6 +116,7 @@
 <script>(function(){function initClarity(){(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};var g=false;try{g=localStorage.getItem("intellible-consent")==="granted"}catch(e){}c[a]("consentv2",{ad_Storage:"denied",analytics_Storage:g?"granted":"denied"});t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "zsz1914quj")}function startClarity(){try{if(localStorage.getItem("intellible-consent")==="denied")return}catch(e){}if(window.requestIdleCallback){requestIdleCallback(initClarity,{timeout:3000})}else{setTimeout(initClarity,1)}}if(document.readyState==="complete"){startClarity()}else{window.addEventListener("load",startClarity,{once:true})}})();</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="site-head">
   <a class="mark" href="/" aria-label="Intellible home">INTELLIBLE</a>
@@ -128,7 +129,7 @@
   </nav>
 </header>
 
-<main>
+<main id="main" tabindex="-1">
 <section class="a-hero">
   <div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span>Lost accounts check</span></nav>

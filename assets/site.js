@@ -47,14 +47,70 @@
     });
   }
 
-  // Hide the pinned bar on the closing screen so it never covers the footer.
-  const bar = document.querySelector('.askbar'), closeSec = document.querySelector('.close');
-  if (bar && closeSec) {
-    bar.style.transition = 'opacity .3s, transform .3s';
-    new IntersectionObserver(([e]) => {
-      bar.style.opacity = e.isIntersecting ? 0 : 1;
-      bar.style.pointerEvents = e.isIntersecting ? 'none' : '';
-    }, { threshold: .25 }).observe(closeSec);
+  // Pinned bar visibility. It stays hidden (not focusable, not clickable) until the visitor has made a
+  // cookie choice or has scrolled past the hero, so it never stacks with the cookie banner over the hero
+  // frame. It also hides on the closing screen so it never covers the footer.
+  const bar = document.querySelector('.askbar');
+  if (bar) {
+    const hero = document.querySelector('.hero');
+    const closeSec = document.querySelector('.close');
+    let overClose = false;
+    const consented = () => { try { return !!localStorage.getItem('intellible-consent'); } catch (e) { return true; } };
+    const pastHero = () => !hero || hero.getBoundingClientRect().bottom <= 64;
+    const update = () => {
+      const hide = overClose || !(consented() || pastHero());
+      bar.classList.toggle('is-hidden', hide);
+      bar.inert = hide;
+      if (hide && bar.contains(document.activeElement)) document.activeElement.blur();
+    };
+    // Synchronous on scroll, so the cookie banner's own placement (next frame) sees the bar's new state.
+    addEventListener('scroll', update, { passive: true });
+    addEventListener('resize', update);
+    // A cookie choice is stored before the click bubbles up to the document.
+    document.addEventListener('click', e => { if (e.target.closest && e.target.closest('button[data-ck]')) update(); });
+    if (closeSec) new IntersectionObserver(([e]) => { overClose = e.isIntersecting; update(); }, { threshold: .25 }).observe(closeSec);
+    update();
+  }
+
+  // Mobile header menu: a disclosure button that opens a panel with the main links (CSS shows it at <=720px).
+  const head = document.querySelector('.site-head'), nav = head && head.querySelector('.nav');
+  if (nav) {
+    const links = [...nav.querySelectorAll('a:not(.btn)')];
+    if (links.length) {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'nav-toggle';
+      btn.setAttribute('aria-expanded', 'false');
+      btn.setAttribute('aria-controls', 'site-menu');
+      btn.setAttribute('aria-label', 'Menu');
+      btn.innerHTML = '<i aria-hidden="true"></i><span>Menu</span>';
+      const panel = document.createElement('nav');
+      panel.id = 'site-menu';
+      panel.className = 'nav-panel';
+      panel.setAttribute('aria-label', 'Menu');
+      panel.hidden = true;
+      links.forEach(a => panel.appendChild(a.cloneNode(true)));
+      nav.appendChild(btn);
+      head.appendChild(panel);
+      const setOpen = (open, focusBtn) => {
+        panel.hidden = !open;
+        btn.setAttribute('aria-expanded', open);
+        if (!open && focusBtn) btn.focus();
+      };
+      btn.addEventListener('click', () => setOpen(panel.hidden));
+      panel.addEventListener('click', e => { if (e.target.closest('a')) setOpen(false); });
+      document.addEventListener('keydown', e => {
+        if (e.key === 'Escape' && !panel.hidden) { e.preventDefault(); setOpen(false, true); }
+      });
+      document.addEventListener('pointerdown', e => {
+        if (!panel.hidden && !panel.contains(e.target) && !btn.contains(e.target)) setOpen(false);
+      });
+      // Keyboard: tabbing out of the open menu closes it.
+      panel.addEventListener('focusout', e => {
+        if (!panel.hidden && e.relatedTarget && !panel.contains(e.relatedTarget) && e.relatedTarget !== btn) setOpen(false);
+      });
+      matchMedia('(min-width: 721px)').addEventListener('change', e => { if (e.matches) setOpen(false); });
+    }
   }
 
   // Motion on scroll: [data-motion] is in its final state by default. Only when motion is allowed,

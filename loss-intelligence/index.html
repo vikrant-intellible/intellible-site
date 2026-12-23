@@ -90,6 +90,7 @@
 <script>(function(){function initClarity(){(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};var g=false;try{g=localStorage.getItem("intellible-consent")==="granted"}catch(e){}c[a]("consentv2",{ad_Storage:"denied",analytics_Storage:g?"granted":"denied"});t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "zsz1914quj")}function startClarity(){try{if(localStorage.getItem("intellible-consent")==="denied")return}catch(e){}if(window.requestIdleCallback){requestIdleCallback(initClarity,{timeout:3000})}else{setTimeout(initClarity,1)}}if(document.readyState==="complete"){startClarity()}else{window.addEventListener("load",startClarity,{once:true})}})();</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="site-head">
   <a class="mark" href="/" aria-label="Intellible home">INTELLIBLE</a>
@@ -102,7 +103,7 @@
   </nav>
 </header>
 
-<main>
+<main id="main" tabindex="-1">
 <style>
 /* layout */
 .li-sec{padding:clamp(72px,10vw,136px) var(--pad)}
@@ -110,12 +111,12 @@
 .li-lede{margin:18px 0 0;max-width:520px;font-size:clamp(16px,1.4vw,18px);line-height:1.55;color:var(--olive)}
 .rv.mo{transition:opacity .6s ease,transform .6s ease}
 .rv.mo.pre{transition:none;opacity:0;transform:translateY(16px)}
-.lbl{display:block;font-size:11px;letter-spacing:.04em;color:var(--muted)}
+.lbl{display:block;font-size:12px;letter-spacing:.04em;color:var(--muted)}
 .chip{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:500;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.75);border:1px solid rgba(205,201,181,.7);color:var(--olive);white-space:nowrap}
 .chip.hot{background:#fff1d6;border-color:rgba(255,157,0,.55);color:#6b3a00}
 .chip.ink{background:var(--ink);border-color:var(--ink);color:var(--cream)}
 .dec{display:inline-flex;align-self:flex-start;font-size:12px;font-weight:600;padding:5px 12px;border-radius:999px;background:#fff1d6;border:1px solid rgba(255,157,0,.6);color:#6b3a00;white-space:nowrap}
-.av{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:999px;background:var(--ink);color:var(--cream);font-size:11px;font-weight:600;letter-spacing:.02em}
+.av{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:999px;background:var(--ink);color:var(--cream);font-size:12px;font-weight:600;letter-spacing:.02em}
 .sk{display:block;height:7px;border-radius:999px;background:rgba(49,44,33,.14)}
 .mk{border-radius:18px;padding:16px;background:rgba(255,255,255,.86);border:1px solid rgba(255,255,255,.9);box-shadow:0 18px 40px rgba(140,70,0,.16);color:var(--ink2);font-size:13px;line-height:1.35}
 .field{margin-top:8px;height:42px;border-radius:12px;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 14px;background:#fff;border:1px solid rgba(205,201,181,.9);font-size:15px;font-weight:500;color:var(--ink)}
@@ -218,12 +219,12 @@
 .life::before{content:"";position:absolute;left:0;right:0;top:34px;height:1px;background:rgba(238,234,220,.45)}
 .life .sale{position:absolute;left:50%;top:26px;width:1px;height:17px;background:rgba(238,234,220,.7)}
 .life .pt{position:absolute;top:0;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:6px}
-.life .pt b{font-weight:600;padding:2px 9px;border-radius:999px;background:#ff9d00;color:#1a0f00;font-size:11px}
+.life .pt b{font-weight:600;padding:2px 9px;border-radius:999px;background:#ff9d00;color:#1a0f00;font-size:12px}
 .life .pt i{width:10px;height:10px;border-radius:999px;background:var(--sun);box-shadow:0 0 0 5px rgba(255,157,0,.22)}
 .life .tl{position:absolute;bottom:0;font-size:12px;color:rgba(238,234,220,.8)}
 .dstack{width:100%;display:grid;gap:9px}
 .dstack .stack{height:14px;margin:0}
-.legend{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px;font-size:11px;color:rgba(238,234,220,.8)}
+.legend{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px;font-size:12px;color:rgba(238,234,220,.8)}
 .legend span{display:inline-flex;align-items:center;gap:5px}
 .legend span::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--c)}
 .rv2{display:flex;gap:16px;align-items:center}
@@ -249,13 +250,13 @@
 .tcard .mk{align-self:center;box-shadow:0 14px 34px rgba(140,70,0,.12)}
 .tidx{position:sticky;top:calc(var(--head) + 32px);display:grid;padding:6px 20px;border-radius:22px}
 .tidx a:last-child{border-bottom:0}
-.tidx a{display:flex;align-items:center;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--faint);transition:color .2s}
+.tidx a{display:flex;align-items:center;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--muted);transition:color .2s}
 .tidx a::after{content:"";width:8px;height:8px;border-radius:999px;background:var(--sun);opacity:0;transition:opacity .2s}
 .tidx a:hover,.tidx a.on{color:var(--ink)}
 .tidx a.on::after{opacity:1}
 .split{display:flex;height:14px;border-radius:999px;overflow:hidden;margin:10px 0 8px}
 .split i:first-child{background:#ff9d00}.split i:last-child{background:rgba(49,44,33,.18)}
-.split-l{display:flex;justify-content:space-between;font-size:11px;color:var(--muted)}
+.split-l{display:flex;justify-content:space-between;font-size:12px;color:var(--muted)}
 .pipe{display:grid;grid-template-columns:repeat(6,1fr);gap:5px;align-items:end;height:60px;margin:10px 0}
 .pipe i{display:block;border-radius:5px;background:linear-gradient(180deg,#ffcf7a,#ff9d00)}
 .pipe i.dead{background:repeating-linear-gradient(135deg,rgba(49,44,33,.12) 0 4px,rgba(49,44,33,.04) 4px 8px)}
@@ -264,6 +265,7 @@
 /* then, who is worth calling back */
 .then{border-radius:32px;padding:clamp(28px,5vw,64px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
 .then .btn{margin-top:26px}
+.then .li-lede{color:var(--ink2)}
 .lead-card{width:100%;max-width:440px;justify-self:center;padding:18px}
 .lead-row{display:flex;align-items:center;gap:12px;padding-bottom:14px;border-bottom:1px solid var(--line)}
 .lead-row .who{display:grid;flex:1;font-size:14px}

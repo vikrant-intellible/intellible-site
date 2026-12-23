@@ -186,10 +186,10 @@
    IDEA: a research brief laid on warm glass; Handhold's screen rhythm.
    PICTURE: real product fragments (lists, decisions, rehearsals) on grainy sun/ember fields.
    COLOUR and TYPE: warm off-white, near-black ink, sun #ff9d00 and ember #e34608 as light. Archivo headlines, Inter Tight body.
-   LAYOUT: one idea per full screen, scroll-snapped on desktop; stacked and free-scrolling on phones. */
+   LAYOUT: one idea per screen, free-scrolling everywhere (no scroll-snap); product fragments stack on phones. */
 @font-face{font-family:Archivo;src:url(/Archivo-Variable.woff2) format("woff2");font-weight:100 900;font-display:swap}
 @font-face{font-family:"Inter Tight";src:url(/InterTight-Variable.woff2) format("woff2");font-weight:100 900;font-display:swap}
-:root{--bg:#fbfaf6;--bg2:#f1eee6;--ink:#010001;--ink2:#161210;--olive:#312c21;--muted:#5e594a;--faint:#777464;--line:#e6e1d0;--sun:#ff9d00;--ember:#e34608;--cream:#eeeadc;--head:64px;--pad:clamp(20px,4.4vw,56px)}
+:root{--bg:#fbfaf6;--bg2:#f1eee6;--ink:#010001;--ink2:#161210;--olive:#312c21;--muted:#5e594a;--faint:#6b6858;--line:#e6e1d0;--sun:#ff9d00;--ember:#e34608;--cream:#eeeadc;--head:64px;--pad:clamp(20px,4.4vw,56px)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:var(--head);-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink2);font:16px/1.55 "Inter Tight","Helvetica Neue",Arial,sans-serif;overflow-x:clip}
@@ -197,10 +197,13 @@ a{color:inherit;text-decoration:none}
 img,video,svg{display:block;max-width:100%}
 button{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--sun);outline-offset:3px;border-radius:8px}
+/* skip link: first focusable element, hidden until focused */
+.skip{position:fixed;left:12px;top:-80px;z-index:60;padding:10px 18px;border-radius:999px;background:var(--ink);color:var(--cream);font-size:14px;font-weight:500;transition:top .15s ease}
+.skip:focus,.skip:focus-visible{top:12px;outline:2px solid var(--sun);outline-offset:2px}
+main:focus{outline:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
-/* snap: desktop only, where a 1280x800-class screen holds each section whole */
-@media (min-width:900px) and (min-height:680px){html{scroll-snap-type:y mandatory}.screen{min-height:100svh;scroll-snap-align:start}}
+/* No scroll-snap: sections size to their content and the page scrolls freely. */
 .screen{position:relative;padding:calc(var(--head) + 24px) var(--pad) 40px;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
 .wrap{width:100%;max-width:1168px;margin:0 auto}
 
@@ -224,7 +227,9 @@ h3{font-size:clamp(26px,2.6vw,32px);line-height:1.12}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 20px;border-radius:999px;font-size:14px;font-weight:500;white-space:nowrap;cursor:pointer;border:0;transition:transform .2s ease}
 .btn:hover{transform:translateY(-1px)}
 .btn-dark{background:var(--ink);color:var(--cream)}
-.lbl{font-size:11px;letter-spacing:.06em;color:var(--muted)}
+.lbl{font-size:12px;letter-spacing:.06em;color:var(--muted)}
+/* small text on the warm product mock-ups: the glass is translucent over sun/ember, so muted text is darkened there to stay above 4.5:1 */
+.stage,.warm1,.warm2,.warm3{--muted:#3a3428}
 
 /* header */
 .site-head{position:fixed;inset:0 0 auto;height:var(--head);z-index:20;display:flex;align-items:center;justify-content:space-between;padding:0 var(--pad);background:rgba(251,250,246,.72);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid rgba(230,225,208,.6)}
@@ -233,6 +238,27 @@ h3{font-size:clamp(26px,2.6vw,32px);line-height:1.12}
 .nav a[aria-current=page]{font-weight:600}
 .nav .btn{height:40px;padding:0 18px}
 @media (max-width:720px){.nav a:not(.btn){display:none}.mark{font-size:15px;letter-spacing:.26em}}
+/* mobile menu (button and panel are added by site.js) */
+.nav-toggle{display:none}
+.nav-panel[hidden]{display:none}
+@media (max-width:720px){
+  .nav{gap:8px}
+  .nav-toggle{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:999px;border:1px solid rgba(205,201,181,.8);background:rgba(255,255,255,.6);color:var(--ink);font-size:14px;font-weight:500;cursor:pointer}
+  .nav-toggle:hover{background:rgba(255,255,255,.9)}
+  .nav-toggle i{position:relative;width:16px;height:10px;flex:none}
+  .nav-toggle i::before,.nav-toggle i::after{content:"";position:absolute;left:0;right:0;height:1.6px;border-radius:2px;background:currentColor;transition:transform .2s ease,top .2s ease}
+  .nav-toggle i::before{top:1px}.nav-toggle i::after{top:7.4px}
+  .nav-toggle[aria-expanded=true] i::before{top:4.2px;transform:rotate(45deg)}
+  .nav-toggle[aria-expanded=true] i::after{top:4.2px;transform:rotate(-45deg)}
+  .nav-panel{position:absolute;top:calc(100% + 8px);left:12px;right:12px;display:grid;padding:6px 18px;border-radius:20px;background:var(--bg);border:1px solid rgba(205,201,181,.7);box-shadow:0 18px 44px rgba(140,70,0,.16)}
+  .nav-panel a{display:flex;align-items:center;justify-content:space-between;min-height:52px;font-size:17px;font-weight:500;color:var(--ink);border-bottom:1px solid var(--line)}
+  .nav-panel a:last-child{border-bottom:0}
+  .nav-panel a::after{content:"";width:7px;height:7px;flex:none;border-radius:999px;background:var(--sun);opacity:0}
+  .nav-panel a[aria-current=page]{font-weight:600}
+  .nav-panel a[aria-current=page]::after{opacity:1}
+  .nav-panel a:focus-visible{outline-offset:-2px}
+}
+@media (max-width:380px){.nav-toggle{padding:0 12px}.nav-toggle span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}
 
 /* accordion */
 .acc{border-top:1px solid var(--line)}
@@ -254,7 +280,9 @@ h3{font-size:clamp(26px,2.6vw,32px);line-height:1.12}
 /* footer */
 .foot{border-top:1px solid #e0dbc9;padding-top:32px;display:flex;flex-wrap:wrap;gap:24px 48px;justify-content:space-between;font-size:14px}
 .foot nav{display:flex;flex-wrap:wrap;gap:12px 28px}
-.foot .meta{color:var(--faint)}
+.foot .meta{color:var(--muted)}
+/* closing screens: the footer sits on a solid strip so the orange waves never run behind its text */
+.close .foot{background:var(--bg2);box-shadow:0 0 0 100vmax var(--bg2);clip-path:inset(0 -100vmax -100vmax)}
 
 /* video dialog */
 .vd{border:0;padding:0;background:transparent;width:min(1100px,94vw);max-height:92svh}
@@ -324,11 +352,11 @@ html.article{scroll-snap-type:none!important}
 .check .q{font-family:Archivo,sans-serif;font-size:20px;line-height:1.2;color:var(--ink)}
 .check p{margin:0;font-size:14px;line-height:1.55;color:var(--muted)}
 .related{margin-top:48px}
-.related h2{font-size:16px!important;color:var(--faint);letter-spacing:0;margin:0 0 12px!important}
+.related h2{font-size:16px!important;color:var(--muted);letter-spacing:0;margin:0 0 12px!important}
 .rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
 .rel a{border-radius:18px;padding:16px 18px;font-size:15px;line-height:1.35;text-decoration:none;color:var(--ink);transition:transform .2s}
 .rel a:hover{transform:translateY(-2px)}
-.close.short{min-height:640px}
+.close{min-height:640px}
 @media (max-width:900px){.a-body{grid-template-columns:1fr}.toc{display:none}.facts{grid-template-columns:1fr}}
 </style>
 <!-- Apollo website visitor tracking: starts only after the window load event -->
@@ -337,6 +365,7 @@ html.article{scroll-snap-type:none!important}
 <script>(function(){function initClarity(){(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};var g=false;try{g=localStorage.getItem("intellible-consent")==="granted"}catch(e){}c[a]("consentv2",{ad_Storage:"denied",analytics_Storage:g?"granted":"denied"});t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "zsz1914quj")}function startClarity(){try{if(localStorage.getItem("intellible-consent")==="denied")return}catch(e){}if(window.requestIdleCallback){requestIdleCallback(initClarity,{timeout:3000})}else{setTimeout(initClarity,1)}}if(document.readyState==="complete"){startClarity()}else{window.addEventListener("load",startClarity,{once:true})}})();</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="site-head">
   <a class="mark" href="/" aria-label="Intellible home">INTELLIBLE</a>
@@ -349,7 +378,7 @@ html.article{scroll-snap-type:none!important}
   </nav>
 </header>
 
-<main>
+<main id="main" tabindex="-1">
 <!-- 1 HERO -->
 <style>
 .hero{justify-content:flex-start;padding-top:calc(var(--head) + 32px);padding-bottom:0}
@@ -368,6 +397,11 @@ html.article{scroll-snap-type:none!important}
 .askbar{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:15;display:flex;gap:8px;width:max-content;max-width:calc(100vw - 24px)}
 .askbar a:first-child{width:min(340px,58vw);height:44px;display:flex;align-items:center;gap:10px;padding:0 6px 0 16px;border-radius:999px;font-size:14px;color:var(--muted)}
 .askbar a:first-child span{flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;transition:opacity .25s}
+/* hidden until the cookie choice is made or the visitor scrolls past the hero (site.js); hidden = not focusable or clickable */
+.askbar{transition:opacity .3s ease,transform .3s ease,visibility 0s linear 0s}
+.askbar.is-hidden{opacity:0;visibility:hidden;pointer-events:none;transform:translate(-50%,12px);transition:opacity .3s ease,transform .3s ease,visibility 0s linear .3s}
+body:has(.askbar.is-hidden) .ck{bottom:16px}
+@media (max-width:640px){body:has(.askbar.is-hidden) .ck{bottom:12px}}
 .askbar b{width:32px;height:32px;flex:none;border-radius:999px;background:var(--ink);display:grid;place-items:center}
 @media (max-width:700px){.hero{padding-top:calc(var(--head) + 22px)}.hero-sub-line{margin-top:.2em;line-height:1.06}.hero-copy p{margin-top:12px;font-size:14px;line-height:1.42}.hero-ctas{margin-top:16px}.hero-frame{margin-top:18px}}
 @media (min-width:900px) and (min-height:680px){.hero{height:100svh}.hero .play{bottom:auto;top:clamp(120px,22svh,190px)}}
@@ -450,7 +484,7 @@ html.article{scroll-snap-type:none!important}
 .notes.mo.pre .nb span::before{opacity:1}
 .lists.mo>.list{transition:opacity .5s ease calc(var(--k)*80ms),transform .5s ease calc(var(--k)*80ms)}
 .lists.mo.pre>.list{transition:none;opacity:0;transform:translateY(16px)}
-.intel-band{padding:clamp(56px,8vw,96px) var(--pad);text-align:center;scroll-snap-align:center}
+.intel-band{padding:clamp(56px,8vw,96px) var(--pad);text-align:center}
 .intel-band h2{max-width:760px;margin:0 auto}
 .intel-band a{display:inline-block;margin-top:16px;font-size:15px;font-weight:500;color:var(--ink);text-decoration:underline;text-decoration-color:rgba(227,70,8,.5);text-underline-offset:4px}
 .intel-band a:hover{text-decoration-color:var(--ember)}
@@ -510,7 +544,7 @@ html.article{scroll-snap-type:none!important}
 .vis{height:clamp(380px,56svh,500px)}
 .vis .card{position:absolute;border-radius:22px;padding:18px 20px}
 .lrow{display:flex;align-items:center;gap:12px;padding:11px 0;border-top:1px solid rgba(255,255,255,.5);font-size:13px}
-.av{width:26px;height:26px;flex:none;border-radius:999px;background:rgba(22,18,16,.82);color:var(--cream);font-size:10px;font-weight:600;display:grid;place-items:center}
+.av{width:26px;height:26px;flex:none;border-radius:999px;background:rgba(22,18,16,.82);color:var(--cream);font-size:12px;font-weight:600;display:grid;place-items:center}
 .score{font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.45);border:1px solid rgba(255,255,255,.75);color:#6b3a00}
 .chips{position:absolute;display:flex;flex-wrap:wrap;gap:8px}
 .chip{font-size:12px;padding:7px 14px;border-radius:999px;color:var(--olive)}
@@ -687,10 +721,11 @@ html.article{scroll-snap-type:none!important}
 #faq .acc.open>button::after{transform:rotate(45deg)}
 #faq .acc.open>button::before{display:none}
 #faq .acc .body p{max-width:640px;font-size:15px}
+#faq-title{font-size:clamp(26px,2.8vw,34px);color:var(--ink)}
 </style>
 <section class="screen" id="faq" aria-labelledby="faq-title">
   <div class="wrap">
-    <h2 id="faq-title" style="font-size:16px;color:var(--faint);letter-spacing:0">Questions</h2>
+    <h2 id="faq-title">Questions</h2>
     <div data-acc data-i="0" style="margin-top:16px">
       <div class="acc open"><button type="button" aria-expanded="true">Do you contact our customers?</button><div class="body"><div><p>Not in the audit. You get the research and your team makes the call. With Win-back calling, coming soon, calls go out in your name and only with your approval.</p></div></div></div>
       <div class="acc"><button type="button" aria-expanded="false">Does one audit cover churned customers and lost deals?</button><div class="body"><div><p>Yes. One audit covers both, for one price: the customers who left and the deals that never closed.</p></div></div></div>
@@ -735,7 +770,7 @@ html.article{scroll-snap-type:none!important}
 </section>
 </main>
 
-<div class="askbar">
+<div class="askbar is-hidden" inert>
   <a href="#faq" class="g" data-ask><span>Do you contact our customers?</span><b><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="#eeeadc" stroke-width="1.6"><path d="M6 10V2M2.5 5.5 6 2l3.5 3.5"/></svg></b></a>
   <a class="btn btn-dark" href="https://calendly.com/vikrant-intellible/30min">Book a call</a>
 </div>

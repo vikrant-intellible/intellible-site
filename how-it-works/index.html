@@ -116,6 +116,7 @@
 <script>(function(){function initClarity(){(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};var g=false;try{g=localStorage.getItem("intellible-consent")==="granted"}catch(e){}c[a]("consentv2",{ad_Storage:"denied",analytics_Storage:g?"granted":"denied"});t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "zsz1914quj")}function startClarity(){try{if(localStorage.getItem("intellible-consent")==="denied")return}catch(e){}if(window.requestIdleCallback){requestIdleCallback(initClarity,{timeout:3000})}else{setTimeout(initClarity,1)}}if(document.readyState==="complete"){startClarity()}else{window.addEventListener("load",startClarity,{once:true})}})();</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="site-head">
   <a class="mark" href="/" aria-label="Intellible home">INTELLIBLE</a>
@@ -128,15 +129,15 @@
   </nav>
 </header>
 
-<main>
+<main id="main" tabindex="-1">
 <style>
 .strip{margin-top:52px;border-radius:24px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));overflow:hidden}
 .strip a{padding:20px 22px 24px;display:flex;flex-direction:column;gap:34px;border-left:1px solid rgba(205,201,181,.55);transition:background .2s}
 .strip a:first-child{border-left:0}
 .strip a:hover{background:rgba(255,255,255,.5)}
-.strip small{font-size:13px;color:var(--faint)}
+.strip small{font-size:13px;color:var(--muted)}
 .strip .disp{font-size:20px}
-.soon{display:inline-block;margin-top:8px;font-size:11px;font-weight:600;color:#8a4a00;background:rgba(255,157,0,.14);padding:4px 9px;border-radius:999px}
+.soon{display:inline-block;margin-top:8px;font-size:12px;font-weight:600;color:#6b3a00;background:rgba(255,157,0,.14);padding:4px 9px;border-radius:999px}
 @media (max-width:900px){.strip{grid-template-columns:1fr}.strip a{flex-direction:row;justify-content:space-between;align-items:center;gap:12px;border-left:0;border-top:1px solid rgba(205,201,181,.55)}.strip a:first-child{border-top:0}}
 </style>
 <section class="screen" aria-labelledby="hiw-title">
@@ -156,12 +157,12 @@
 <style>
 .flow{display:grid;grid-template-columns:240px minmax(0,1fr);gap:64px;padding:0 var(--pad);max-width:calc(1168px + 2 * var(--pad));margin:0 auto}
 .side{position:sticky;top:calc(var(--head) + 80px);align-self:start;height:max-content;margin-top:calc(var(--head) + 80px);border-top:1px solid var(--line)}
-.side a{display:block;padding:13px 0;border-bottom:1px solid var(--line);font-size:16px;font-weight:500;color:#bbb8ab;transition:color .25s}
-.side a.on{color:var(--ink)}
+.side a{display:block;padding:13px 0;border-bottom:1px solid var(--line);font-size:16px;font-weight:500;color:var(--muted);transition:color .25s}
+.side a.on{color:var(--ink);font-weight:600}
 .flow .screen{padding-left:0;padding-right:0}
 .claim{margin:0;max-width:540px;font-size:clamp(20px,2vw,24px);line-height:1.3;letter-spacing:-.01em;color:var(--ink)}
 h2.claim{font-family:inherit;font-weight:inherit;text-wrap:wrap}
-.claim span{color:var(--faint)}
+.claim span{color:var(--muted)}
 .svis{margin-top:32px;height:clamp(380px,58svh,520px)}
 .svis .card{position:absolute;border-radius:22px;padding:20px 22px}
 .row{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid rgba(255,255,255,.55);font-size:13px;color:var(--olive)}
@@ -243,11 +244,11 @@ h2.claim{font-family:inherit;font-weight:inherit;text-wrap:wrap}
       <div class="svis stage warm3">
         <div class="card g" style="top:44px;left:6%;width:88%;padding:18px 22px">
           <div style="display:flex;flex-wrap:wrap;gap:4px 8px;padding-bottom:10px;font-size:13px"><b style="font-weight:600">Your CRM</b><span style="color:var(--muted)">View: Win-back list · 13 accounts</span></div>
-          <div class="row"><span style="width:34%;font-weight:500;color:var(--ink)">Falcon Freight</span><span style="width:18%">Churned</span><span style="flex:1;text-align:left!important">Pricing after renewal</span><span style="font-weight:600;color:#6b3a00">92</span></div>
-          <div class="row"><span style="width:34%;font-weight:500;color:var(--ink)">Bridgeport Logistics</span><span style="width:18%">Lost deal</span><span style="flex:1;text-align:left!important">Went with a cheaper rival</span><span style="font-weight:600;color:#6b3a00">91</span></div>
-          <div class="row"><span style="width:34%;font-weight:500;color:var(--ink)">Northfield Clinics</span><span style="width:18%">Churned</span><span style="flex:1;text-align:left!important">Missing multi-branch reporting</span><span style="font-weight:600;color:#6b3a00">88</span></div>
-          <div class="row"><span style="width:34%;font-weight:500;color:var(--ink)">Sandline Retail</span><span style="width:18%">Lost deal</span><span style="flex:1;text-align:left!important">The date they gave has passed</span><span style="font-weight:600;color:#6b3a00">86</span></div>
-          <div class="row"><span style="width:34%;font-weight:500;color:var(--ink)">Harbour Retail</span><span style="width:18%">Churned</span><span style="flex:1;text-align:left!important">Champion left</span><span style="font-weight:600;color:#6b3a00">84</span></div>
+          <div class="row"><span style="width:34%;font-weight:500;color:var(--ink)">Falcon Freight</span><span style="width:18%">Churned</span><span style="flex:1;text-align:left!important">Pricing after renewal</span><span style="font-weight:600;color:#452400">92</span></div>
+          <div class="row"><span style="width:34%;font-weight:500;color:var(--ink)">Bridgeport Logistics</span><span style="width:18%">Lost deal</span><span style="flex:1;text-align:left!important">Went with a cheaper rival</span><span style="font-weight:600;color:#452400">91</span></div>
+          <div class="row"><span style="width:34%;font-weight:500;color:var(--ink)">Northfield Clinics</span><span style="width:18%">Churned</span><span style="flex:1;text-align:left!important">Missing multi-branch reporting</span><span style="font-weight:600;color:#452400">88</span></div>
+          <div class="row"><span style="width:34%;font-weight:500;color:var(--ink)">Sandline Retail</span><span style="width:18%">Lost deal</span><span style="flex:1;text-align:left!important">The date they gave has passed</span><span style="font-weight:600;color:#452400">86</span></div>
+          <div class="row"><span style="width:34%;font-weight:500;color:var(--ink)">Harbour Retail</span><span style="width:18%">Churned</span><span style="flex:1;text-align:left!important">Champion left</span><span style="font-weight:600;color:#452400">84</span></div>
         </div>
         <div style="position:absolute;bottom:36px;left:10%;right:6%;display:flex;flex-wrap:wrap;gap:8px"><span class="g" style="font-size:12px;padding:8px 14px;border-radius:999px">Why customers left</span><span class="g" style="font-size:12px;padding:8px 14px;border-radius:999px">Missing features, with revenue at stake</span><span class="g" style="font-size:12px;padding:8px 14px;border-radius:999px">Or as a file</span></div>
       </div>
@@ -259,10 +260,10 @@ h2.claim{font-family:inherit;font-weight:inherit;text-wrap:wrap}
         <div class="card g" style="top:44px;left:6%;width:88%;padding:18px 22px">
           <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;padding-bottom:12px"><b style="font-size:13px;font-weight:600">Your team calendar</b><span style="font-size:12px;color:var(--muted)">Calling as your company · with your approval</span></div>
           <div style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px">
-            <div><div style="font-size:12px;color:var(--muted)">Mon</div><div style="margin-top:6px;height:180px;border-radius:14px;background:rgba(255,255,255,.3);border:1px solid rgba(255,255,255,.55);padding:8px"><div style="margin-top:8px;border-radius:10px;background:rgba(1,0,1,.82);color:var(--cream);font-size:11px;padding:8px">Falcon Freight · Head of Ops</div></div></div>
+            <div><div style="font-size:12px;color:var(--muted)">Mon</div><div style="margin-top:6px;height:180px;border-radius:14px;background:rgba(255,255,255,.3);border:1px solid rgba(255,255,255,.55);padding:8px"><div style="margin-top:8px;border-radius:10px;background:rgba(1,0,1,.82);color:var(--cream);font-size:12px;padding:8px">Falcon Freight · Head of Ops</div></div></div>
             <div><div style="font-size:12px;color:var(--muted)">Tue</div><div style="margin-top:6px;height:180px;border-radius:14px;background:rgba(255,255,255,.3);border:1px solid rgba(255,255,255,.55)"></div></div>
-            <div><div style="font-size:12px;color:var(--muted)">Wed</div><div style="margin-top:6px;height:180px;border-radius:14px;background:rgba(255,255,255,.3);border:1px solid rgba(255,255,255,.55);padding:8px"><div style="margin-top:60px;border-radius:10px;background:rgba(1,0,1,.82);color:var(--cream);font-size:11px;padding:8px">Bridgeport Logistics · Head of Sales</div></div></div>
-            <div><div style="font-size:12px;color:var(--muted)">Thu</div><div style="margin-top:6px;height:180px;border-radius:14px;background:rgba(255,255,255,.3);border:1px solid rgba(255,255,255,.55);padding:8px"><div style="margin-top:30px;border-radius:10px;background:rgba(1,0,1,.82);color:var(--cream);font-size:11px;padding:8px">Northfield Clinics · COO</div></div></div>
+            <div><div style="font-size:12px;color:var(--muted)">Wed</div><div style="margin-top:6px;height:180px;border-radius:14px;background:rgba(255,255,255,.3);border:1px solid rgba(255,255,255,.55);padding:8px"><div style="margin-top:60px;border-radius:10px;background:rgba(1,0,1,.82);color:var(--cream);font-size:12px;padding:8px">Bridgeport Logistics · Head of Sales</div></div></div>
+            <div><div style="font-size:12px;color:var(--muted)">Thu</div><div style="margin-top:6px;height:180px;border-radius:14px;background:rgba(255,255,255,.3);border:1px solid rgba(255,255,255,.55);padding:8px"><div style="margin-top:30px;border-radius:10px;background:rgba(1,0,1,.82);color:var(--cream);font-size:12px;padding:8px">Northfield Clinics · COO</div></div></div>
             <div><div style="font-size:12px;color:var(--muted)">Fri</div><div style="margin-top:6px;height:180px;border-radius:14px;background:rgba(255,255,255,.3);border:1px solid rgba(255,255,255,.55)"></div></div>
           </div>
         </div>
