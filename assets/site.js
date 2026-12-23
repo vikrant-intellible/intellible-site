@@ -126,7 +126,7 @@
     });
   }
 
-  // Hero video: set up inline in index.html, right after the element, so the poster (LCP) loads early.
+  // Home hero: a static ranked call list (HTML). The full demo opens in the dialog below.
 
   // Full demo in a dialog, with sound and controls.
   const dlg = document.querySelector('.vd');
