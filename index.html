@@ -380,11 +380,12 @@ html.article{scroll-snap-type:none!important}
 <main id="main" tabindex="-1">
 <!-- 1 HERO -->
 <style>
-.hero{justify-content:flex-start;padding-top:calc(var(--head) + clamp(16px,3.2svh,40px));padding-bottom:clamp(28px,5svh,48px)}
+.hero{justify-content:flex-start;padding-top:calc(var(--head) + clamp(16px,3.2svh,40px));padding-bottom:clamp(24px,4svh,48px)}
 .hero-copy{position:relative;z-index:3;text-align:center;display:flex;flex-direction:column;align-items:center}
 .hero-copy h1{max-width:900px;font-size:clamp(34px,min(5.2vw,7svh),66px);line-height:1.04}
-.hero-sub{margin:clamp(10px,1.7svh,16px) 0 0;font-size:clamp(16px,1.3vw,19px);line-height:1.45;color:var(--muted);max-width:780px}
-.hero-ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:clamp(16px,2.6svh,24px)}
+.hero-sub{margin:clamp(10px,1.6svh,16px) 0 0;font-size:clamp(17px,1.45vw,21px);font-weight:600;letter-spacing:-.01em;line-height:1.38;color:var(--olive);max-width:880px;text-wrap:balance}
+.hero-sub .hl{color:var(--ink);padding:0 .14em;margin:0 -.04em;border-radius:3px;background:linear-gradient(transparent 56%,#ffd9a0 56%,#ffd9a0 94%,transparent 94%);-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.hero-ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:clamp(14px,2.3svh,22px)}
 .hero-price{margin:10px 0 0;font-size:13px;line-height:1.4;color:var(--muted);text-wrap:balance}
 .hero-stage{position:relative;margin-top:clamp(18px,3svh,34px)}
 .ribbon{position:absolute;left:50%;width:100vw;transform:translateX(-50%);top:-84px;height:260px;max-width:none;z-index:1;pointer-events:none}
@@ -420,9 +421,13 @@ html.article{scroll-snap-type:none!important}
 body:has(.askbar.is-hidden) .ck{bottom:16px}
 @media (max-width:640px){body:has(.askbar.is-hidden) .ck{bottom:12px}}
 .askbar b{width:32px;height:32px;flex:none;border-radius:999px;background:var(--ink);display:grid;place-items:center}
+@media (max-width:420px){
+  .cl-head{flex-wrap:wrap}
+  .cl-head>div:first-child{flex:1 1 auto;min-width:0}
+}
 @media (max-width:700px){
   .hero-copy h1{font-size:clamp(30px,8.6vw,36px)}
-  .hero-sub{font-size:16px;line-height:1.42;max-width:420px}
+  .hero-sub{font-size:17px;line-height:1.36;max-width:420px}
   .hero-price{font-size:12.5px;max-width:300px}
   .hero-frame{padding:6px;border-radius:22px}
   .hero-frame .in{border-radius:17px;padding:12px 14px 2px}
@@ -431,7 +436,6 @@ body:has(.askbar.is-hidden) .ck{bottom:16px}
   .cl-row.cols{display:none}
   .cl-row{grid-template-columns:16px 26px minmax(0,1fr) auto;grid-template-areas:"rk av nm sc" "rk av why dec";column-gap:10px;row-gap:3px;padding:10px 0;align-items:start}
   .cl-row .rk{grid-area:rk;padding-top:4px}.cl-row .av{grid-area:av}.cl-nm{grid-area:nm}.cl-nm small{display:none}
-  .cl-head small{white-space:nowrap}
   .cl-why{grid-area:why;font-size:12px;line-height:1.35;color:var(--muted)}
   .cl-row .score{grid-area:sc;justify-self:end}.cl-row .dec{grid-area:dec;justify-self:end;align-self:start}
   .hero-facts{gap:4px 16px;font-size:12.5px;max-width:340px}
@@ -440,7 +444,7 @@ body:has(.askbar.is-hidden) .ck{bottom:16px}
 <section class="screen hero" aria-labelledby="hero-title">
   <div class="hero-copy">
     <h1 id="hero-title">Know why you lose deals and customers.</h1>
-    <p class="hero-sub">And get a ranked list of the lost deals and churned accounts still worth winning back.</p>
+    <p class="hero-sub">And get a <span class="hl">ranked list</span> of the lost deals and churned accounts still worth winning back.</p>
     <div class="hero-ctas">
       <a class="btn btn-dark" href="https://calendly.com/vikrant-intellible/30min"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="#ff9d00" stroke-width="1.6"><circle cx="7" cy="7" r="5.5" stroke-dasharray="2 2.6"/><circle cx="7" cy="7" r="2"/></svg>Book a call</a>
       <a class="btn gl" href="#what-you-get">See what you get</a>
@@ -471,7 +475,7 @@ body:has(.askbar.is-hidden) .ck{bottom:16px}
         <div class="cl-row"><span class="rk">01</span><span class="av">FF</span><span class="cl-nm"><b>Falcon Freight</b><small>Churned</small></span><span class="cl-why">Renewal pricing has changed</span><span class="score">92</span><span class="dec now">Call now</span></div>
         <div class="cl-row"><span class="rk">02</span><span class="av">BL</span><span class="cl-nm"><b>Bridgeport Logistics</b><small>Lost deal · AED 96,000</small></span><span class="cl-why">A new head of sales joined</span><span class="score">91</span><span class="dec now">Call now</span></div>
         <div class="cl-row"><span class="rk">03</span><span class="av">NC</span><span class="cl-nm"><b>Northfield Clinics</b><small>Churned</small></span><span class="cl-why">Still in contract with a rival</span><span class="score">88</span><span class="dec">Wait</span></div>
-        <div class="cl-row"><span class="rk">04</span><span class="av">HR</span><span class="cl-nm"><b>Harbour Retail</b><small>Churned</small></span><span class="cl-why">Champion left</span><span class="score">84</span><span class="dec">Winnable</span></div>
+        <div class="cl-row"><span class="rk">04</span><span class="av">HR</span><span class="cl-nm"><b>Harbour Retail</b><small>Churned</small></span><span class="cl-why">Champion left</span><span class="score">84</span><span class="dec now">Call now</span></div>
       </div>
     </div>
   </div>
@@ -757,8 +761,8 @@ body:has(.askbar.is-hidden) .ck{bottom:16px}
     <div class="gets">
       <div class="get gl"><div class="disp">Ranked call list</div>
         <div class="pv">
-          <div class="pv-row"><span class="rk">1</span><span class="av">BL</span><span class="pv-main"><b>Bridgeport Logistics</b><small>A new head of sales joined</small></span><span class="dec now">Call now</span></div>
-          <div class="pv-row"><span class="rk">2</span><span class="av">FF</span><span class="pv-main"><b>Falcon Freight</b><small>Renewal pricing has changed</small></span><span class="dec now">Call now</span></div>
+          <div class="pv-row"><span class="rk">1</span><span class="av">FF</span><span class="pv-main"><b>Falcon Freight</b><small>Renewal pricing has changed</small></span><span class="dec now">Call now</span></div>
+          <div class="pv-row"><span class="rk">2</span><span class="av">BL</span><span class="pv-main"><b>Bridgeport Logistics</b><small>A new head of sales joined</small></span><span class="dec now">Call now</span></div>
           <div class="pv-row"><span class="rk">3</span><span class="av">NC</span><span class="pv-main"><b>Northfield Clinics</b><small>Still in contract with a rival</small></span><span class="dec">Wait</span></div>
         </div>
         <p>Lost customers and lost deals worth a call, with the reasons for every score.</p></div>
