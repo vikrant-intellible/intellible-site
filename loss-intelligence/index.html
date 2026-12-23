@@ -143,21 +143,48 @@
 .flow{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
 
-/* what your CRM says */
-.says{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:center}
-.pick-stage{min-height:clamp(360px,36vw,440px);border-radius:32px;display:grid;place-items:center;align-content:center;gap:18px;padding:28px}
-.flip{width:min(420px,100%);display:grid;grid-template-columns:1fr 1fr;gap:12px;outline:none;border-radius:20px}
-.face{border-radius:20px;padding:18px 20px}
-.face.back .field{background:var(--ink);border-color:var(--ink);color:var(--cream)}
-.face.back .field i{width:8px;height:8px;border-radius:999px;background:var(--sun);flex:none}
-.js:not(.rm) .flip{display:block;perspective:900px;cursor:pointer}
-.js:not(.rm) .flip-in{position:relative;display:grid;transform-style:preserve-3d;transition:transform .6s cubic-bezier(.3,.7,.2,1)}
-.js:not(.rm) .face{grid-area:1/1;-webkit-backface-visibility:hidden;backface-visibility:hidden}
-.js:not(.rm) .face.back{transform:rotateX(180deg)}
-.js:not(.rm) .flip:hover .flip-in,.js:not(.rm) .flip:focus-visible .flip-in,.js:not(.rm) .flip.on .flip-in{transform:rotateX(180deg)}
-.flip-in{display:contents}
-.js:not(.rm) .flip:focus-visible{outline:2px solid var(--ink);outline-offset:6px}
-.says .note{width:min(420px,100%);background:rgba(255,255,255,.8)}
+/* what your CRM says: compare. Without JS the two sides sit side by side; intel.js turns it into a before/after slider. */
+.says-head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,5vw,72px);align-items:end}
+.says-head .li-lede{margin:0}
+.cmp{margin-top:clamp(28px,4vw,48px);background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.cmp-bar{display:flex;flex-wrap:wrap;align-items:center;gap:4px;width:max-content;max-width:calc(100% - 32px);margin:16px;padding:4px;border-radius:999px;background:var(--bg2);border:1px solid var(--line)}
+.cmp-bar[hidden]{display:none}
+.cmp-btn{font:inherit;font-size:14px;font-weight:500;line-height:1.2;padding:9px 16px;min-height:38px;border:0;border-radius:999px;background:none;color:var(--muted);cursor:pointer;transition:background-color .2s,color .2s}
+.cmp-btn:hover{color:var(--ink)}
+.cmp-btn[aria-pressed="true"]{background:var(--ink);color:var(--cream)}
+.cmp-btn:focus-visible{outline:2px solid var(--ember);outline-offset:2px}
+.cmp-body{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr)}
+.cmp-bar:not([hidden])+.cmp-body{border-top:1px solid var(--line)}
+.cmp-stage{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.cmp-side{display:flex;flex-direction:column;padding:clamp(20px,3vw,32px)}
+.cmp-side .lbl{margin-top:18px}
+.cmp-side .note{margin-top:8px;background:var(--bg)}
+.cmp-h{display:flex;align-items:center;gap:8px;padding-bottom:14px;border-bottom:1px solid var(--line);font-size:14px;font-weight:600;color:var(--ink)}
+.cmp-h i{flex:none;width:8px;height:8px;border-radius:999px;background:#a39c86}
+.cmp-act{background:#fdf6ea;border-left:1px solid var(--line);text-align:right}
+.cmp-act .cmp-h{flex-direction:row-reverse}
+.cmp-act .cmp-h i{background:var(--ember)}
+.cmp-act .field{flex-direction:row-reverse;background:var(--ink);border-color:var(--ink);color:var(--cream)}
+.cmp-act .field i{width:8px;height:8px;border-radius:999px;background:var(--sun);flex:none}
+.cmp-act .note{justify-items:end;background:#fff}
+.cmp-act .note .chip{justify-self:end}
+.cmp-handle{display:none}
+.cmp.is-live .cmp-stage{grid-template-columns:minmax(0,1fr);touch-action:pan-y;cursor:ew-resize;-webkit-user-select:none;user-select:none}
+.cmp.is-live .cmp-side{grid-area:1/1}
+.cmp.is-live .cmp-act{border-left:0;clip-path:inset(0 0 0 var(--p,50%))}
+.cmp.is-live .cmp-handle{display:flex;position:absolute;top:0;bottom:0;left:var(--p,50%);z-index:2;width:44px;margin-left:-22px;align-items:center;justify-content:center;outline:none;cursor:ew-resize}
+.cmp-handle::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:2px;margin-left:-1px;background:var(--ink)}
+.cmp-knob{position:relative;display:grid;place-items:center;width:40px;height:40px;border-radius:999px;background:var(--ink);color:var(--cream);box-shadow:0 0 0 3px #fff,0 6px 16px rgba(1,0,1,.18);transition:transform .2s}
+.cmp-handle:hover .cmp-knob,.cmp.dragging .cmp-knob{transform:scale(1.06)}
+.cmp-handle:focus-visible .cmp-knob{box-shadow:0 0 0 3px #fff,0 0 0 5px var(--ember)}
+.js:not(.rm) .cmp.anim .cmp-act{transition:clip-path .45s cubic-bezier(.3,.7,.2,1)}
+.js:not(.rm) .cmp.anim .cmp-handle{transition:left .45s cubic-bezier(.3,.7,.2,1)}
+.cmp-take{display:flex;flex-direction:column;justify-content:center;gap:16px;padding:clamp(22px,3vw,36px);border-left:1px solid var(--line);background:var(--bg)}
+.cmp-tk{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.cmp-pair{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.cmp-pair .chip{font-size:13px;background:#fff;border-color:var(--line)}
+.cmp-pair .chip.hot{background:#fff1d6;border-color:rgba(255,157,0,.55)}
+.cmp-take p{margin:0;font-family:Archivo,sans-serif;font-weight:500;font-size:clamp(20px,1.9vw,24px);line-height:1.25;letter-spacing:-.01em;color:var(--ink)}
 
 /* seven questions: Handhold-style tiles */
 .qgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(36px,4vw,52px) clamp(16px,2vw,24px)}
@@ -200,45 +227,69 @@
 .qt.mo{transition:opacity .5s ease calc(var(--k)*80ms),transform .5s ease calc(var(--k)*80ms)}
 .qt.mo.pre{transition:none;opacity:0;transform:translateY(16px)}
 
-/* together: dark band */
-.dark{position:relative;overflow:hidden;background:#010001;color:var(--cream)}
-.dark .stars{position:absolute;inset:0;width:100%;height:100%;max-width:none;opacity:.45}
-.dark .wrap{position:relative}
-.dark h2{color:var(--cream);max-width:720px}
-.ins{margin:clamp(36px,5vw,56px) 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
-.ins li{grid-column:span 2;display:flex;flex-direction:column;border-radius:26px;overflow:hidden;background:#15110d;border:1px solid rgba(238,234,220,.12)}
-.ins li:nth-child(4),.ins li:nth-child(5){grid-column:span 3}
-.iv{position:relative;height:172px;display:grid;place-items:center;padding:20px;background:radial-gradient(80% 90% at 20% 0%,rgba(255,157,0,.32) 0,rgba(255,157,0,0) 62%),radial-gradient(70% 90% at 100% 100%,rgba(227,70,8,.3) 0,rgba(227,70,8,0) 60%),#211a12}
-.ins p{margin:0;padding:20px 24px 24px;font-family:Archivo,sans-serif;font-weight:500;font-size:clamp(18px,1.5vw,21px);line-height:1.28;letter-spacing:-.01em;color:var(--cream)}
-.dk{border-radius:14px;padding:12px 14px;background:rgba(238,234,220,.1);border:1px solid rgba(238,234,220,.18);font-size:13px;color:var(--cream)}
-.dk-row{display:flex;align-items:center;gap:14px}
-.tog{display:inline-flex;align-items:center;gap:10px;font-size:13px;color:rgba(238,234,220,.85)}
-.tog i{position:relative;width:38px;height:22px;border-radius:999px;background:rgba(238,234,220,.2)}
-.tog i::after{content:"";position:absolute;left:3px;top:3px;width:16px;height:16px;border-radius:999px;background:var(--cream)}
-.life{position:relative;width:100%;height:76px}
-.life::before{content:"";position:absolute;left:0;right:0;top:34px;height:1px;background:rgba(238,234,220,.45)}
-.life .sale{position:absolute;left:50%;top:26px;width:1px;height:17px;background:rgba(238,234,220,.7)}
-.life .pt{position:absolute;top:0;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:6px}
-.life .pt b{font-weight:600;padding:2px 9px;border-radius:999px;background:#ff9d00;color:#1a0f00;font-size:12px}
-.life .pt i{width:10px;height:10px;border-radius:999px;background:var(--sun);box-shadow:0 0 0 5px rgba(255,157,0,.22)}
-.life .tl{position:absolute;bottom:0;font-size:12px;color:rgba(238,234,220,.8)}
-.dstack{width:100%;display:grid;gap:9px}
+/* together: interactive timeline. Without JS all five findings stack as a list; intel.js adds the step rail. */
+.fx-sec{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.fx-sec h2{max-width:720px}
+.fx{margin-top:clamp(32px,4vw,52px)}
+.fx-top{display:flex;align-items:flex-start;gap:clamp(12px,2vw,24px)}
+.fx-top[hidden]{display:none}
+.fx-rail{flex:1;min-width:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.fx-tab{display:grid;gap:12px;min-height:44px;padding:0 0 6px;border:0;background:none;font:inherit;text-align:left;color:var(--muted);cursor:pointer;border-radius:4px;transition:color .2s}
+.fx-tab:hover,.fx-tab[aria-selected="true"]{color:var(--ink)}
+.fx-tab:focus-visible{outline:2px solid var(--ember);outline-offset:4px}
+.fx-trk{display:block;height:3px;border-radius:3px;overflow:hidden;background:rgba(49,44,33,.16)}
+.fx-trk i{display:block;height:100%;background:var(--olive);transform-origin:left center;transform:scaleX(var(--f,0))}
+.fx-tab.done .fx-trk i{--f:1}
+.fx-tab[aria-selected="true"] .fx-trk i{background:var(--ember)}
+.fx-lb{font-size:14px;font-weight:600;letter-spacing:.01em}
+.fx-play{flex:none;margin-top:-10px;min-height:36px;padding:7px 14px;border-radius:999px;border:1px solid rgba(49,44,33,.28);background:#fff;font:inherit;font-size:13px;font-weight:500;color:var(--ink);cursor:pointer}
+.fx-play:hover{border-color:var(--ink)}
+.fx-play:focus-visible{outline:2px solid var(--ember);outline-offset:2px}
+.rm .fx-play{display:none}
+.fx-list{margin:0;padding:0;list-style:none;border-top:1px solid rgba(49,44,33,.16)}
+.fx-item{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center;padding:28px 0;border-bottom:1px solid rgba(49,44,33,.16)}
+.fx-k{display:block;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.fx-cap{margin:10px 0 0;max-width:560px;font-family:Archivo,sans-serif;font-weight:500;font-size:clamp(22px,2.4vw,30px);line-height:1.18;letter-spacing:-.02em;color:var(--ink)}
+.fx-vis{min-height:210px;display:grid;place-items:center;padding:28px;border-radius:20px;background:#fff;border:1px solid var(--line)}
+.fx-d{display:grid;place-items:center;width:100%}
+.fx.is-live .fx-list{display:grid;border:0}
+.fx.is-live .fx-item{grid-area:1/1;border:0;padding:clamp(28px,4vw,44px) 0 0;visibility:hidden;opacity:0}
+.fx.is-live .fx-item.on{visibility:visible;opacity:1}
+.fx.is-live .fx-cap{font-size:clamp(28px,3.4vw,44px);line-height:1.1;letter-spacing:-.025em}
+.fx.is-live .fx-vis{min-height:280px}
+@media (min-width:901px){.fx.is-live .fx-d{transform:scale(1.3)}}
+.js:not(.rm) .fx.is-live .fx-item{transform:translateY(10px);transition:opacity .45s ease,transform .45s ease,visibility 0s linear .45s}
+.js:not(.rm) .fx.is-live .fx-item.on{transform:none;transition:opacity .45s ease,transform .45s ease,visibility 0s}
+/* light diagrams */
+.lt-row{display:flex;align-items:center;gap:14px}
+.lt-row .chip{font-size:14px;padding:6px 14px;background:#fff1d6;border-color:rgba(255,157,0,.55);color:#6b3a00}
+.lt-tog{display:inline-flex;align-items:center;gap:10px;font-size:14px;color:var(--olive)}
+.lt-tog i{position:relative;width:40px;height:24px;border-radius:999px;background:#e6e1d0;border:1px solid rgba(49,44,33,.2)}
+.lt-tog i::after{content:"";position:absolute;left:3px;top:3px;width:16px;height:16px;border-radius:999px;background:#fff;box-shadow:0 1px 3px rgba(1,0,1,.25)}
+.life{position:relative;width:min(380px,100%);height:80px}
+.life::before{content:"";position:absolute;left:0;right:0;top:36px;height:1px;background:rgba(49,44,33,.35)}
+.life .sale{position:absolute;left:50%;top:27px;width:1px;height:19px;background:var(--olive)}
+.life .pt{position:absolute;top:0;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:7px}
+.life .pt b{font-weight:600;padding:2px 10px;border-radius:999px;background:var(--sun);color:#1a0f00;font-size:13px}
+.life .pt i{width:10px;height:10px;border-radius:999px;background:var(--ember);box-shadow:0 0 0 5px rgba(227,70,8,.16)}
+.life .tl{position:absolute;bottom:0;font-size:12px;color:var(--muted)}
+.dstack{width:min(360px,100%);display:grid;gap:10px}
 .dstack .stack{height:14px;margin:0}
-.legend{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px;font-size:12px;color:rgba(238,234,220,.8)}
-.legend span{display:inline-flex;align-items:center;gap:5px}
-.legend span::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--c)}
+.legend{display:flex;flex-wrap:wrap;gap:14px;margin-top:6px;font-size:12px;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend span::before{content:"";width:9px;height:9px;border-radius:2px;background:var(--c)}
 .rv2{display:flex;gap:16px;align-items:center}
-.rv2 .dk{display:flex;align-items:center;gap:10px}
-.rv2 .dk.dim{opacity:.55}
-.rv2 .dk.hot{border-color:rgba(255,157,0,.6);background:rgba(255,157,0,.14)}
-.cal{width:150px;border-radius:14px;overflow:hidden;background:rgba(238,234,220,.1);border:1px solid rgba(238,234,220,.18)}
-.cal-h{padding:7px 12px;background:#ff9d00;color:#1a0f00;font-size:12px;font-weight:600}
+.lt-card{display:flex;align-items:center;gap:10px;border-radius:14px;padding:12px 14px;background:var(--bg);border:1px solid var(--line)}
+.lt-card.dim svg{opacity:.6}
+.lt-card.dim .sk{background:rgba(49,44,33,.12)}
+.lt-card.hot{background:#fff1d6;border-color:rgba(227,70,8,.4)}
+.lt-card.hot .sk{background:rgba(227,70,8,.35)}
+.cal{position:relative;width:180px;border-radius:14px;overflow:hidden;background:#fff;border:1px solid var(--line)}
+.cal-h{padding:7px 12px;background:var(--sun);color:#1a0f00;font-size:13px;font-weight:600}
 .cal-g{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;padding:12px}
-.cal-g i{height:7px;border-radius:2px;background:rgba(238,234,220,.2)}
-.cal-g i.x{position:relative;background:none;outline:1.5px solid #ff9d00;outline-offset:1px}
-.strike{position:absolute;left:50%;top:50%;width:170px;height:2px;margin-left:-85px;background:#e34608;transform:rotate(-14deg)}
-.ins>li.mo{transition:opacity .5s ease calc(var(--k)*80ms),transform .5s ease calc(var(--k)*80ms)}
-.ins>li.mo.pre{transition:none;opacity:0;transform:translateY(16px)}
+.cal-g i{height:8px;border-radius:2px;background:rgba(49,44,33,.12)}
+.cal-g i.x{background:none;outline:1.5px solid var(--ember);outline-offset:1px}
+.strike{position:absolute;left:50%;top:50%;width:200px;height:2px;margin-left:-100px;background:var(--ember);transform:rotate(-14deg)}
 
 /* decisions by team: stacked cards + sticky index */
 .teams{margin-top:clamp(32px,4vw,48px);display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:clamp(24px,4vw,64px);align-items:start}
@@ -280,9 +331,10 @@
   .tidx{display:none}
 }
 @media (max-width:900px){
-  .hero2,.says,.then{grid-template-columns:1fr}
-  .ins{grid-template-columns:1fr}
-  .ins li,.ins li:nth-child(4),.ins li:nth-child(5){grid-column:auto}
+  .hero2,.says-head,.then{grid-template-columns:1fr}
+  .cmp-body,.fx-item{grid-template-columns:minmax(0,1fr)}
+  .cmp-take{border-left:0;border-top:1px solid var(--line)}
+  .fx-item{gap:20px}
   .tcard{grid-template-columns:1fr;min-height:0}
   .tcard h3{margin-top:24px}
   .tcard .mk{max-width:320px}
@@ -292,9 +344,20 @@
   .hero-art{min-height:440px;padding:20px}
   .win{width:88%}
   .real{width:min(220px,66%)}
-  .flip{grid-template-columns:1fr}
+  .cmp-bar{display:grid;grid-template-columns:1fr 1fr;width:auto;margin:12px;max-width:none}
+  .cmp-btn{font-size:13px;padding:8px 8px}
+  .cmp-stage{grid-template-columns:minmax(0,1fr)}
+  .cmp:not(.is-live) .cmp-act{border-left:0;border-top:1px solid var(--line)}
+  .cmp-side{padding:18px 16px 20px}
+  .cmp-h{font-size:13px}
+  .cmp-side .field{font-size:14px;padding:0 12px}
+  .fx-w{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .fx-rail{gap:6px}
+  .fx-play{margin-top:-8px;padding:7px 12px}
+  .fx.is-live .fx-cap{font-size:clamp(24px,7vw,30px)}
+  .fx.is-live .fx-vis,.fx-vis{min-height:200px;padding:20px}
 }
-@media (max-width:980px){.qt.mo,.ins>li.mo{transition-delay:0s}}
+@media (max-width:980px){.qt.mo{transition-delay:0s}}
 </style>
 
 <section class="a-hero li-hero" aria-labelledby="li-title">
@@ -327,19 +390,40 @@
 </section>
 
 <section class="li-sec" aria-labelledby="says-title">
-  <div class="wrap says">
-    <div class="stage warm2 pick-stage">
-      <div class="flip" data-flip>
-        <div class="flip-in">
-          <div class="face front mk"><span class="lbl">Closed lost reason</span><div class="field">Price<svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="#312c21" stroke-width="1.6"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></div></div>
-          <div class="face back mk"><span class="lbl">The notes</span><div class="field">Missing integration<i aria-hidden="true"></i></div></div>
-        </div>
-      </div>
-      <div class="note mk"><span class="sk" style="width:70%"></span><span class="chip hot">needed an integration</span><span class="sk" style="width:84%"></span></div>
-    </div>
-    <div class="rv" data-motion>
+  <div class="wrap">
+    <div class="says-head rv" data-motion>
       <h2 id="says-title">What your CRM says, and what happened</h2>
       <p class="li-lede">Your picklist says "Price". The notes often say something else. We read both and show you where they disagree.</p>
+    </div>
+    <div class="cmp" data-compare>
+      <div class="cmp-bar" role="group" aria-label="Show" hidden>
+        <button type="button" class="cmp-btn" data-compare-show="crm" aria-pressed="false" aria-controls="cmp-stage">What your CRM says</button>
+        <button type="button" class="cmp-btn" data-compare-show="actual" aria-pressed="false" aria-controls="cmp-stage">What actually happened</button>
+      </div>
+      <div class="cmp-body">
+        <div class="cmp-stage" id="cmp-stage">
+          <div class="cmp-side cmp-crm">
+            <span class="cmp-h"><i aria-hidden="true"></i>What your CRM says</span>
+            <span class="lbl">Closed lost reason</span>
+            <div class="field">Price<svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="#312c21" stroke-width="1.6"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></div>
+            <span class="lbl">Notes</span>
+            <div class="note" aria-hidden="true"><span class="sk" style="width:70%"></span><span class="sk" style="width:84%"></span><span class="sk" style="width:52%"></span></div>
+          </div>
+          <div class="cmp-side cmp-act">
+            <span class="cmp-h"><i aria-hidden="true"></i>What actually happened</span>
+            <span class="lbl">The notes</span>
+            <div class="field">Missing integration<i aria-hidden="true"></i></div>
+            <span class="lbl" aria-hidden="true">&nbsp;</span>
+            <div class="note"><span class="sk" style="width:70%" aria-hidden="true"></span><span class="chip hot">needed an integration</span><span class="sk" style="width:84%" aria-hidden="true"></span></div>
+          </div>
+          <div class="cmp-handle" data-compare-handle role="slider" tabindex="0" aria-orientation="horizontal" aria-label="Compare what your CRM says with what actually happened" aria-controls="cmp-stage" hidden><span class="cmp-knob" aria-hidden="true"><svg width="18" height="12" viewBox="0 0 18 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 1.5 1 6l4 4.5M13 1.5 17 6l-4 4.5"/></svg></span></div>
+        </div>
+        <div class="cmp-take">
+          <span class="cmp-tk">What this means</span>
+          <div class="cmp-pair"><span class="chip">Price</span><svg aria-hidden="true" width="26" height="12" viewBox="0 0 26 12" fill="none" stroke="#e34608" stroke-width="1.6"><path d="M0 6h23M18 1.5 23 6l-5 4.5"/></svg><span class="chip hot">Missing integration</span></div>
+          <p>Your CRM's version against the notes.</p>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -427,41 +511,52 @@
   </div>
 </section>
 
-<section class="li-sec dark" aria-labelledby="tog-title">
-  <svg class="stars" aria-hidden="true" viewBox="0 0 1200 720" preserveAspectRatio="xMidYMid slice"><path d="M250 210L880 200M880 200L560 470M560 470L1040 520M1040 520L420 610M420 610L560 470" stroke="#ff9d00" stroke-opacity=".22" stroke-width="1" stroke-dasharray="3 6" fill="none"/><g fill="#eeeadc" fill-opacity=".28"><circle cx="1125" cy="284" r="1.2"/><circle cx="280" cy="440" r="1.2"/><circle cx="850" cy="367" r="1.2"/><circle cx="779" cy="236" r="1.2"/><circle cx="309" cy="84" r="1.2"/><circle cx="360" cy="154" r="1.2"/><circle cx="475" cy="674" r="1.2"/><circle cx="477" cy="12" r="1.2"/><circle cx="993" cy="603" r="1.2"/><circle cx="373" cy="269" r="1.2"/><circle cx="577" cy="4" r="1.2"/><circle cx="1094" cy="378" r="1.2"/><circle cx="1159" cy="326" r="1.2"/><circle cx="257" cy="707" r="1.2"/><circle cx="1055" cy="632" r="1.2"/><circle cx="110" cy="467" r="1.2"/><circle cx="807" cy="106" r="1.2"/><circle cx="820" cy="63" r="1.2"/><circle cx="390" cy="68" r="1.2"/><circle cx="107" cy="104" r="1.2"/><circle cx="207" cy="372" r="1.2"/><circle cx="52" cy="72" r="1.2"/><circle cx="770" cy="152" r="1.2"/><circle cx="638" cy="87" r="1.2"/><circle cx="1081" cy="370" r="1.2"/></g><g fill="#ff9d00"><circle cx="250" cy="210" r="4"/><circle cx="880" cy="200" r="4"/><circle cx="1040" cy="520" r="4"/></g><g fill="#e34608"><circle cx="560" cy="470" r="4"/><circle cx="420" cy="610" r="4"/></g></svg>
+<section class="li-sec fx-sec" aria-labelledby="tog-title">
   <div class="wrap">
     <h2 id="tog-title" class="rv" data-motion>What shows up when you put them together</h2>
-    <ol class="ins">
-      <li data-motion style="--k:0">
-        <div class="iv"><div class="dk-row"><span class="dk">"price"</span><span class="tog"><i aria-hidden="true"></i>Unused</span></div></div>
-        <p>Left over onboarding, blamed the invoice.</p>
-      </li>
-      <li data-motion style="--k:1">
-        <div class="iv"><div class="life"><span class="pt" style="left:22%"><b>Price</b><i></i></span><span class="sale"></span><span class="pt" style="left:78%"><b>Price</b><i></i></span><span class="tl" style="left:0">Before the sale</span><span class="tl" style="right:0">After the sale</span></div></div>
-        <p>Deals and customers: pricing. Deals only: positioning.</p>
-      </li>
-      <li data-motion style="--k:2">
-        <div class="iv"><div class="dstack">
-          <div class="stack"><i style="width:44%"></i><i style="width:34%"></i><i style="width:22%"></i></div>
-          <div class="stack" style="width:70%"><i style="width:40%"></i><i style="width:35%"></i><i style="width:25%"></i></div>
-          <div class="stack" style="width:42%"><i style="width:55%"></i><i style="width:20%"></i><i style="width:25%"></i></div>
-          <div class="legend"><span style="--c:#ff9d00">Deals</span><span style="--c:#e34608">Customers</span><span style="--c:#ffd28a">Win-backs</span></div>
-        </div></div>
-        <p>One number per missing feature, arguing for itself.</p>
-      </li>
-      <li data-motion style="--k:3">
-        <div class="iv"><div class="rv2">
-          <span class="dk dim"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 28 28"><circle cx="14" cy="14" r="10" fill="none" stroke="#eeeadc" stroke-width="4"/></svg><span class="sk" style="width:56px;background:rgba(238,234,220,.35)"></span></span>
-          <svg aria-hidden="true" width="26" height="12" viewBox="0 0 26 12" fill="none" stroke="#ff9d00" stroke-width="1.6"><path d="M0 6h23M18 1.5 23 6l-5 4.5"/></svg>
-          <span class="dk hot"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 28 28"><path d="M14 3 26 25H2Z" fill="#ff9d00"/></svg><span class="sk" style="width:56px;background:rgba(255,157,0,.55)"></span></span>
-        </div></div>
-        <p>The rival you assume, and the one taking your customers.</p>
-      </li>
-      <li data-motion style="--k:4">
-        <div class="iv"><div class="cal" style="position:relative"><div class="cal-h">Renewal</div><div class="cal-g" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="x"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="strike" aria-hidden="true"></span></div></div>
-        <p>Nobody chased the renewal — the cheapest fix.</p>
-      </li>
-    </ol>
+    <div class="fx" data-findings>
+      <div class="fx-top" hidden>
+        <div class="fx-rail" role="tablist" aria-label="Findings">
+          <button type="button" class="fx-tab" role="tab" id="fx-tab-1" aria-controls="fx-1" data-step="0"><span class="fx-trk" aria-hidden="true"><i></i></span><span class="fx-lb"><span class="fx-w">Finding </span>01</span></button>
+          <button type="button" class="fx-tab" role="tab" id="fx-tab-2" aria-controls="fx-2" data-step="1"><span class="fx-trk" aria-hidden="true"><i></i></span><span class="fx-lb"><span class="fx-w">Finding </span>02</span></button>
+          <button type="button" class="fx-tab" role="tab" id="fx-tab-3" aria-controls="fx-3" data-step="2"><span class="fx-trk" aria-hidden="true"><i></i></span><span class="fx-lb"><span class="fx-w">Finding </span>03</span></button>
+          <button type="button" class="fx-tab" role="tab" id="fx-tab-4" aria-controls="fx-4" data-step="3"><span class="fx-trk" aria-hidden="true"><i></i></span><span class="fx-lb"><span class="fx-w">Finding </span>04</span></button>
+          <button type="button" class="fx-tab" role="tab" id="fx-tab-5" aria-controls="fx-5" data-step="4"><span class="fx-trk" aria-hidden="true"><i></i></span><span class="fx-lb"><span class="fx-w">Finding </span>05</span></button>
+        </div>
+        <button type="button" class="fx-play" data-findings-toggle aria-pressed="false">Pause</button>
+      </div>
+      <ol class="fx-list">
+        <li class="fx-item" id="fx-1">
+          <div class="fx-txt"><span class="fx-k">Finding 01</span><p class="fx-cap">Left over onboarding, blamed the invoice.</p></div>
+          <div class="fx-vis" aria-hidden="true"><div class="fx-d"><div class="lt-row"><span class="chip">"price"</span><span class="lt-tog"><i></i>Unused</span></div></div></div>
+        </li>
+        <li class="fx-item" id="fx-2">
+          <div class="fx-txt"><span class="fx-k">Finding 02</span><p class="fx-cap">Deals and customers: pricing. Deals only: positioning.</p></div>
+          <div class="fx-vis" aria-hidden="true"><div class="fx-d"><div class="life"><span class="pt" style="left:22%"><b>Price</b><i></i></span><span class="sale"></span><span class="pt" style="left:78%"><b>Price</b><i></i></span><span class="tl" style="left:0">Before the sale</span><span class="tl" style="right:0">After the sale</span></div></div></div>
+        </li>
+        <li class="fx-item" id="fx-3">
+          <div class="fx-txt"><span class="fx-k">Finding 03</span><p class="fx-cap">One number per missing feature, arguing for itself.</p></div>
+          <div class="fx-vis" aria-hidden="true"><div class="fx-d"><div class="dstack">
+            <div class="stack"><i style="width:44%"></i><i style="width:34%"></i><i style="width:22%"></i></div>
+            <div class="stack" style="width:70%"><i style="width:40%"></i><i style="width:35%"></i><i style="width:25%"></i></div>
+            <div class="stack" style="width:42%"><i style="width:55%"></i><i style="width:20%"></i><i style="width:25%"></i></div>
+            <div class="legend"><span style="--c:#ff9d00">Deals</span><span style="--c:#e34608">Customers</span><span style="--c:#ffd28a">Win-backs</span></div>
+          </div></div></div>
+        </li>
+        <li class="fx-item" id="fx-4">
+          <div class="fx-txt"><span class="fx-k">Finding 04</span><p class="fx-cap">The rival you assume, and the one taking your customers.</p></div>
+          <div class="fx-vis" aria-hidden="true"><div class="fx-d"><div class="rv2">
+            <span class="lt-card dim"><svg width="22" height="22" viewBox="0 0 28 28"><circle cx="14" cy="14" r="10" fill="none" stroke="#5e594a" stroke-width="4"/></svg><span class="sk" style="width:56px"></span></span>
+            <svg width="26" height="12" viewBox="0 0 26 12" fill="none" stroke="#e34608" stroke-width="1.6"><path d="M0 6h23M18 1.5 23 6l-5 4.5"/></svg>
+            <span class="lt-card hot"><svg width="22" height="22" viewBox="0 0 28 28"><path d="M14 3 26 25H2Z" fill="#e34608"/></svg><span class="sk" style="width:56px"></span></span>
+          </div></div></div>
+        </li>
+        <li class="fx-item" id="fx-5">
+          <div class="fx-txt"><span class="fx-k">Finding 05</span><p class="fx-cap">Nobody chased the renewal — the cheapest fix.</p></div>
+          <div class="fx-vis" aria-hidden="true"><div class="fx-d"><div class="cal"><div class="cal-h">Renewal</div><div class="cal-g"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="x"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="strike"></span></div></div></div>
+        </li>
+      </ol>
+    </div>
   </div>
 </section>
 
