@@ -163,14 +163,6 @@
 .ct-blank{color:var(--muted);font-style:italic}
 .ct-lbl{display:none}
 
-/* seven questions: Handhold-style tiles */
-.qgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(36px,4vw,52px) clamp(16px,2vw,24px)}
-.qhead{grid-row:span 2;align-self:start;position:sticky;top:calc(var(--head) + 40px);padding-right:clamp(0px,2vw,24px);background:var(--bg);z-index:2;padding-bottom:24px}
-.qt{display:flex;flex-direction:column;gap:14px}
-.qart{aspect-ratio:1/.86;border-radius:26px;display:grid;place-items:center;padding:clamp(18px,2vw,26px)}
-.qart .mk{width:100%;max-width:290px}
-.qt h3{font-size:clamp(20px,1.7vw,23px);line-height:1.15;letter-spacing:-.015em;margin-top:6px}
-.qt p{margin:6px 0 2px;font-size:14px;line-height:1.45;color:var(--olive)}
 .soft1{background:radial-gradient(90% 80% at 20% 15%,#fff1d6 0,rgba(255,241,214,0) 60%),radial-gradient(90% 90% at 90% 90%,#ffb43d 0,rgba(255,180,61,0) 62%),#f8e1b8}
 .soft2{background:radial-gradient(90% 80% at 85% 10%,#ffe2b0 0,rgba(255,226,176,0) 60%),radial-gradient(90% 90% at 10% 95%,#ff9d00 0,rgba(255,157,0,0) 58%),#f6d7a6}
 .soft3{background:radial-gradient(90% 80% at 50% 0%,#fff6e6 0,rgba(255,246,230,0) 62%),radial-gradient(80% 80% at 95% 80%,#e9a25a 0,rgba(233,162,90,0) 60%),radial-gradient(80% 80% at 0% 90%,#ffcf7a 0,rgba(255,207,122,0) 60%),#f3dcb8}
@@ -201,8 +193,6 @@
 .tline::before{content:"";position:absolute;left:4px;right:4px;top:26px;height:2px;border-radius:2px;background:rgba(49,44,33,.16)}
 .tline .chip{position:absolute;top:0;transform:translateX(-50%)}
 .tline .pt{position:absolute;top:22px;width:10px;height:10px;margin-left:-5px;border-radius:999px;background:#e34608;box-shadow:0 0 0 4px rgba(227,70,8,.18)}
-.qt.mo{transition:opacity .5s ease calc(var(--k)*80ms),transform .5s ease calc(var(--k)*80ms)}
-.qt.mo.pre{transition:none;opacity:0;transform:translateY(16px)}
 
 /* together: interactive timeline. Without JS all five findings stack as a list; intel.js adds the step rail. */
 .fx-sec{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -268,32 +258,13 @@
 .cal-g i.x{background:none;outline:1.5px solid var(--ember);outline-offset:1px}
 .strike{position:absolute;left:50%;top:50%;width:200px;height:2px;margin-left:-100px;background:var(--ember);transform:rotate(-14deg)}
 
-/* decisions by team: stacked cards + sticky index */
-.teams{margin-top:clamp(32px,4vw,48px);display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:clamp(24px,4vw,64px);align-items:start}
-.tcards{display:grid;gap:20px}
-.teams-sec{position:relative;background-color:var(--bg);background-image:radial-gradient(38% 30% at 14% 30%,rgba(255,180,61,.95) 0,rgba(255,180,61,0) 70%),radial-gradient(36% 30% at 66% 62%,rgba(255,122,61,.75) 0,rgba(255,122,61,0) 70%),radial-gradient(34% 26% at 36% 92%,rgba(255,200,110,.85) 0,rgba(255,200,110,0) 70%);background-size:100% 700px;background-repeat:repeat-y;background-position:0 200px}
-.tcard{scroll-margin-top:calc(var(--head) + 24px);border-radius:30px;padding:clamp(26px,3.4vw,44px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,250px);gap:clamp(20px,3vw,40px);align-items:end;min-height:280px}
-.tcard .pill{align-self:start;background:rgba(255,255,255,.7);border:1px solid rgba(205,201,181,.6)}
-.tcard h3{margin-top:clamp(48px,6vw,88px);font-size:clamp(24px,2.5vw,32px);line-height:1.12;max-width:460px}
-.tcard .mk{align-self:center;box-shadow:0 14px 34px rgba(140,70,0,.12)}
-.tidx{position:sticky;top:calc(var(--head) + 32px);display:grid;padding:6px 20px;border-radius:22px}
-.tidx a:last-child{border-bottom:0}
-.tidx a{display:flex;align-items:center;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--muted);transition:color .2s}
-.tidx a::after{content:"";width:8px;height:8px;border-radius:999px;background:var(--sun);opacity:0;transition:opacity .2s}
-.tidx a:hover,.tidx a.on{color:var(--ink)}
-.tidx a.on::after{opacity:1}
 .split{display:flex;height:14px;border-radius:999px;overflow:hidden;margin:10px 0 8px}
 .split i:first-child{background:#ff9d00}.split i:last-child{background:rgba(49,44,33,.18)}
 .split-l{display:flex;justify-content:space-between;font-size:12px;color:var(--muted)}
 .pipe{display:grid;grid-template-columns:repeat(6,1fr);gap:5px;align-items:end;height:60px;margin:10px 0}
 .pipe i{display:block;border-radius:5px;background:linear-gradient(180deg,#ffcf7a,#ff9d00)}
 .pipe i.dead{background:repeating-linear-gradient(135deg,rgba(49,44,33,.12) 0 4px,rgba(49,44,33,.04) 4px 8px)}
-.tcards .rv.mo{transition-duration:.5s}
 
-/* then, who is worth calling back */
-.then{border-radius:32px;padding:clamp(28px,5vw,64px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
-.then .btn{margin-top:26px}
-.then .li-lede{color:var(--ink2)}
 .lead-card{width:100%;max-width:440px;justify-self:center;padding:18px}
 .lead-row{display:flex;align-items:center;gap:12px;padding-bottom:14px;border-bottom:1px solid var(--line)}
 .lead-row .who{display:grid;flex:1;font-size:14px}
@@ -301,25 +272,126 @@
 .lead-f{display:grid;grid-template-columns:104px 1fr;align-items:center;gap:10px;padding:10px 0;font-size:12px;color:var(--muted)}
 .lead-f+.lead-f{border-top:1px dashed var(--line)}
 
-@media (max-width:980px){
-  .qgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .qhead{grid-row:auto;grid-column:1/-1;position:static}
-  .teams{grid-template-columns:1fr}
-  .tidx{display:none}
-}
+/* seven questions: cover-flow reel. Without JS the seven cards are a plain grid. intel.js adds .is-live
+   (one card at a time, prev/next, swipe) and, when the reel is wide enough, .is-wide (landscape hero + slats). */
+.qs-sec h2{max-width:760px}
+.cf{margin-top:clamp(28px,4vw,48px)}
+.cf-reel{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:20px}
+.cf-card{position:relative;border-radius:22px;background:#fff;border:1px solid var(--line);overflow:hidden}
+.cf-body{display:flex;flex-direction:column-reverse;height:100%}
+.cf-txt{flex:1;display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:18px 22px 24px}
+.cf-n{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.cf-txt h3{font-size:clamp(22px,2vw,27px);line-height:1.14;letter-spacing:-.02em}
+.cf-txt p{margin:0 0 8px;font-size:15px;line-height:1.5;color:var(--olive)}
+.cf .qart{margin:8px 8px 0;border-radius:16px;min-height:220px;display:grid;place-items:center;padding:22px}
+.qart .mk{width:100%;max-width:290px}
+.cf-slat{display:none}
+.cf-ctl{position:relative;display:flex;align-items:center;justify-content:center;gap:18px;margin-top:24px}
+.cf-ctl[hidden]{display:none}
+.cf-arw{display:grid;place-items:center;width:44px;height:44px;padding:0;border-radius:999px;border:1px solid rgba(49,44,33,.28);background:#fff;color:var(--ink);cursor:pointer;transition:border-color .2s}
+.cf-arw:hover{border-color:var(--ink)}
+.cf-arw:focus-visible,.cf-slat:focus-visible{outline:2px solid var(--ember);outline-offset:3px}
+.cf-step{min-width:56px;text-align:center;font-size:14px;font-weight:500;color:var(--olive);font-variant-numeric:tabular-nums}
+.cf-step b{font-weight:600;color:var(--ink)}
+.cf-live{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+.cf.is-live .cf-reel{grid-template-columns:minmax(0,1fr);gap:0;touch-action:pan-y;overflow:hidden;overflow:clip;border-radius:22px}
+.cf.is-live .cf-card{grid-area:1/1;visibility:hidden;opacity:0;--sx:1}
+.cf.is-live .cf-card[data-side="l"]{--sx:-1}
+.cf.is-live .cf-card.on{visibility:visible;opacity:1}
+.cf.is-live .cf-card:focus-visible{outline:2px solid var(--ember);outline-offset:-3px}
+.js:not(.rm) .cf.is-live:not(.is-wide) .cf-card{transform:translateX(calc(var(--sx)*28px));transition:opacity .35s ease,transform .35s ease,visibility 0s linear .35s}
+.js:not(.rm) .cf.is-live:not(.is-wide) .cf-card.on{transform:none;transition:opacity .35s ease,transform .35s ease,visibility 0s}
+/* wide: absolute reel; intel.js sets each card's left/top/width/height */
+.cf.is-wide .cf-reel{display:block;position:relative;height:var(--ah,400px);overflow:hidden;overflow:clip}
+.cf.is-wide .cf-card{position:absolute;left:0;top:0;visibility:visible;opacity:1}
+.cf.is-wide .cf-body{position:absolute;left:0;top:0;width:var(--aw,600px);height:var(--ah,400px);flex-direction:row;align-items:stretch;opacity:0;visibility:hidden}
+.cf.is-wide .cf-card.on .cf-body{opacity:1;visibility:visible}
+.cf.is-wide .cf-txt{padding:30px 22px 30px 30px;gap:10px}
+.cf.is-wide .cf-txt h3{font-size:28px}
+.cf.is-wide .cf-txt .dec{margin-top:auto}
+.cf.is-wide .qart{flex:none;width:52%;margin:10px;min-height:0}
+.cf.is-wide .cf-slat{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;gap:16px;padding:22px 10px;border:0;border-radius:0;background:var(--bg2);color:var(--ink);cursor:pointer}
+.cf.is-wide .cf-slat:hover{background:#ebe7dc}
+.cf.is-wide .cf-card.on .cf-slat{opacity:0;visibility:hidden;pointer-events:none}
+.cf.is-wide .cf-slat:focus-visible{outline-offset:-4px;border-radius:20px}
+.cf.is-wide .cf-card:focus-visible{outline-offset:-3px}
+.cf-sn{display:flex;flex-direction:column;align-items:center;gap:8px;font-size:13px;font-weight:600;letter-spacing:.06em;color:var(--ink)}
+.cf-sn::before{content:"";width:6px;height:6px;border-radius:999px;background:var(--ember)}
+.cf-sl{flex:1;min-height:0;writing-mode:vertical-rl;transform:rotate(180deg);font-family:Archivo,"Arial Narrow",sans-serif;font-size:17px;font-weight:500;line-height:1.2;letter-spacing:-.01em;color:var(--olive);text-align:left;overflow:hidden}
+.cf.is-wide .cf-card:not(.on){border-color:#ddd7c4}
+.js:not(.rm) .cf.is-wide .cf-card{transition:left .55s cubic-bezier(.22,.8,.24,1),top .55s cubic-bezier(.22,.8,.24,1),width .55s cubic-bezier(.22,.8,.24,1),height .55s cubic-bezier(.22,.8,.24,1)}
+.js:not(.rm) .cf.is-wide .cf-card.nt{transition:none}
+.js:not(.rm) .cf.is-wide .cf-body,.js:not(.rm) .cf.is-wide .cf-slat{transition:opacity .25s ease,visibility 0s linear .25s}
+.js:not(.rm) .cf.is-wide .cf-card.on .cf-body{transition:opacity .35s ease .18s,visibility 0s}
+.js:not(.rm) .cf.is-wide .cf-card:not(.on) .cf-slat{transition:opacity .35s ease .18s,visibility 0s}
+
+/* decisions by team: settings-style vertical tabs, manual switching only. Without JS all six panels stack. */
+.vt{margin-top:clamp(32px,4vw,48px);background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.vt-rail[hidden]{display:none}
+.vt-panels{display:grid;min-width:0}
+.vt-panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:clamp(20px,3vw,40px);align-items:center;padding:clamp(24px,3vw,40px);scroll-margin-top:calc(var(--head) + 24px)}
+.vt-panel+.vt-panel{border-top:1px solid var(--line)}
+.vt-panel:focus-visible{outline:2px solid var(--ember);outline-offset:-4px;border-radius:16px}
+.vt-k{display:block;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.vt-txt h3{margin-top:12px;font-size:clamp(24px,2.6vw,34px);line-height:1.12;max-width:460px}
+.vt-vis{display:grid;place-items:center;min-height:200px;padding:clamp(20px,2.6vw,36px);border-radius:14px;background:var(--bg2);border:1px solid var(--line)}
+.vt-vis .mk{width:100%;max-width:300px;background:#fff;border:1px solid var(--line);box-shadow:none}
+.vt.is-live{display:grid;grid-template-columns:232px minmax(0,1fr)}
+.vt-rail{display:flex;flex-direction:column;gap:4px;padding:32px 0 32px 28px;border-right:1px solid var(--line);background:var(--bg)}
+.vt-tab{position:relative;display:flex;align-items:center;min-height:46px;padding:0 20px 0 22px;border:0;border-radius:0 8px 8px 0;background:none;font-size:15px;font-weight:500;color:var(--muted);text-align:left;cursor:pointer;transition:color .2s}
+.vt-tab::before{content:"";position:absolute;left:0;top:6px;bottom:6px;width:2px;border-radius:2px;background:var(--line);transition:background-color .2s}
+.vt-tab:hover{color:var(--ink)}
+.vt-tab[aria-selected="true"]{color:var(--ink);font-weight:600}
+.vt-tab[aria-selected="true"]::before{background:var(--ember)}
+.vt-tab:focus-visible{outline:2px solid var(--ember);outline-offset:-2px}
+.vt.is-live .vt-panel{grid-area:1/1;grid-template-columns:minmax(0,1fr);align-content:start;align-items:start;gap:24px;padding:clamp(28px,3.4vw,44px);border-top:0;visibility:hidden;opacity:0}
+.vt.is-live .vt-panel.on{visibility:visible;opacity:1}
+.vt.is-live .vt-txt{padding-bottom:22px;border-bottom:1px solid var(--line)}
+.vt.is-live .vt-vis{min-height:250px}
+@media (min-width:901px){.vt.is-live .vt-vis .mk{max-width:320px;transform:scale(1.2)}}
+.js:not(.rm) .vt.is-live .vt-panel{transition:opacity .25s ease,visibility 0s linear .25s}
+.js:not(.rm) .vt.is-live .vt-panel.on{transition:opacity .25s ease,visibility 0s}
+
+/* then, who is worth calling back: flat warm editorial surface, plus a link index whose links show a
+   floating preview on hover/focus (intel.js; fine pointers and wider screens only). */
+.then{border-radius:28px;background:var(--bg2);border:1px solid var(--line);padding:clamp(24px,5vw,64px)}
+.then-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.then .btn{margin-top:26px}
+.then .li-lede{color:var(--ink2)}
+.then .lead-card{background:#fff;border:1px solid var(--line);box-shadow:0 1px 2px rgba(49,44,33,.05)}
+.lx{margin-top:clamp(36px,5vw,56px);padding-top:clamp(22px,3vw,30px);border-top:1px solid #dcd6c3;display:grid;grid-template-columns:180px minmax(0,1fr);gap:8px 40px}
+.lx-h{padding-top:15px;font-family:inherit;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.lx-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px}
+.lx-list li{border-bottom:1px solid #dcd6c3}
+.lx-a{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 0;font-family:Archivo,"Arial Narrow",sans-serif;font-size:18px;font-weight:500;line-height:1.3;letter-spacing:-.01em;color:var(--ink)}
+.lx-a span{text-decoration:underline;text-decoration-color:rgba(49,44,33,.4);text-decoration-thickness:1px;text-underline-offset:5px;transition:text-decoration-color .2s}
+.lx-a:hover span,.lx-a:focus-visible span{text-decoration-color:var(--ember)}
+.lx-a svg{flex:none;color:var(--muted);transition:transform .2s,color .2s}
+.lx-a:hover svg{color:var(--ink);transform:translate(2px,-2px)}
+.lx-a:focus-visible{outline:2px solid var(--ember);outline-offset:2px;border-radius:4px}
+.lp{position:fixed;left:0;top:0;z-index:40;width:300px;border-radius:14px;overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:0 18px 40px rgba(49,44,33,.14),0 2px 6px rgba(49,44,33,.06);pointer-events:none;opacity:0;visibility:hidden;transform-origin:50% 100%;will-change:transform,opacity}
+.lp.show{visibility:visible}
+.lp-bar{display:flex;align-items:center;gap:5px;padding:9px 12px;border-bottom:1px solid var(--line);background:var(--bg)}
+.lp-bar i{flex:none;width:7px;height:7px;border-radius:999px;background:#ddd7c4}
+.lp-url{flex:1;min-width:0;margin-left:8px;padding:2px 10px;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lp-body{display:grid;gap:6px;padding:14px 16px 16px}
+.lp-t{font-family:Archivo,"Arial Narrow",sans-serif;font-size:17px;font-weight:500;letter-spacing:-.01em;color:var(--ink)}
+.lp-d{margin:0;font-size:13px;line-height:1.45;color:var(--olive)}
+@media (max-width:720px),(hover:none),(pointer:coarse){.lp{display:none}}
+
 @media (max-width:900px){
-  .hero2,.says-head,.then{grid-template-columns:1fr}
+  .hero2,.says-head,.then-top{grid-template-columns:1fr}
   .fx-item{grid-template-columns:minmax(0,1fr)}
   .fx-item{gap:20px}
-  .tcard{grid-template-columns:1fr;min-height:0}
-  .tcard h3{margin-top:24px}
-  .tcard .mk{max-width:320px}
+  .vt-panel{grid-template-columns:minmax(0,1fr)}
+  .vt-vis{justify-self:stretch}
 }
 @media (max-width:600px){
-  .qgrid{grid-template-columns:1fr}
   .hero-art{min-height:440px;padding:20px}
   .win{width:88%}
-  .real{width:min(220px,66%)}
+  /* stack the "Real reason" card under the CRM window so it never covers the notes chip */
+  .hero-art{flex-direction:column;align-items:flex-start;justify-content:center}
+  .real{position:relative;right:auto;bottom:auto;align-self:flex-end;width:min(230px,78%);margin:-6px 2px 0 0}
   .fx-w{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
   .fx-rail{gap:6px}
   .fx-play{margin-top:-8px;padding:7px 12px}
@@ -340,8 +412,20 @@
   .ct .ct-take{border-left:0}
   .ct-lbl{display:block;margin-bottom:4px;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;font-style:normal;color:var(--muted)}
   .ct .ct-take .ct-lbl{color:var(--olive)}
+  .vt.is-live{grid-template-columns:minmax(0,1fr)}
+  .vt-rail{flex-direction:row;flex-wrap:wrap;gap:8px;padding:16px;border-right:0;border-bottom:1px solid var(--line)}
+  .vt-tab{min-height:40px;padding:0 15px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:14px}
+  .vt-tab::before{display:none}
+  .vt-tab[aria-selected="true"]{background:var(--ink);border-color:var(--ink);color:var(--cream)}
+  .vt-tab:focus-visible{outline-offset:2px}
+  .vt.is-live .vt-panel,.vt-panel{padding:22px 20px 24px;gap:20px}
+  .vt.is-live .vt-vis,.vt-vis{min-height:190px;padding:20px}
+  .then{border-radius:22px}
+  .lx{grid-template-columns:minmax(0,1fr)}
+  .lx-h{padding-top:0}
+  .lx-list{grid-template-columns:minmax(0,1fr)}
+  .lx-a{font-size:17px}
 }
-@media (max-width:980px){.qt.mo{transition-delay:0s}}
 </style>
 
 <section class="a-hero li-hero" aria-labelledby="li-title">
@@ -416,86 +500,96 @@
   </div>
 </section>
 
-<section class="li-sec" style="padding-top:0" aria-labelledby="qs-title">
-  <div class="wrap qgrid">
-    <div class="qhead"><h2 id="qs-title">Seven questions, answered from your own data</h2></div>
-
-    <article class="qt" data-motion style="--k:0">
-      <div class="stage soft1 qart"><div class="mk">
+<section class="li-sec qs-sec" style="padding-top:0" aria-labelledby="qs-title">
+  <div class="wrap">
+    <h2 id="qs-title">Seven questions, answered from your own data</h2>
+    <div class="cf" data-coverflow>
+      <ol class="cf-reel">
+        <li class="cf-card" id="q-1" data-i="0">
+          <button type="button" class="cf-slat" tabindex="-1" aria-label="Question 01: Why do we actually lose?"><span class="cf-sn" aria-hidden="true">01</span><span class="cf-sl" aria-hidden="true">Why do we actually lose?</span></button>
+          <div class="cf-body">
+            <div class="cf-txt"><span class="cf-n">Question 01</span><h3>Why do we actually lose?</h3><p>Loss reasons ranked by revenue. Your CRM's version against the notes.</p><span class="dec">Fix the pitch</span></div>
+            <div class="stage soft1 qart" aria-hidden="true"><div class="mk">
         <div class="mk-h"><b>Ranked by revenue</b></div>
         <div class="bars"><div class="bar">Champion left<i style="--w:92%"></i></div><div class="bar">Missing integration<i style="--w:66%"></i></div><div class="bar mute">Price<i style="--w:40%"></i></div></div>
       </div></div>
-      <h3>Why do we actually lose?</h3>
-      <p>Loss reasons ranked by revenue. Your CRM's version against the notes.</p>
-      <span class="dec">Fix the pitch</span>
-    </article>
-
-    <article class="qt" data-motion style="--k:1">
-      <div class="stage soft2 qart"><div class="mk">
+          </div>
+        </li>
+        <li class="cf-card" id="q-2" data-i="1">
+          <button type="button" class="cf-slat" tabindex="-1" aria-label="Question 02: Why do customers leave?"><span class="cf-sn" aria-hidden="true">02</span><span class="cf-sl" aria-hidden="true">Why do customers leave?</span></button>
+          <div class="cf-body">
+            <div class="cf-txt"><span class="cf-n">Question 02</span><h3>Why do customers leave?</h3><p>Churn you caused against churn they chose. Accounts still paying with usage gone flat.</p><span class="dec">Step in early</span></div>
+            <div class="stage soft2 qart" aria-hidden="true"><div class="mk">
         <div class="mk-h"><b>Usage</b><span class="chip hot">Still paying</span></div>
         <svg class="spark" aria-hidden="true" viewBox="0 0 200 58" preserveAspectRatio="none"><path d="M0 40 C25 30 40 12 62 14 S96 30 112 44 S160 52 200 52" stroke="#e34608" stroke-width="2.2" fill="none"/><path d="M0 40 C25 30 40 12 62 14 S96 30 112 44 S160 52 200 52 L200 58 L0 58Z" fill="#ff9d00" fill-opacity=".14"/></svg>
         <span class="chip">Never switched on</span>
       </div></div>
-      <h3>Why do customers leave?</h3>
-      <p>Churn you caused against churn they chose. Accounts still paying with usage gone flat.</p>
-      <span class="dec">Step in early</span>
-    </article>
-
-    <article class="qt" data-motion style="--k:2">
-      <div class="stage soft3 qart"><div class="mk">
+          </div>
+        </li>
+        <li class="cf-card" id="q-3" data-i="2">
+          <button type="button" class="cf-slat" tabindex="-1" aria-label="Question 03: What should we build next?"><span class="cf-sn" aria-hidden="true">03</span><span class="cf-sl" aria-hidden="true">What should we build next?</span></button>
+          <div class="cf-body">
+            <div class="cf-txt"><span class="cf-n">Question 03</span><h3>What should we build next?</h3><p>Features you lost deals over, priced. The customer's own words for the gap.</p><span class="dec">Rank the roadmap</span></div>
+            <div class="stage soft3 qart" aria-hidden="true"><div class="mk">
         <div class="quote">No multi-branch reporting</div>
         <div class="stack" style="margin-top:14px"><i style="width:46%"></i><i style="width:30%"></i><i style="width:24%"></i></div>
         <div class="stack" style="width:72%"><i style="width:50%"></i><i style="width:20%"></i><i style="width:30%"></i></div>
         <div class="stack" style="width:44%"><i style="width:60%"></i><i style="width:25%"></i><i style="width:15%"></i></div>
       </div></div>
-      <h3>What should we build next?</h3>
-      <p>Features you lost deals over, priced. The customer's own words for the gap.</p>
-      <span class="dec">Rank the roadmap</span>
-    </article>
-
-    <article class="qt" data-motion style="--k:3">
-      <div class="stage soft2 qart"><div class="mk fun">
+          </div>
+        </li>
+        <li class="cf-card" id="q-4" data-i="3">
+          <button type="button" class="cf-slat" tabindex="-1" aria-label="Question 04: Where do deals die?"><span class="cf-sn" aria-hidden="true">04</span><span class="cf-sl" aria-hidden="true">Where do deals die?</span></button>
+          <div class="cf-body">
+            <div class="cf-txt"><span class="cf-n">Question 04</span><h3>Where do deals die?</h3><p>Losses and value by stage. Deals that stalled far past normal.</p><span class="dec">Fix the stage</span></div>
+            <div class="stage soft2 qart" aria-hidden="true"><div class="mk fun">
         <i style="width:100%"></i><i style="width:84%"></i>
         <div class="fun-row"><i class="on" style="width:64%"></i><span class="chip hot">Stalled</span></div>
         <i style="width:40%"></i><i style="width:24%"></i>
       </div></div>
-      <h3>Where do deals die?</h3>
-      <p>Losses and value by stage. Deals that stalled far past normal.</p>
-      <span class="dec">Fix the stage</span>
-    </article>
-
-    <article class="qt" data-motion style="--k:4">
-      <div class="stage soft1 qart"><div class="mk">
+          </div>
+        </li>
+        <li class="cf-card" id="q-5" data-i="4">
+          <button type="button" class="cf-slat" tabindex="-1" aria-label="Question 05: Who do we lose to?"><span class="cf-sn" aria-hidden="true">05</span><span class="cf-sl" aria-hidden="true">Who do we lose to?</span></button>
+          <div class="cf-body">
+            <div class="cf-txt"><span class="cf-n">Question 05</span><h3>Who do we lose to?</h3><p>Revenue lost per rival. The stage where each one wins.</p><span class="dec">Know the rival</span></div>
+            <div class="stage soft1 qart" aria-hidden="true"><div class="mk">
         <div class="rival"><svg class="logo" aria-hidden="true" viewBox="0 0 28 28"><circle cx="14" cy="14" r="10" fill="none" stroke="#312c21" stroke-width="4"/></svg><span class="sk" style="max-width:90px"></span><span class="chip">In deals</span></div>
         <div class="rival"><svg class="logo" aria-hidden="true" viewBox="0 0 28 28"><path d="M14 3 26 25H2Z" fill="#e34608"/></svg><span class="sk" style="max-width:70px"></span><span class="chip hot">Takes customers</span></div>
       </div></div>
-      <h3>Who do we lose to?</h3>
-      <p>Revenue lost per rival. The stage where each one wins.</p>
-      <span class="dec">Know the rival</span>
-    </article>
-
-    <article class="qt" data-motion style="--k:5">
-      <div class="stage soft3 qart"><div class="mk">
+          </div>
+        </li>
+        <li class="cf-card" id="q-6" data-i="5">
+          <button type="button" class="cf-slat" tabindex="-1" aria-label="Question 06: Can we trust our data?"><span class="cf-sn" aria-hidden="true">06</span><span class="cf-sl" aria-hidden="true">Can we trust our data?</span></button>
+          <div class="cf-body">
+            <div class="cf-txt"><span class="cf-n">Question 06</span><h3>Can we trust our data?</h3><p>A CRM health scorecard. The deals we could not assess because fields were empty.</p><span class="dec">Fund the cleanup</span></div>
+            <div class="stage soft3 qart" aria-hidden="true"><div class="mk">
         <div class="mk-h" style="margin-bottom:4px"><b>CRM health</b></div>
         <div class="chk">Lost reason<span class="dot"><svg aria-hidden="true" width="9" height="9" viewBox="0 0 10 10" fill="none" stroke="#6b3a00" stroke-width="2"><path d="M1.5 5.5 4 8l4.5-6"/></svg></span></div>
         <div class="chk">Notes<span class="dot"><svg aria-hidden="true" width="9" height="9" viewBox="0 0 10 10" fill="none" stroke="#6b3a00" stroke-width="2"><path d="M1.5 5.5 4 8l4.5-6"/></svg></span></div>
         <div class="chk">Competitor<span class="dot no"></span></div>
         <div class="chk">Stage<span class="dot no"></span></div>
       </div></div>
-      <h3>Can we trust our data?</h3>
-      <p>A CRM health scorecard. The deals we could not assess because fields were empty.</p>
-      <span class="dec">Fund the cleanup</span>
-    </article>
-
-    <article class="qt" data-motion style="--k:6">
-      <div class="stage soft1 qart"><div class="mk">
+          </div>
+        </li>
+        <li class="cf-card" id="q-7" data-i="6">
+          <button type="button" class="cf-slat" tabindex="-1" aria-label="Question 07: What runs across the whole base?"><span class="cf-sn" aria-hidden="true">07</span><span class="cf-sl" aria-hidden="true">What runs across the whole base?</span></button>
+          <div class="cf-body">
+            <div class="cf-txt"><span class="cf-n">Question 07</span><h3>What runs across the whole base?</h3><p>The same reason before and after the sale. Losses clustered around seasonal dips.</p><span class="dec">Choose where to focus</span></div>
+            <div class="stage soft1 qart" aria-hidden="true"><div class="mk">
         <div class="acct"><span class="av">BL</span><b>Bridgeport Logistics</b></div>
         <div class="tline"><span class="chip" style="left:24%">Deal</span><span class="pt" style="left:24%"></span><span class="chip hot" style="left:76%">Customer</span><span class="pt" style="left:76%"></span></div>
       </div></div>
-      <h3>What runs across the whole base?</h3>
-      <p>The same reason before and after the sale. Losses clustered around seasonal dips.</p>
-      <span class="dec">Choose where to focus</span>
-    </article>
+          </div>
+        </li>
+      </ol>
+      <div class="cf-ctl" hidden>
+        <button type="button" class="cf-arw" data-cf-prev aria-label="Previous question"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 3.5 5.5 9l5.5 5.5"/></svg></button>
+        <span class="cf-step" aria-hidden="true"><b data-cf-cur>1</b> / 7</span>
+        <button type="button" class="cf-arw" data-cf-next aria-label="Next question"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3.5 12.5 9 7 14.5"/></svg></button>
+        <span class="cf-live" aria-live="polite" aria-atomic="true"></span>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -551,31 +645,49 @@
 <section class="li-sec teams-sec" aria-labelledby="teams-title">
   <div class="wrap">
     <h2 id="teams-title" class="rv" data-motion>Decisions by team</h2>
-    <div class="teams">
-      <div class="tcards">
-        <article class="tcard g rv" data-motion id="team-product"><div><span class="pill">Product</span><h3>Which feature to build next.</h3></div>
-          <div class="mk"><div class="bars" style="margin:0"><div class="bar">Next<i style="--w:90%"></i></div><div class="bar mute">&nbsp;<i style="--w:56%"></i></div><div class="bar mute">&nbsp;<i style="--w:30%"></i></div></div></div></article>
-        <article class="tcard g rv" data-motion id="team-pricing"><div><span class="pill">Pricing</span><h3>Price problem, or value problem?</h3></div>
-          <div class="mk"><div class="mk-h"><b>Usage</b><span class="chip hot">Unused</span></div><div class="split"><i style="width:18%"></i><i style="width:82%"></i></div></div></article>
-        <article class="tcard g rv" data-motion id="team-sales"><div><span class="pill">Sales</span><h3>Which stage to redesign.</h3></div>
-          <div class="mk fun"><i style="width:100%"></i><div class="fun-row"><i class="on" style="width:70%"></i><span class="chip hot">Redesign</span></div><i style="width:46%"></i><i style="width:28%"></i></div></article>
-        <article class="tcard g rv" data-motion id="team-cs"><div><span class="pill">Customer success</span><h3>Which accounts to call now.</h3></div>
-          <div class="mk"><div class="acct"><span class="av">FF</span><b>Falcon Freight</b></div><div style="margin-top:12px"><span class="dec">Step in early</span></div></div></article>
-        <article class="tcard g rv" data-motion id="team-forecasting"><div><span class="pill">Forecasting</span><h3>How much pipeline is already dead.</h3></div>
-          <div class="mk"><div class="pipe" aria-hidden="true"><i style="height:90%"></i><i class="dead" style="height:70%"></i><i style="height:76%"></i><i class="dead" style="height:52%"></i><i class="dead" style="height:64%"></i><i style="height:40%"></i></div><span class="chip ink">Close or kill</span></div></article>
-        <article class="tcard g rv" data-motion id="team-board"><div><span class="pill">Board</span><h3>Why we missed, backed by evidence.</h3></div>
-          <div class="mk"><span class="lbl">Churn</span><div class="split"><i style="width:58%"></i><i style="width:42%"></i></div><div class="split-l"><span>Preventable</span><span>Structural</span></div></div></article>
+    <div class="vt" data-vtabs>
+      <div class="vt-rail" aria-label="Teams" hidden>
+        <button type="button" class="vt-tab" id="team-product-tab" aria-controls="team-product">Product</button>
+        <button type="button" class="vt-tab" id="team-pricing-tab" aria-controls="team-pricing">Pricing</button>
+        <button type="button" class="vt-tab" id="team-sales-tab" aria-controls="team-sales">Sales</button>
+        <button type="button" class="vt-tab" id="team-cs-tab" aria-controls="team-cs">Customer success</button>
+        <button type="button" class="vt-tab" id="team-forecasting-tab" aria-controls="team-forecasting">Forecasting</button>
+        <button type="button" class="vt-tab" id="team-board-tab" aria-controls="team-board">Board</button>
       </div>
-      <nav class="tidx gl" aria-label="Teams">
-        <a href="#team-product">Product</a><a href="#team-pricing">Pricing</a><a href="#team-sales">Sales</a><a href="#team-cs">Customer success</a><a href="#team-forecasting">Forecasting</a><a href="#team-board">Board</a>
-      </nav>
+      <div class="vt-panels">
+        <div class="vt-panel" id="team-product">
+          <div class="vt-txt"><span class="vt-k">Product</span><h3>Which feature to build next.</h3></div>
+          <div class="vt-vis"><div class="mk"><div class="bars" style="margin:0"><div class="bar">Next<i style="--w:90%"></i></div><div class="bar mute">&nbsp;<i style="--w:56%"></i></div><div class="bar mute">&nbsp;<i style="--w:30%"></i></div></div></div></div>
+        </div>
+        <div class="vt-panel" id="team-pricing">
+          <div class="vt-txt"><span class="vt-k">Pricing</span><h3>Price problem, or value problem?</h3></div>
+          <div class="vt-vis"><div class="mk"><div class="mk-h"><b>Usage</b><span class="chip hot">Unused</span></div><div class="split"><i style="width:18%"></i><i style="width:82%"></i></div></div></div>
+        </div>
+        <div class="vt-panel" id="team-sales">
+          <div class="vt-txt"><span class="vt-k">Sales</span><h3>Which stage to redesign.</h3></div>
+          <div class="vt-vis"><div class="mk fun"><i style="width:100%"></i><div class="fun-row"><i class="on" style="width:70%"></i><span class="chip hot">Redesign</span></div><i style="width:46%"></i><i style="width:28%"></i></div></div>
+        </div>
+        <div class="vt-panel" id="team-cs">
+          <div class="vt-txt"><span class="vt-k">Customer success</span><h3>Which accounts to call now.</h3></div>
+          <div class="vt-vis"><div class="mk"><div class="acct"><span class="av">FF</span><b>Falcon Freight</b></div><div style="margin-top:12px"><span class="dec">Step in early</span></div></div></div>
+        </div>
+        <div class="vt-panel" id="team-forecasting">
+          <div class="vt-txt"><span class="vt-k">Forecasting</span><h3>How much pipeline is already dead.</h3></div>
+          <div class="vt-vis"><div class="mk"><div class="pipe" aria-hidden="true"><i style="height:90%"></i><i class="dead" style="height:70%"></i><i style="height:76%"></i><i class="dead" style="height:52%"></i><i class="dead" style="height:64%"></i><i style="height:40%"></i></div><span class="chip ink">Close or kill</span></div></div>
+        </div>
+        <div class="vt-panel" id="team-board">
+          <div class="vt-txt"><span class="vt-k">Board</span><h3>Why we missed, backed by evidence.</h3></div>
+          <div class="vt-vis"><div class="mk"><span class="lbl">Churn</span><div class="split"><i style="width:58%"></i><i style="width:42%"></i></div><div class="split-l"><span>Preventable</span><span>Structural</span></div></div></div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
 <section class="li-sec" style="padding-top:0" aria-labelledby="then-title">
   <div class="wrap">
-    <div class="stage warm3 then">
+    <div class="then">
+      <div class="then-top">
       <div class="mk lead-card">
         <div class="lead-row"><span class="av">HR</span><span class="who"><b>Harbour Retail</b><span>Champion left</span></span><span class="dec">Winnable</span></div>
         <div class="lead-f">Why now<span class="sk" style="width:86%"></span></div>
@@ -588,8 +700,21 @@
         <p class="li-lede">Once you know why, we rank the accounts worth reopening. Same audit.</p>
         <a class="btn btn-dark" href="/how-it-works">See how it works</a>
       </div>
+      </div>
+      <nav class="lx" aria-labelledby="lx-title">
+        <h3 class="lx-h" id="lx-title">Read more</h3>
+        <ul class="lx-list">
+          <li><a class="lx-a" href="/how-it-works" data-pv-desc="Five stages, from your CRM to a ranked call list of the lost customers and deals worth winning back."><span>How it works</span><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10 10 4M5 4h5v5"/></svg></a></li>
+          <li><a class="lx-a" href="/pricing" data-pv-desc="One Win-back audit covers your churned customers and your closed-lost deals. US$599 early access pricing, one-off, excl. VAT."><span>Pricing</span><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10 10 4M5 4h5v5"/></svg></a></li>
+          <li><a class="lx-a" href="/faq" data-pv-desc="Answers to the questions B2B teams ask about Intellible: what it covers, how it works, what you get back, what it costs and how it starts."><span>FAQ</span><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10 10 4M5 4h5v5"/></svg></a></li>
+          <li><a class="lx-a" href="/win-back-intelligence" data-pv-desc="Win-back intelligence finds which lost B2B customers and closed-lost deals are worth going back to, why they said no, what has changed and how to open the call."><span>What is win-back intelligence?</span><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10 10 4M5 4h5v5"/></svg></a></li>
+          <li><a class="lx-a" href="/how-to-win-back-lost-b2b-customers" data-pv-desc="Sort who you can contact, find the real reason they left, look for what has changed and prepare the call."><span>How to win back lost B2B customers</span><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10 10 4M5 4h5v5"/></svg></a></li>
+          <li><a class="lx-a" href="/why-lost-b2b-customers-come-back" data-pv-desc="Most B2B accounts leave for a reason that does not last. The person who pushed to drop you leaves, the feature ships, the budget resets."><span>Why do lost B2B customers come back?</span><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10 10 4M5 4h5v5"/></svg></a></li>
+        </ul>
+      </nav>
     </div>
   </div>
+  <div class="lp" aria-hidden="true"><div class="lp-bar"><i></i><i></i><i></i><span class="lp-url"></span></div><div class="lp-body"><b class="lp-t"></b><p class="lp-d"></p></div></div>
 </section>
 <style>
 .close{background:var(--bg2);justify-content:space-between;padding-bottom:40px}
@@ -597,6 +722,11 @@
 .close-box .disp{font-size:clamp(22px,2.4vw,30px);line-height:1.2}
 .close-box p{margin:0;max-width:520px;font-size:15px;line-height:1.5;color:var(--olive)}
 .close .foot{position:relative;z-index:1}
+/* flat warm CTA surface (replaces the frosted glass box on this page) */
+.close-box{background:#fff;border:1px solid var(--line);box-shadow:0 1px 2px rgba(49,44,33,.05)}
+.close-box .disp{color:var(--ink)}
+.btn-line{background:#fff;color:var(--ink);border:1px solid rgba(49,44,33,.3);transition:transform .2s ease,border-color .2s}
+.btn-line:hover{border-color:var(--ink)}
 </style>
 <section class="screen close short" aria-labelledby="close-title">
   <div class="waves" aria-hidden="true">
@@ -612,10 +742,10 @@
       </g>
     </svg>
   </div>
-  <div class="close-box g">
+  <div class="close-box">
     <div class="disp" id="close-title">See which lost customers and deals are worth calling</div>
     <p>One Win-back audit covers your churned customers and your closed-lost deals. US$599 early access pricing, one-off, excl. VAT.</p>
-    <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center"><a class="btn btn-dark" href="https://calendly.com/vikrant-intellible/30min">Book a call</a><a class="btn gl" href="/pricing">See pricing</a></div>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center"><a class="btn btn-dark" href="https://calendly.com/vikrant-intellible/30min">Book a call</a><a class="btn btn-line" href="/pricing">See pricing</a></div>
   </div>
   <footer class="wrap foot">
     <div><div class="mark" style="font-size:15px">INTELLIBLE</div><div style="margin-top:10px;color:var(--muted)">Win-back research for churned customers and closed-lost deals</div></div>
