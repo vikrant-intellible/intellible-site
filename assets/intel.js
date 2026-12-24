@@ -1,4 +1,4 @@
-// /loss-intelligence: findings timeline, the seven-questions cover-flow, the team tabs and link previews. The CRM-vs-notes comparison is a static table and needs no JS. Content is complete without this file.
+// /loss-intelligence: findings timeline, the seven-questions cover-flow, the four team tabs and link previews. The CRM-vs-notes comparison is a static table and needs no JS. Content is complete without this file.
 {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -201,28 +201,35 @@
     else addEventListener('resize', () => { first = true; show(cur); });
   }
 
-  // Decisions by team: settings-style tabs. Manual switching only (no auto-advance).
-  // Without JS the six panels stack; old #team-* anchors land on the matching panel.
+  // Teams: settings-style tabs (Sales, Customer success, Product, Leadership). Without JS the four
+  // panels stack; #team-* anchors land on the matching panel. With JS the tabs auto-advance every
+  // 4.8s while in view, pausing on hover, keyboard focus and for a while after a manual pick.
+  // No auto-advance with reduced motion.
   const vt = document.querySelector('[data-vtabs]');
   if (vt) {
     const rail = vt.querySelector('.vt-rail');
     const tabs = [...vt.querySelectorAll('.vt-tab')];
     const panels = tabs.map(t => document.getElementById(t.getAttribute('aria-controls')));
     const mq = matchMedia('(max-width: 720px)');
-    let cur = 0;
+    const DUR = 4800, RESUME = 12000;
+    let cur = 0, t = 0, last = 0, inView = false, hover = false, focusIn = false, manualAt = 0;
     rail.setAttribute('role', 'tablist');
     const orient = () => rail.setAttribute('aria-orientation', mq.matches ? 'horizontal' : 'vertical');
     orient();
     mq.addEventListener ? mq.addEventListener('change', orient) : mq.addListener(orient);
     tabs.forEach((t, i) => { t.setAttribute('role', 'tab'); panels[i].setAttribute('role', 'tabpanel'); panels[i].setAttribute('aria-labelledby', t.id); panels[i].tabIndex = 0; });
+    const fill = f => tabs.forEach((b, k) => { if (k === cur) b.style.setProperty('--f', f); else b.style.removeProperty('--f'); });
     const show = (i, focus) => {
       cur = (i + tabs.length) % tabs.length;
+      t = 0;
       tabs.forEach((t, k) => { const on = k === cur; t.setAttribute('aria-selected', String(on)); t.tabIndex = on ? 0 : -1; });
       panels.forEach((p, k) => { p.classList.toggle('on', k === cur); p.toggleAttribute('inert', k !== cur); });
+      fill(1);
       if (focus) tabs[cur].focus();
     };
+    const manual = () => { manualAt = performance.now(); };
     tabs.forEach((t, i) => {
-      t.addEventListener('click', () => show(i));
+      t.addEventListener('click', () => { manual(); show(i); });
       t.addEventListener('keydown', e => {
         const v = !mq.matches;
         const map = v ? { ArrowDown: cur + 1, ArrowUp: cur - 1 } : { ArrowRight: cur + 1, ArrowLeft: cur - 1 };
@@ -230,14 +237,39 @@
         const k = map[e.key];
         if (k === undefined) return;
         e.preventDefault();
+        manual();
         show(k, true);
       });
     });
-    const fromHash = () => { const i = panels.findIndex(p => '#' + p.id === location.hash); if (i > -1) show(i); return i > -1; };
+    const fromHash = () => { const i = panels.findIndex(p => '#' + p.id === location.hash); if (i > -1) { manual(); show(i); } return i > -1; };
     rail.hidden = false;
     vt.classList.add('is-live');
     if (!fromHash()) show(0);
     addEventListener('hashchange', fromHash);
+
+    if (reduce) vt.dataset.auto = 'off';
+    else {
+      vt.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') hover = true; });
+      vt.addEventListener('pointerleave', () => { hover = false; });
+      vt.addEventListener('focusin', () => { focusIn = true; });
+      vt.addEventListener('focusout', e => { if (!vt.contains(e.relatedTarget)) focusIn = false; });
+      if ('IntersectionObserver' in window) {
+        new IntersectionObserver(([e]) => { inView = e.isIntersecting; }, { threshold: .4 }).observe(vt);
+      } else inView = true;
+      const tick = now => {
+        const dt = last ? Math.min(now - last, 100) : 0;
+        last = now;
+        const paused = !inView || hover || focusIn || document.hidden || (manualAt && now - manualAt < RESUME);
+        vt.dataset.auto = paused ? 'paused' : 'running';
+        if (!paused) {
+          t += dt;
+          if (t >= DUR) show(cur + 1);
+          else fill((t / DUR).toFixed(3));
+        }
+        requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    }
   }
 
   // Link index: a preview card docked in the left column under "Read more" shows the hovered or

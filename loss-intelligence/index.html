@@ -31,8 +31,8 @@
    "@type": "WebPage",
    "@id": "https://www.intellible.io/loss-intelligence#page",
    "url": "https://www.intellible.io/loss-intelligence",
-   "name": "The real reasons you lose deals and customers · Intellible",
-   "description": "We read every closed-lost deal and churned account, including the notes nobody opens, and turn them into short reports. Each one ends in a decision for sales, CS, product or the board.",
+   "name": "Loss & Churn Intelligence in Slack · Intellible",
+   "description": "Ask why you lose deals and customers in Slack, and get the real reason, the proof and one change your team can try.",
    "inLanguage": "en-GB",
    "isPartOf": {
     "@id": "https://www.intellible.io/#site"
@@ -55,7 +55,7 @@
     "width": 1200,
     "height": 630
    },
-   "dateModified": "2026-12-17"
+   "dateModified": "2026-12-24"
   },
   {
    "@type": "BreadcrumbList",
@@ -448,6 +448,59 @@
 .says-sec{padding-top:clamp(32px,4vw,56px)}
 .inc-sec{padding-top:clamp(24px,3vw,40px)}
 
+/* round 5: guardrails, 4-team tabs, setup, Winnable List handoff (coverflow rules above are untouched) */
+.inc-sec{padding-bottom:clamp(24px,3vw,40px)}
+.gr-sec{padding-top:clamp(24px,3vw,40px);padding-bottom:clamp(24px,3vw,40px)}
+.gr{display:grid;gap:clamp(28px,3.5vw,44px)}
+.gr-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.gr-txt h2{font-size:clamp(28px,3.4vw,42px);max-width:540px}
+.gr-ex{margin:0;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.gr-msg{display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;padding:18px clamp(16px,2vw,24px) 20px}
+.gr-av{display:grid;place-items:center;width:36px;height:36px;border-radius:9px;background:var(--ink);color:var(--sun);font:600 17px/1 Archivo,sans-serif}
+.gr-nm{display:block;font-size:15px;font-weight:600;color:var(--ink)}
+.gr-msg p{margin:4px 0 0;font-size:16px;line-height:1.5;color:var(--olive)}
+.gr-rep{padding-top:clamp(28px,3.5vw,44px);border-top:1px solid var(--line)}
+.gr-vid .slot{aspect-ratio:16/9}
+.teams-sec{padding-top:clamp(24px,3vw,40px);padding-bottom:clamp(24px,3vw,40px)}
+.teams-sec h2{font-size:clamp(28px,3.4vw,42px)}
+.teams-sec .vt{margin-top:clamp(20px,2.4vw,28px)}
+.vt-txt h3{margin-top:0}
+.vt-tab::before{background:linear-gradient(var(--line),var(--line))}
+.vt-tab[aria-selected="true"]::before{background:linear-gradient(var(--ember) calc(var(--f,1)*100%),rgba(227,70,8,.25) 0)}
+.setup-sec{padding-top:clamp(24px,3vw,40px);padding-bottom:clamp(24px,3vw,40px)}
+.su{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.su-txt h2{font-size:clamp(28px,3.4vw,42px);max-width:540px}
+.arr-link{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:14px;font-size:15px;font-weight:500;color:var(--ink);text-decoration:underline;text-decoration-color:rgba(227,70,8,.5);text-underline-offset:4px}
+.arr-link:hover{text-decoration-color:var(--ember)}
+.arr-link:focus-visible{outline:2px solid var(--ember);outline-offset:3px;border-radius:4px}
+.su-card{margin:0;background:#fff;border:1px solid var(--line);border-radius:16px;padding:6px clamp(16px,2vw,24px)}
+.su-r{display:grid;grid-template-columns:150px minmax(0,1fr);gap:8px 16px;align-items:center;padding:14px 0}
+.su-r+.su-r{border-top:1px solid var(--line)}
+.su-r dt{font-size:13px;font-weight:600;color:var(--muted)}
+.su-r dd{margin:0;display:flex;flex-wrap:wrap;gap:6px}
+.then-sec{padding-top:clamp(16px,2vw,24px);padding-bottom:clamp(40px,4.5vw,64px)}
+.then-top h2{font-size:clamp(28px,3.4vw,42px)}
+.then .li-lede{color:var(--olive)}
+.wl-offer{margin:14px 0 0;max-width:520px;font-size:15px;line-height:1.5;font-weight:500;color:var(--ink)}
+.wl-ctas{margin-top:22px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px}
+.then .wl-ctas .btn{margin-top:0}
+.wl-ctas .arr-link{margin-top:0}
+.wl-mini{width:100%;max-width:520px;justify-self:center;border-radius:18px;background:#fff;border:1px solid var(--line);box-shadow:0 1px 2px rgba(49,44,33,.05);overflow:hidden}
+.wl-mini .xl-bar{display:flex;align-items:flex-end;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;padding:10px 14px 0;background:#f7f4ec;border-bottom:1px solid var(--line)}
+.wl-mini .xl-tab{display:inline-flex;padding:8px 14px 9px;margin-bottom:-1px;border-radius:10px 10px 0 0;background:#fff;border:1px solid var(--line);border-bottom-color:#fff;font-size:14px;font-weight:600;color:var(--ink)}
+.wl-mini .xl-lab{padding:0 2px 9px;font-size:13px;font-weight:500;color:var(--olive)}
+.wl-rows{list-style:none;margin:0;padding:0}
+.wl-rows li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:10px;padding:14px 16px}
+.wl-rows li+li{border-top:1px solid var(--line)}
+.wl-n{display:grid;place-items:center;height:22px;border-radius:6px;background:#faf8f2;border:1px solid var(--line);font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.wl-acc{margin:0;font-size:14px;line-height:1.45;color:var(--olive)}
+.wl-acc b{color:var(--ink);font-weight:600}
+.wl-f{margin:8px 0 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 16px}
+.wl-f dt{font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.wl-f dd{margin:2px 0 0;font-size:13px;line-height:1.45;color:var(--ink)}
+@media (max-width:900px){.gr-row,.su{grid-template-columns:minmax(0,1fr)}.gr-row{gap:20px}.su{gap:20px}}
+@media (max-width:640px){.su-r{grid-template-columns:minmax(0,1fr);gap:8px}.wl-f{grid-template-columns:minmax(0,1fr)}.wl-ctas{flex-direction:column;align-items:flex-start}.gr-msg p{font-size:15px}}
+
 @media (max-width:900px){
   .inc{grid-template-columns:minmax(0,1fr)}
   .inc-slot{min-height:0;aspect-ratio:4/3}
@@ -666,89 +719,91 @@
   </div>
 </section>
 
+<section class="li-sec gr-sec" aria-labelledby="ev-title">
+  <div class="wrap gr">
+    <div class="gr-row">
+      <div class="gr-txt">
+        <h2 id="ev-title">It tells you when there isn't enough evidence</h2>
+        <p class="li-lede">If there are fewer than 10 deals, Intellible shows you the deals and suggests a longer period instead of claiming a pattern. When it can't answer a question, it says so and suggests one it can.</p>
+      </div>
+      <figure class="gr-ex">
+        <figcaption class="ct-tag">Sample B2B company</figcaption>
+        <div class="gr-msg">
+          <span class="gr-av" aria-hidden="true">i</span>
+          <div><b class="gr-nm">Intellible</b><p>There are only 6 deals here, which is too few to call a pattern, so try looking at the last 12 months.</p></div>
+        </div>
+      </figure>
+    </div>
+    <div class="gr-row gr-rep">
+      <div class="gr-txt">
+        <h2 id="rep-title">Reps can learn from their own lost deals in private</h2>
+        <p class="li-lede">When a rep asks "Why am I losing deals?", the answer goes to their direct messages even if they asked in a channel. Intellible never ranks reps or puts them on a leaderboard.</p>
+      </div>
+      <figure class="hero-vid gr-vid" id="snippet-3">
+        <div class="slot"><p>Sample B2B company · Video placeholder</p></div>
+      </figure>
+    </div>
+  </div>
+</section>
+
 <section class="li-sec teams-sec" aria-labelledby="teams-title">
   <div class="wrap">
-    <h2 id="teams-title" class="rv" data-motion>Decisions by team</h2>
+    <h2 id="teams-title" class="rv" data-motion>Give every team a clear reason to act on</h2>
     <div class="vt" data-vtabs>
       <div class="vt-rail" aria-label="Teams" hidden>
-        <button type="button" class="vt-tab" id="team-product-tab" aria-controls="team-product">Product</button>
-        <button type="button" class="vt-tab" id="team-pricing-tab" aria-controls="team-pricing">Pricing</button>
         <button type="button" class="vt-tab" id="team-sales-tab" aria-controls="team-sales">Sales</button>
         <button type="button" class="vt-tab" id="team-cs-tab" aria-controls="team-cs">Customer success</button>
-        <button type="button" class="vt-tab" id="team-forecasting-tab" aria-controls="team-forecasting">Forecasting</button>
-        <button type="button" class="vt-tab" id="team-board-tab" aria-controls="team-board">Board</button>
+        <button type="button" class="vt-tab" id="team-product-tab" aria-controls="team-product">Product</button>
+        <button type="button" class="vt-tab" id="team-leadership-tab" aria-controls="team-leadership">Leadership</button>
       </div>
       <div class="vt-panels">
+        <div class="vt-panel" id="team-sales">
+          <div class="vt-txt"><h3>Sales</h3><p class="vt-p">See where deals stop moving and what to change in your sales process.</p></div>
+          <div class="vt-vis"><span class="ro-l">Sample B2B company</span>
+            <b class="ro-h">Where late-stage deals go</b>
+            <div class="rks">
+              <div class="rk"><span>Lost to Rival A on rollout speed</span><b>5 deals</b><i style="--w:100%"></i></div>
+              <div class="rk"><span>Stalled after security review</span><b>4 deals</b><i style="--w:80%"></i></div>
+            </div>
+            <p class="ro-t">Try this: lead with the rollout plan and security pack.</p>
+          </div>
+        </div>
+        <div class="vt-panel" id="team-cs">
+          <div class="vt-txt"><h3>Customer success</h3><p class="vt-p">See why customers left and who is paying but no longer using the product.</p></div>
+          <div class="vt-vis"><span class="ro-l">Sample B2B company</span>
+            <b class="ro-h">Why customers left, last 12 months</b>
+            <div class="rks">
+              <div class="rk"><span>Price went up at renewal</span><b>6 customers</b><i style="--w:100%"></i></div>
+              <div class="rk"><span>Main contact left</span><b>4 customers</b><i style="--w:67%"></i></div>
+              <div class="rk"><span>Needed reporting across branches</span><b>3 customers</b><i style="--w:50%"></i></div>
+            </div>
+            <p class="ro-t">4 accounts are still paying but no longer using the product.</p>
+          </div>
+        </div>
         <div class="vt-panel" id="team-product">
-          <div class="vt-txt"><span class="vt-k">Product</span><h3>Which feature to build next.</h3><p class="vt-p">See which missing features cost you the most lost deals and churned accounts, in the buyer’s own words, so the roadmap follows lost revenue.</p></div>
-          <div class="vt-vis"><span class="ro-l">Sample readout</span>
+          <div class="vt-txt"><h3>Product</h3><p class="vt-p">See which missing features cost you deals and customers.</p></div>
+          <div class="vt-vis"><span class="ro-l">Sample B2B company</span>
             <b class="ro-h">Top missing features by lost deals</b>
             <div class="rks">
               <div class="rk"><span>Native ERP sync</span><b>6 lost deals</b><i style="--w:100%"></i></div>
               <div class="rk"><span>Role-based permissions</span><b>4 lost deals</b><i style="--w:67%"></i></div>
               <div class="rk"><span>Audit log export</span><b>3 lost deals</b><i style="--w:50%"></i></div>
             </div>
-            <p class="ro-q">“We loved the workflow, but without ERP sync ops couldn’t sign off.”</p>
+            <p class="ro-t">$212,000 in lost deal value across these three features.</p>
           </div>
         </div>
-        <div class="vt-panel" id="team-pricing">
-          <div class="vt-txt"><span class="vt-k">Pricing</span><h3>Price problem, or value problem?</h3><p class="vt-p">Separate the deals truly lost on price from the ones logged as “Price” that were really a missing capability or a departed champion.</p></div>
-          <div class="vt-vis"><span class="ro-l">Sample readout</span>
-            <b class="ro-h">Logged as “Price” in CRM: 18 deals</b>
-            <div class="seg"><i style="width:27.8%;--c:#ff9d00"></i><i style="width:50%;--c:#e34608"></i><i style="width:22.2%;--c:#ffd28a"></i></div>
-            <div class="lg">
-              <div class="lg-r"><i style="--c:#ff9d00"></i><span>Actual price gap</span><b>5</b></div>
-              <div class="lg-r"><i style="--c:#e34608"></i><span>Missing capability</span><b>9</b></div>
-              <div class="lg-r"><i style="--c:#ffd28a"></i><span>Champion left</span><b>4</b></div>
-            </div>
-            <p class="ro-t">13 of 18 were not really about price.</p>
-          </div>
-        </div>
-        <div class="vt-panel" id="team-sales">
-          <div class="vt-txt"><span class="vt-k">Sales</span><h3>Which stage to redesign.</h3><p class="vt-p">See where late-stage deals stall or go to a rival, and which objections your team keeps meeting, so you fix the stage and the talk track.</p></div>
-          <div class="vt-vis"><span class="ro-l">Sample readout</span>
-            <b class="ro-h">Where late-stage deals go</b>
-            <div class="rks">
-              <div class="rk"><span>Lost to Rival A on rollout speed</span><b>5 deals</b><i style="--w:100%"></i></div>
-              <div class="rk"><span>Stalled after security review</span><b>4 deals</b><i style="--w:80%"></i></div>
-            </div>
-            <p class="ro-t">Talk track: lead with the rollout plan and security pack.</p>
-          </div>
-        </div>
-        <div class="vt-panel" id="team-cs">
-          <div class="vt-txt"><span class="vt-k">Customer success</span><h3>Which accounts to call now.</h3><p class="vt-p">Spot live payers whose usage has gone flat or whose champion has left, before the renewal, and know who to call first.</p></div>
-          <div class="vt-vis"><span class="ro-l">Sample readout</span>
-            <b class="ro-h">Accounts to call first</b>
-            <div class="ac">
-              <div class="ac-r"><span class="av">NC</span><span class="ac-w"><b>Northfield Clinics</b><span>Usage flat 42 days · renewal in 60 days</span></span><span class="dec">Call now</span></div>
-              <div class="ac-r"><span class="av">HR</span><span class="ac-w"><b>Harbour Retail</b><span>Champion left · new VP Ops joined</span></span><span class="dec dec-s">This week</span></div>
-            </div>
-            <p class="ro-t">Both still paying; reach out before renewal talks start.</p>
-          </div>
-        </div>
-        <div class="vt-panel" id="team-forecasting">
-          <div class="vt-txt"><span class="vt-k">Forecasting</span><h3>How much pipeline is already dead.</h3><p class="vt-p">See which open deals have sat in a stage far past the point where deals usually die, so the forecast counts only what is still alive.</p></div>
-          <div class="vt-vis"><span class="ro-l">Sample readout</span>
-            <b class="ro-h">Pipeline past the stall point</b>
-            <div class="st">
-              <div class="st-r"><b>74%</b><span>of deals in Proposal stage for more than 28 days end close-lost</span></div>
-              <div class="st-r"><b>3</b><span>open deals are past that stall threshold right now</span></div>
-            </div>
-            <p class="ro-t">Close or kill: review those 3 before the forecast call.</p>
-          </div>
-        </div>
-        <div class="vt-panel" id="team-board">
-          <div class="vt-txt"><span class="vt-k">Board</span><h3>Why we missed, backed by evidence.</h3><p class="vt-p">A quarterly breakdown of losses by verified root cause, with the win-back pipeline attached, so the miss is explained with evidence.</p></div>
-          <div class="vt-vis"><span class="ro-l">Sample readout</span>
-            <b class="ro-h">Losses by verified root cause, last quarter</b>
+        <div class="vt-panel" id="team-leadership">
+          <div class="vt-txt"><h3>Leadership</h3><p class="vt-p">See the main reasons behind lost revenue, with evidence you can check.</p></div>
+          <div class="vt-vis"><span class="ro-l">Sample B2B company</span>
+            <b class="ro-h">Lost revenue by main reason, last quarter</b>
             <div class="seg"><i style="width:38%;--c:#e34608"></i><i style="width:27%;--c:#ff9d00"></i><i style="width:19%;--c:#ffd28a"></i><i style="width:16%;--c:#cdc6b2"></i></div>
             <div class="lg lg2">
-              <div class="lg-r"><i style="--c:#e34608"></i><span>Product gaps</span><b>38%</b></div>
-              <div class="lg-r"><i style="--c:#ff9d00"></i><span>Champion turnover</span><b>27%</b></div>
-              <div class="lg-r"><i style="--c:#ffd28a"></i><span>True price</span><b>19%</b></div>
-              <div class="lg-r"><i style="--c:#cdc6b2"></i><span>Timing / other</span><b>16%</b></div>
+              <div class="lg-r"><i style="--c:#e34608"></i><span>Missing features</span><b>38%</b></div>
+              <div class="lg-r"><i style="--c:#ff9d00"></i><span>Main contact left</span><b>27%</b></div>
+              <div class="lg-r"><i style="--c:#ffd28a"></i><span>Price</span><b>19%</b></div>
+              <div class="lg-r"><i style="--c:#cdc6b2"></i><span>Timing or other</span><b>16%</b></div>
             </div>
-            <p class="ro-t">Win-back pipeline: 7 accounts worth reopening.</p>
+            <p class="ro-t">Show the deals to check the evidence behind each reason.</p>
           </div>
         </div>
       </div>
@@ -756,22 +811,39 @@
   </div>
 </section>
 
-<section class="li-sec" style="padding-top:0" aria-labelledby="then-title">
+<section class="li-sec setup-sec" aria-labelledby="setup-title">
+  <div class="wrap su">
+    <div class="su-txt">
+      <h2 id="setup-title">Connect HubSpot or upload a file to get started</h2>
+      <p class="li-lede">HubSpot connects in one click with read-only access, and you can send a CSV or Excel export if you use another CRM. You can also add monthly usage totals from BigQuery, Snowflake, PostHog or Mixpanel (paid plans).</p>
+      <a class="arr-link" href="/how-it-works">See how setup works <span aria-hidden="true">→</span></a>
+    </div>
+    <dl class="su-card">
+      <div class="su-r"><dt>CRM</dt><dd><span class="chip">HubSpot</span></dd></div>
+      <div class="su-r"><dt>File upload</dt><dd><span class="chip">CSV</span><span class="chip">Excel</span></dd></div>
+      <div class="su-r"><dt>Product usage (optional)</dt><dd><span class="chip">BigQuery</span><span class="chip">Snowflake</span><span class="chip">PostHog</span><span class="chip">Mixpanel (paid plans)</span></dd></div>
+      <div class="su-r"><dt>Where you ask</dt><dd><span class="chip">Slack</span></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="li-sec then-sec" aria-labelledby="wl-title">
   <div class="wrap">
     <div class="then">
       <div class="then-top">
-      <div class="mk lead-card">
-        <div class="lead-row"><span class="av">HR</span><span class="who"><b>Harbour Retail</b><span>Champion left</span></span><span class="dec">Winnable</span></div>
-        <span class="ro-l lead-sr">Sample readout</span>
-        <div class="lead-f"><span class="lead-k">Why now</span><span class="lead-v">New VP Ops joined 6 weeks ago; current contract renews next quarter.</span></div>
-        <div class="lead-f"><span class="lead-k">Who to contact</span><span class="lead-v">Incoming VP Operations + former technical evaluator.</span></div>
-        <div class="lead-f"><span class="lead-k">Opening line</span><span class="lead-v">“When we spoke in March, the ERP integration was the blocker — it’s live now.”</span></div>
-        <div class="lead-f"><span class="lead-k">Objections</span><span class="lead-v">Switching effort and rollout time; lead with the 2-week onboarding plan.</span></div>
+      <div class="wl-mini" role="group" aria-label="Sample B2B company: Winnable List preview">
+        <div class="xl-bar"><span class="xl-tab">Winnable List</span><span class="xl-lab">Sample B2B company</span></div>
+        <ol class="wl-rows">
+          <li><span class="wl-n" aria-hidden="true">1</span><div><p class="wl-acc"><b>Bridgeport Logistics</b>, a lost deal worth $26,000 a year</p><dl class="wl-f"><div><dt>Why you lost it</dt><dd>They chose a cheaper rival.</dd></div><div><dt>What changed</dt><dd>The rival has raised its prices since then.</dd></div></dl></div></li>
+          <li><span class="wl-n" aria-hidden="true">2</span><div><p class="wl-acc"><b>Falcon Freight</b>, a past customer worth $48,000 a year</p><dl class="wl-f"><div><dt>Why you lost it</dt><dd>The price went up at renewal.</dd></div><div><dt>What changed</dt><dd>You now have a plan that fits their size.</dd></div></dl></div></li>
+          <li><span class="wl-n" aria-hidden="true">3</span><div><p class="wl-acc"><b>Northfield Clinics</b>, a past customer worth $62,000 a year</p><dl class="wl-f"><div><dt>Why you lost it</dt><dd>They needed reporting across all their branches.</dd></div><div><dt>What changed</dt><dd>You have since built that feature.</dd></div></dl></div></li>
+        </ol>
       </div>
       <div class="rv" data-motion>
-        <h2 id="then-title">Then, who is worth calling back</h2>
-        <p class="li-lede">Once you know why, we rank the accounts worth reopening. Same audit.</p>
-        <a class="btn btn-dark" href="/how-it-works">See how it works</a>
+        <h2 id="wl-title">Once you know why you lost, see who to win back</h2>
+        <p class="li-lede">Slack explains why deals and customers were lost, while your Winnable List ranks the ones worth reaching back out to, with what changed and how to open the conversation.</p>
+        <p class="wl-offer">Both are included for 30 days in the $599 early bird offer, which is a 1-month paid pilot.</p>
+        <div class="wl-ctas"><a class="btn btn-dark" href="https://calendly.com/vikrant-intellible/30min">Book a call</a><a class="arr-link" href="/#winnable-list">See an example <span aria-hidden="true">→</span></a></div>
       </div>
       </div>
       <nav class="lx" aria-labelledby="lx-title">
@@ -780,9 +852,9 @@
           <div class="lp" aria-hidden="true"><div class="lp-bar"><i></i><i></i><i></i><span class="lp-url"></span></div><div class="lp-body"><b class="lp-t"></b><p class="lp-d"></p></div></div>
         </div>
         <ul class="lx-list">
-          <li><a class="lx-a" href="/how-it-works" data-pv-desc="Five stages, from your CRM to a ranked call list of the lost customers and deals worth winning back."><span>How it works</span><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10 10 4M5 4h5v5"/></svg></a></li>
-          <li><a class="lx-a" href="/pricing" data-pv-desc="One Win-back audit covers your churned customers and your closed-lost deals. US$599 early access pricing, one-off, excl. VAT."><span>Pricing</span><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10 10 4M5 4h5v5"/></svg></a></li>
-          <li><a class="lx-a" href="/faq" data-pv-desc="Answers to the questions B2B teams ask about Intellible: what it covers, how it works, what you get back, what it costs and how it starts."><span>FAQ</span><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10 10 4M5 4h5v5"/></svg></a></li>
+          <li><a class="lx-a" href="/how-it-works" data-pv-desc="Five steps, from your CRM to answers in Slack and a ranked Winnable List of the lost deals and past customers worth going back to."><span>How it works</span><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10 10 4M5 4h5v5"/></svg></a></li>
+          <li><a class="lx-a" href="/pricing" data-pv-desc="The $599 early bird offer is a 1-month paid pilot with everything included for 30 days, paid once and excluding VAT."><span>Pricing</span><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10 10 4M5 4h5v5"/></svg></a></li>
+          <li><a class="lx-a" href="/faq" data-pv-desc="Clear answers about what Intellible does, what it costs, which tools it works with and how it uses your data."><span>FAQ</span><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10 10 4M5 4h5v5"/></svg></a></li>
           <li><a class="lx-a" href="/win-back-intelligence" data-pv-desc="Win-back intelligence finds which lost B2B customers and closed-lost deals are worth going back to, why they said no, what has changed and how to open the call."><span>What is win-back intelligence?</span><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10 10 4M5 4h5v5"/></svg></a></li>
           <li><a class="lx-a" href="/how-to-win-back-lost-b2b-customers" data-pv-desc="Sort who you can contact, find the real reason they left, look for what has changed and prepare the call."><span>How to win back lost B2B customers</span><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10 10 4M5 4h5v5"/></svg></a></li>
           <li><a class="lx-a" href="/why-lost-b2b-customers-come-back" data-pv-desc="Most B2B accounts leave for a reason that does not last. The person who pushed to drop you leaves, the feature ships, the budget resets."><span>Why do lost B2B customers come back?</span><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10 10 4M5 4h5v5"/></svg></a></li>
@@ -818,12 +890,12 @@
     </svg>
   </div>
   <div class="close-box">
-    <div class="disp" id="close-title">See which lost customers and deals are worth calling</div>
-    <p>One Win-back audit covers your churned customers and your closed-lost deals. US$599 early access pricing, one-off, excl. VAT.</p>
+    <h2 class="disp" id="close-title">Find out why you lose and who you can win back</h2>
+    <p>Book a call to see Intellible answer questions for a sample B2B company and talk through what you'd like to learn from your own data.</p>
     <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center"><a class="btn btn-dark" href="https://calendly.com/vikrant-intellible/30min">Book a call</a><a class="btn btn-line" href="/pricing">See pricing</a></div>
   </div>
   <footer class="wrap foot">
-    <div><div class="mark" style="font-size:15px">INTELLIBLE</div><div style="margin-top:10px;color:var(--muted)">Win-back research for churned customers and closed-lost deals</div></div>
+    <div><div class="mark" style="font-size:15px">INTELLIBLE</div><div style="margin-top:10px;max-width:420px;color:var(--muted)">Intellible shows B2B companies why they lose deals and customers, and which ones are worth winning back.</div></div>
     <nav aria-label="Footer"><a href="/how-it-works">How it works</a><a href="/loss-intelligence">Loss intelligence</a><a href="/pricing">Pricing</a><a href="/faq">FAQ</a><a href="/about">About</a><a href="/glossary">Glossary</a><a href="/win-back-intelligence">Guides</a><a href="https://www.linkedin.com/company/intellible/">LinkedIn</a><a href="https://calendly.com/vikrant-intellible/30min">Book a call</a><a href="/privacy">Privacy</a><a href="/llms.txt">AI view</a><button type="button" class="ck-set" data-cookie-settings>Cookie settings</button><span class="meta">vikrant@intellible.io · © 2026 Intellible, Dubai</span></nav>
   </footer>
 </section>
