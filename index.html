@@ -569,7 +569,8 @@ body:has(.askbar.is-hidden) .ck{bottom:16px}
 .ww-c img,.ww-c svg{height:20px;width:auto;max-width:56px;flex:none}
 .ww-c.ww-wm{padding:6px 16px}.ww-c.ww-wm img{height:24px;max-width:84px}
 .ww-c.soon{background:transparent;border-style:dashed;border-color:rgba(49,44,33,.24);color:var(--olive)}
-.ww-c.soon img{filter:grayscale(1);opacity:.6}
+.ww-c.soon img{filter:grayscale(.35);opacity:.85}
+.ww-c.ww-wm.soon{padding:6px 14px 6px 16px;gap:12px}.ww-c.ww-wm.soon img{height:20px;max-width:88px}.ww-c.ww-wm.soon img.wm-odoo{height:22px;width:58px;object-fit:cover;object-position:center}
 .ww-c .tag{font-size:12px;font-weight:500;padding:2px 8px;border-radius:999px;background:#fff1d6;border:1px solid #f2d9a8;color:#6b3a00;white-space:nowrap}
 .ww-note{margin:12px 0 0;font-size:14px;line-height:1.5;color:var(--olive)}
 .ww-use{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
@@ -590,10 +591,10 @@ body:has(.askbar.is-hidden) .ck{bottom:16px}
           <ul class="ww-chips" role="list" style="list-style:none;margin:0;padding:0">
             <li class="ww-c ww-wm"><img src="/assets/logos/hubspot.svg" alt="HubSpot" width="512" height="149" loading="lazy" decoding="async"></li>
             <li class="ww-c soon"><img src="/assets/logos/salesforce.svg" alt="" width="256" height="180" loading="lazy" decoding="async">Salesforce <span class="tag">Coming soon</span></li>
-            <li class="ww-c soon"><img src="/assets/logos/pipedrive.svg" alt="" width="512" height="117" loading="lazy" decoding="async">Pipedrive <span class="tag">Coming soon</span></li>
+            <li class="ww-c ww-wm soon"><img src="/assets/logos/pipedrive.svg" alt="Pipedrive" width="512" height="117" loading="lazy" decoding="async"><span class="tag">Coming soon</span></li>
             <li class="ww-c soon"><img src="/assets/logos/zoho.svg" alt="" width="512" height="220" loading="lazy" decoding="async">Zoho <span class="tag">Coming soon</span></li>
             <li class="ww-c soon"><img src="/assets/logos/monday.svg" alt="" width="256" height="156" loading="lazy" decoding="async">monday.com <span class="tag">Coming soon</span></li>
-            <li class="ww-c soon"><img src="/assets/logos/odoo.svg" alt="" width="24" height="24" loading="lazy" decoding="async">Odoo <span class="tag">Coming soon</span></li>
+            <li class="ww-c ww-wm soon"><img class="wm-odoo" src="/assets/logos/odoo.svg" alt="Odoo" width="24" height="24" loading="lazy" decoding="async"><span class="tag">Coming soon</span></li>
           </ul>
           <p class="ww-note">If your CRM is coming soon, you can start today with a CSV or Excel export.</p>
         </div>
@@ -631,7 +632,11 @@ body:has(.askbar.is-hidden) .ck{bottom:16px}
 <!-- 6 WINNABLE LIST (v2): preview of the ready-to-use Excel file. Section 2's "See an example" jumps here. -->
 <style>
 #winnable-list{scroll-margin-top:0}
-.xl{margin:36px auto 0;max-width:1100px;border-radius:18px;background:#fff;border:1px solid var(--line);box-shadow:0 16px 44px rgba(49,44,33,.08);overflow:hidden}
+/* warm glass outline around the sheet: a translucent frame with a thin sun-to-ember ring and a soft warm glow */
+.xl-frame{position:relative;isolation:isolate;margin:36px auto 0;max-width:1116px;padding:8px;border-radius:26px;background:linear-gradient(135deg,rgba(255,255,255,.62),rgba(255,241,214,.34) 55%,rgba(255,226,176,.28));-webkit-backdrop-filter:blur(22px) saturate(160%);backdrop-filter:blur(22px) saturate(160%);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 18px 48px rgba(140,70,0,.14),0 2px 10px rgba(227,70,8,.06)}
+.xl-frame::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;padding:1px;background:linear-gradient(135deg,rgba(255,207,122,.95),rgba(255,157,0,.55) 45%,rgba(227,70,8,.45));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);pointer-events:none}
+.xl-frame::after{content:"";position:absolute;inset:-28px -6% -36px;z-index:-2;border-radius:48px;background:radial-gradient(60% 70% at 12% 20%,rgba(255,207,122,.32),rgba(255,207,122,0) 70%),radial-gradient(55% 70% at 90% 90%,rgba(227,70,8,.14),rgba(227,70,8,0) 70%);filter:blur(18px);pointer-events:none}
+.xl{border-radius:19px;background:#fff;border:1px solid rgba(242,217,168,.9);box-shadow:0 1px 2px rgba(140,70,0,.06);overflow:hidden}
 .xl-bar{display:flex;align-items:flex-end;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;padding:10px 14px 0;background:var(--bg2);border-bottom:1px solid var(--line)}
 .xl-tab{display:inline-flex;align-items:center;gap:8px;padding:9px 16px 10px 12px;margin-bottom:-1px;border-radius:10px 10px 0 0;background:#fff;border:1px solid var(--line);border-bottom-color:#fff;font-size:14px;font-weight:600;color:var(--ink)}
 .xl-tab img{width:18px;height:18px}
@@ -648,6 +653,8 @@ body:has(.askbar.is-hidden) .ck{bottom:16px}
 .xl-t .open{color:var(--ink)}
 .xl-k{display:none}
 @media (max-width:760px){
+  .xl-frame{padding:6px;border-radius:22px;margin-top:28px}
+  .xl-frame::after{inset:-16px -4% -20px}
   .xl{border-radius:16px}
   .xl-t,.xl-t tbody,.xl-t tr,.xl-t td{display:block;width:auto}
   .xl-t thead,.xl-t colgroup{display:none}
@@ -663,9 +670,10 @@ body:has(.askbar.is-hidden) .ck{bottom:16px}
   <div class="wrap">
     <h2 id="wl-title">See which lost deals and customers to win back first</h2>
     <p class="v2-sub">Each account on your Winnable List shows why you lost it, what has changed since and how to open the conversation, all in a ready-to-use Excel file.</p>
-    <div class="xl" role="group" aria-label="Sample B2B company: Winnable List.xlsx preview">
+    <div class="xl-frame">
+    <div class="xl" role="group" aria-label="Sample B2B company: Winnable List preview">
       <div class="xl-bar">
-        <span class="xl-tab"><img src="/assets/logos/excel.svg" alt="" width="32" height="32" loading="lazy" decoding="async">Winnable List.xlsx</span>
+        <span class="xl-tab"><img src="/assets/logos/excel.svg" alt="" width="32" height="32" loading="lazy" decoding="async">Winnable List</span>
         <span class="xl-lab">Sample B2B company</span>
       </div>
       <table class="xl-t">
@@ -678,40 +686,143 @@ body:has(.askbar.is-hidden) .ck{bottom:16px}
         </tbody>
       </table>
     </div>
+    </div>
   </div>
 </section>
 
-<!-- 8 FAQ -->
+<!-- 7 ACCESS AND DATA (v2) -->
 <style>
-#faq{background:linear-gradient(180deg,var(--bg),var(--bg2));padding-bottom:84px}
+#access{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.acx{margin:32px auto 0;max-width:1100px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.acx-i{display:grid;grid-template-columns:34px minmax(0,1fr);column-gap:14px;align-content:start;padding:20px 22px 22px 18px;border-radius:18px;background:var(--bg);border:1px solid var(--line)}
+.acx-ic{grid-row:1/3;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:#fff1d6;border:1px solid #f2d9a8}
+.acx-i h3{padding-top:6px;font-size:17px;line-height:1.25;letter-spacing:-.01em}
+.acx-i p{margin:6px 0 0;font-size:15px;line-height:1.5;color:var(--olive)}
+.acx-more{margin:22px 0 0;text-align:center;font-size:15px}
+.acx-more a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 4px;font-weight:500;color:var(--ink);text-decoration:underline;text-decoration-color:rgba(227,70,8,.5);text-underline-offset:4px}
+.acx-more a:hover{text-decoration-color:var(--ember)}
+.acx-more a:focus-visible{outline:2px solid var(--ember);outline-offset:3px}
+@media (max-width:980px){.acx{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.acx{grid-template-columns:1fr;gap:10px;margin-top:24px}.acx-i{padding:16px 16px 18px 14px;column-gap:12px}.acx-i p{font-size:14px}}
+</style>
+<section class="v2s" id="access" aria-labelledby="access-title">
+  <div class="wrap">
+    <h2 id="access-title">What Intellible can and can't access</h2>
+    <ul class="acx" role="list" style="list-style:none;padding:0">
+      <li class="acx-i"><span class="acx-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#6b3a00" stroke-width="1.5"><path d="M1.5 8s2.4-4.5 6.5-4.5S14.5 8 14.5 8 12.1 12.5 8 12.5 1.5 8 1.5 8z"/><circle cx="8" cy="8" r="2"/></svg></span><h3>Connected tools</h3><p>Access is read-only, so we never create, change or delete anything in your connected tools.</p></li>
+      <li class="acx-i"><span class="acx-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#6b3a00" stroke-width="1.5"><rect x="1.5" y="3" width="13" height="10" rx="2"/><path d="m2 4 6 5 6-5"/></svg></span><h3>Emails</h3><p>We never access Gmail or anyone's inbox, and only read emails already logged in your CRM if you allow it.</p></li>
+      <li class="acx-i"><span class="acx-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#6b3a00" stroke-width="1.5"><path d="M2.5 3.5h11v7h-6l-3 2.5v-2.5h-2z"/></svg></span><h3>Slack</h3><p>Intellible only reads messages sent to it and never reads your channel history.</p></li>
+      <li class="acx-i"><span class="acx-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#6b3a00" stroke-width="1.5"><path d="M2 14h12M4 11V8M8 11V4M12 11V6"/></svg></span><h3>Product usage</h3><p>We only bring in monthly totals for each account, never raw events.</p></li>
+      <li class="acx-i"><span class="acx-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#6b3a00" stroke-width="1.5"><rect x="3" y="7" width="10" height="7" rx="1.6"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2"/></svg></span><h3>Sign-in details</h3><p>No passwords or key files leave your company when you connect BigQuery, Snowflake or PostHog.</p></li>
+      <li class="acx-i"><span class="acx-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#6b3a00" stroke-width="1.5"><path d="M6.5 9.5 4 12a2.1 2.1 0 0 1-3-3l2.5-2.5M9.5 6.5 12 4a2.1 2.1 0 0 1 3 3l-2.5 2.5M6 3.5V1.5M3.5 6H1.5M10 12.5v2M12.5 10h2"/></svg></span><h3>Disconnecting</h3><p>You can disconnect a tool at any time, and we delete everything that came from it 30 days later or sooner if you ask.</p></li>
+    </ul>
+    <p class="acx-more"><a href="/privacy">Read our privacy page <span aria-hidden="true">→</span></a></p>
+  </div>
+</section>
+
+<!-- 8 PRICING (v2): one early bird card + Win-back calling coming-soon strip. The email option reuses Setup's mailto and copy template (site.js [data-copy-mail]). -->
+<style>
+#pricing{overflow:hidden}
+#pricing::before{content:"";position:absolute;left:50%;top:46%;width:min(1100px,96vw);height:70%;transform:translate(-50%,-50%);background:radial-gradient(50% 60% at 30% 40%,rgba(255,207,122,.34),rgba(255,207,122,0) 70%),radial-gradient(45% 55% at 75% 65%,rgba(227,70,8,.12),rgba(227,70,8,0) 70%);filter:blur(24px);pointer-events:none}
+#pricing .wrap{position:relative}
+.pr{position:relative;isolation:isolate;margin:32px auto 0;max-width:980px;padding:8px;border-radius:28px;background:linear-gradient(135deg,rgba(255,255,255,.66),rgba(255,241,214,.36) 55%,rgba(255,226,176,.3));-webkit-backdrop-filter:blur(22px) saturate(160%);backdrop-filter:blur(22px) saturate(160%);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 18px 48px rgba(140,70,0,.14)}
+.pr::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;padding:1px;background:linear-gradient(135deg,rgba(255,207,122,.95),rgba(255,157,0,.55) 45%,rgba(227,70,8,.45));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);pointer-events:none}
+.plan{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:0;border-radius:21px;background:#fff;border:1px solid rgba(242,217,168,.9);overflow:hidden}
+.plan-main{padding:clamp(24px,2.8vw,34px)}
+.plan-lab{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:5px 12px;border-radius:999px;background:#fff1d6;border:1px solid #f2d9a8;color:#6b3a00}
+.plan-lab::before{content:"";width:7px;height:7px;border-radius:999px;background:var(--ember)}
+.plan-price{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 14px;margin-top:16px}
+.plan-price b{font-family:Archivo,sans-serif;font-weight:500;font-size:clamp(48px,5vw,60px);line-height:1;letter-spacing:-.03em;color:var(--ink)}
+.plan-price span{font-size:14px;line-height:1.4;color:var(--muted)}
+.plan .desc{margin:16px 0 0;font-size:16px;line-height:1.55;color:var(--olive)}
+.plan-ctas{margin-top:22px;display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.plan-side{padding:clamp(24px,2.8vw,34px);background:linear-gradient(180deg,#fffaf0,#fdf5e6);border-left:1px solid rgba(242,217,168,.8)}
+.plan-side h3{font-size:15px;font-family:"Inter Tight",sans-serif;font-weight:600;letter-spacing:0;color:var(--ink)}
+.plan ul{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:10px}
+.plan li{position:relative;padding-left:26px;font-size:14px;line-height:1.45;color:var(--olive)}
+.plan li::before{content:"";position:absolute;left:0;top:2px;width:16px;height:16px;border-radius:999px;background:#fff1d6 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='m4.5 8.2 2.3 2.3 4.7-4.9' fill='none' stroke='%236b3a00' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat;border:1px solid #f2d9a8}
+.soon-strip{margin:12px auto 0;max-width:980px;display:flex;align-items:center;gap:10px 16px;flex-wrap:wrap;padding:14px 20px;border-radius:18px;border:1px dashed rgba(49,44,33,.28);background:rgba(255,255,255,.5)}
+.soon-strip b{font-size:15px;font-weight:600;color:var(--ink)}
+.soon-strip .tag{font-size:12px;font-weight:500;padding:2px 8px;border-radius:999px;background:#fff1d6;border:1px solid #f2d9a8;color:#6b3a00;white-space:nowrap}
+.soon-strip p{margin:0;flex:1 1 380px;font-size:14px;line-height:1.5;color:var(--olive)}
+@media (max-width:820px){.plan{grid-template-columns:1fr}.plan-side{border-left:0;border-top:1px solid rgba(242,217,168,.8)}}
+@media (max-width:640px){.pr{padding:6px;border-radius:24px;margin-top:24px}.plan{border-radius:18px}.plan-main,.plan-side{padding:22px 18px}.plan .desc{font-size:15px}.plan-ctas{align-items:stretch}.plan-ctas .btn{width:100%}.plan-ctas .mail-alt{justify-content:flex-start}.soon-strip{padding:14px 16px}.soon-strip p{flex-basis:100%}}
+</style>
+<section class="v2s" id="pricing" aria-labelledby="pricing-title">
+  <div class="wrap">
+    <h2 id="pricing-title">One early bird price for everything Intellible offers</h2>
+    <div class="pr">
+      <div class="plan">
+        <div class="plan-main">
+          <span class="plan-lab">Early bird offer</span>
+          <div class="plan-price"><b>$599</b><span>1-month paid pilot, paid once and excluding VAT</span></div>
+          <p class="desc">This is a 1-month paid pilot that gives you full access to everything Intellible offers for 30 days, including Loss &amp; Churn Intelligence in Slack and your Winnable List.</p>
+          <div class="plan-ctas">
+            <a class="btn btn-dark" href="https://calendly.com/vikrant-intellible/30min">Book a call</a>
+            <div class="mail-alt">
+              <a href="mailto:vikrant@intellible.io?subject=Intellible%201-month%20paid%20pilot%20inquiry&amp;body=Hi%20Vikrant%2C%0A%0AI%27d%20like%20to%20learn%20more%20about%20Intellible%27s%20%24599%201-month%20paid%20pilot%20for%20our%20team.%0A%0A-%20Company%3A%0A-%20CRM%20we%20use%20%28HubSpot%20%2F%20CSV%20or%20Excel%20export%20%2F%20other%29%3A%0A-%20Team%20size%3A%0A-%20What%20we%27d%20like%20to%20learn%20from%20our%20lost%20deals%20or%20customers%3A%0A%0ABest%2C%0A" data-mail>Email vikrant@intellible.io</a>
+              <button type="button" class="copy-btn" data-copy-mail><svg aria-hidden="true" width="13" height="13" viewBox="0 0 14 14" fill="none" stroke="#010001" stroke-width="1.4"><rect x="4.5" y="4.5" width="8" height="8" rx="1.6"/><path d="M9.5 4.5V2.8A1.3 1.3 0 0 0 8.2 1.5H2.8a1.3 1.3 0 0 0-1.3 1.3v5.4a1.3 1.3 0 0 0 1.3 1.3h1.7"/></svg>Copy email template</button>
+              <span class="copy-ok" role="status" aria-live="polite"></span>
+            </div>
+          </div>
+        </div>
+        <div class="plan-side">
+          <h3>What's included</h3>
+          <ul>
+            <li>Loss &amp; Churn Intelligence in Slack, with the proof behind every answer</li>
+            <li>A Winnable List that ranks the lost deals and past customers to go back to</li>
+            <li>The main reasons you lose deals and customers</li>
+            <li>The missing features that cost you deals and customers, with the value at stake</li>
+            <li>HubSpot connection or CSV and Excel upload</li>
+            <li>Optional usage data from BigQuery, Snowflake, PostHog or Mixpanel (paid plans)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="soon-strip"><b>Win-back calling</b><span class="tag">Coming soon</span><p>We'll soon be able to call these accounts in your company's name, with your approval, and book meetings with your team.</p></div>
+  </div>
+</section>
+
+<!-- 9 QUESTIONS (v2) -->
+<style>
+#faq{background:linear-gradient(180deg,var(--bg),var(--bg2));padding-top:64px;padding-bottom:48px}
 #faq .acc>button{font-family:Archivo,sans-serif;font-size:clamp(19px,2vw,24px);color:var(--ink);padding:18px 0}
 #faq .acc>button::after{content:"+";flex:none;width:34px;height:34px;border-radius:999px;display:grid;place-items:center;font:400 18px "Inter Tight";background:linear-gradient(135deg,rgba(255,255,255,.8),rgba(250,246,236,.5));border:1px solid rgba(205,201,181,.6);transition:transform .25s}
 #faq .acc.open>button::after{transform:rotate(45deg)}
 #faq .acc.open>button::before{display:none}
-#faq .acc .body p{max-width:640px;font-size:15px}
+#faq .acc .body p{max-width:680px;font-size:15px;color:var(--olive)}
 #faq-title{font-size:clamp(26px,2.8vw,34px);color:var(--ink)}
+#faq .wrap{max-width:900px}
+@media (max-width:640px){#faq{padding-top:40px;padding-bottom:40px}#faq .acc>button{font-size:18px;padding:16px 0}}
 </style>
 <section class="screen" id="faq" aria-labelledby="faq-title">
   <div class="wrap">
     <h2 id="faq-title">Questions</h2>
     <div data-acc data-i="0" style="margin-top:16px">
-      <div class="acc open"><button type="button" aria-expanded="true">Do you contact our customers?</button><div class="body"><div><p>Not in the audit. You get the research and your team makes the call. With Win-back calling, coming soon, calls go out in your name and only with your approval.</p></div></div></div>
-      <div class="acc"><button type="button" aria-expanded="false">Does one audit cover churned customers and lost deals?</button><div class="body"><div><p>Yes. One audit covers both, for one price: the customers who left and the deals that never closed.</p></div></div></div>
-      <div class="acc"><button type="button" aria-expanded="false">What do you need from us?</button><div class="body"><div><p>Connect your CRM, or send a CSV or Excel export of your churned accounts and closed-lost deals.</p></div></div></div>
-      <div class="acc"><button type="button" aria-expanded="false">Where does the list go?</button><div class="body"><div><p>Into your CRM, or as a file. However you prefer.</p></div></div></div>
-      <div class="acc"><button type="button" aria-expanded="false">How is this different from churn prevention?</button><div class="body"><div><p>Churn prevention works on current customers. We work on the ones who already left, and the deals that never closed.</p></div></div></div>
-      <div class="acc"><button type="button" aria-expanded="false">What does it cost?</button><div class="body"><div><p>The Win-back audit is US$599 early access pricing, one-off, excluding VAT. It covers churned customers and closed-lost deals.</p></div></div></div>
-      <div class="acc"><button type="button" aria-expanded="false">What else do we get?</button><div class="body"><div><p>The top reasons for churn and the missing features with revenue at stake.</p></div></div></div>
+      <div class="acc open"><button type="button" aria-expanded="true" aria-controls="faq-a1" id="faq-q1">What does Intellible do?</button><div class="body" id="faq-a1" role="region" aria-labelledby="faq-q1"><div><p>Intellible shows you why you lose deals and customers, and which ones are worth winning back. Your team can ask questions in Slack and work from a ranked Winnable List.</p></div></div></div>
+      <div class="acc"><button type="button" aria-expanded="false" aria-controls="faq-a2" id="faq-q2">What does it cost?</button><div class="body" id="faq-a2" role="region" aria-labelledby="faq-q2"><div><p>The early bird offer is a 1-month paid pilot for $599, paid once and excluding VAT. You get full access to everything for 30 days, including the answers in Slack and your Winnable List.</p></div></div></div>
+      <div class="acc"><button type="button" aria-expanded="false" aria-controls="faq-a3" id="faq-q3">Do we need to clean up our CRM first?</button><div class="body" id="faq-a3" role="region" aria-labelledby="faq-q3"><div><p>No, Intellible works with the data you already have and tells you when there isn't enough evidence to give a clear answer.</p></div></div></div>
+      <div class="acc"><button type="button" aria-expanded="false" aria-controls="faq-a4" id="faq-q4">Can we use Intellible if we're not on HubSpot?</button><div class="body" id="faq-a4" role="region" aria-labelledby="faq-q4"><div><p>Yes, you can upload a CSV or Excel export of your lost deals and past customers. Direct connections for Salesforce, Pipedrive, Zoho, monday.com and Odoo are coming soon.</p></div></div></div>
+      <div class="acc"><button type="button" aria-expanded="false" aria-controls="faq-a5" id="faq-q5">Do we need to share product usage data?</button><div class="body" id="faq-a5" role="region" aria-labelledby="faq-q5"><div><p>It's optional, but it helps show which customers are paying for your product and no longer using it.</p></div></div></div>
+      <div class="acc"><button type="button" aria-expanded="false" aria-controls="faq-a6" id="faq-q6">How long does setup take?</button><div class="body" id="faq-a6" role="region" aria-labelledby="faq-q6"><div><p>Connecting your tools takes minutes, and we'll agree on a date for your first answers when we speak.</p></div></div></div>
+      <div class="acc"><button type="button" aria-expanded="false" aria-controls="faq-a7" id="faq-q7">Do you predict churn?</button><div class="body" id="faq-a7" role="region" aria-labelledby="faq-q7"><div><p>No, we explain why you lost deals and customers, and show you who is still paying but has stopped using your product.</p></div></div></div>
+      <div class="acc"><button type="button" aria-expanded="false" aria-controls="faq-a8" id="faq-q8">Do you contact our customers?</button><div class="body" id="faq-a8" role="region" aria-labelledby="faq-q8"><div><p>Your team makes the call today. We'll soon be able to call for you too, in your company's name and only with your approval.</p></div></div></div>
     </div>
   </div>
 </section>
 
-<!-- 9 CLOSE + FOOTER -->
+<!-- 10 END OF PAGE + FOOTER (v2) -->
 <style>
-.close{background:var(--bg2);justify-content:space-between;padding-bottom:40px}
-.close-box{position:relative;z-index:1;margin:auto;text-align:center;padding:28px clamp(20px,4vw,44px);border-radius:28px;display:flex;flex-direction:column;align-items:center;gap:18px}
-.close-box .disp{font-size:clamp(22px,2.4vw,30px);line-height:1.2}
+.close{background:var(--bg2);justify-content:space-between;padding-top:56px;padding-bottom:40px;min-height:600px}
+.close-box{position:relative;z-index:2;margin:auto auto 104px;max-width:720px;text-align:center;padding:32px clamp(20px,4vw,48px);border-radius:28px;display:flex;flex-direction:column;align-items:center;gap:16px;--muted:#3a3428}
+.close-box .disp{font-size:clamp(24px,2.6vw,34px);line-height:1.15}
+.close-box p{margin:0;max-width:560px;font-size:16px;line-height:1.55;color:var(--olive);text-wrap:balance}
+.close-box .v2-ctas{margin-top:6px}
+.close-box .mail-alt{justify-content:center;padding:4px 6px 4px 14px;border-radius:999px;background:rgba(255,255,255,.82);color:#3a3428}
+.close-box .copy-ok{color:#312c21}
+.close-box .copy-ok:empty{position:absolute}
 .close .foot{position:relative;z-index:1}
+@media (max-width:640px){.close{padding-top:40px}.close-box{padding:26px 18px;border-radius:24px;margin-bottom:96px}.close-box p{font-size:15px}.close-box .mail-alt{border-radius:18px;padding:10px 12px}}
 </style>
 <section class="screen close" aria-labelledby="close-title">
   <div class="waves" aria-hidden="true">
@@ -728,18 +839,26 @@ body:has(.askbar.is-hidden) .ck{bottom:16px}
     </svg>
   </div>
   <div class="close-box g">
-    <div class="disp" id="close-title">See which lost customers and deals are worth calling</div>
-    <a class="btn btn-dark" href="https://calendly.com/vikrant-intellible/30min">Book a call</a>
+    <h2 class="disp" id="close-title">Find out why you lose and who you can win back</h2>
+    <p>Book a call to see Intellible answer questions for a sample B2B company and talk through what you'd like to learn from your own data.</p>
+    <div class="v2-ctas">
+      <a class="btn btn-dark" href="https://calendly.com/vikrant-intellible/30min">Book a call</a>
+      <div class="mail-alt">
+        <a href="mailto:vikrant@intellible.io?subject=Intellible%201-month%20paid%20pilot%20inquiry&amp;body=Hi%20Vikrant%2C%0A%0AI%27d%20like%20to%20learn%20more%20about%20Intellible%27s%20%24599%201-month%20paid%20pilot%20for%20our%20team.%0A%0A-%20Company%3A%0A-%20CRM%20we%20use%20%28HubSpot%20%2F%20CSV%20or%20Excel%20export%20%2F%20other%29%3A%0A-%20Team%20size%3A%0A-%20What%20we%27d%20like%20to%20learn%20from%20our%20lost%20deals%20or%20customers%3A%0A%0ABest%2C%0A" data-mail>Email vikrant@intellible.io</a>
+        <button type="button" class="copy-btn" data-copy-mail><svg aria-hidden="true" width="13" height="13" viewBox="0 0 14 14" fill="none" stroke="#010001" stroke-width="1.4"><rect x="4.5" y="4.5" width="8" height="8" rx="1.6"/><path d="M9.5 4.5V2.8A1.3 1.3 0 0 0 8.2 1.5H2.8a1.3 1.3 0 0 0-1.3 1.3v5.4a1.3 1.3 0 0 0 1.3 1.3h1.7"/></svg>Copy email template</button>
+        <span class="copy-ok" role="status" aria-live="polite"></span>
+      </div>
+    </div>
   </div>
   <footer class="wrap foot">
-    <div><div class="mark" style="font-size:15px">INTELLIBLE</div><div style="margin-top:10px;color:var(--muted)">Win-back research for churned customers and closed-lost deals</div></div>
+    <div><div class="mark" style="font-size:15px">INTELLIBLE</div><div style="margin-top:10px;max-width:420px;color:var(--muted)">Intellible shows B2B companies why they lose deals and customers, and which ones are worth winning back.</div></div>
     <nav aria-label="Footer"><a href="/how-it-works">How it works</a><a href="/loss-intelligence">Loss intelligence</a><a href="/pricing">Pricing</a><a href="/faq">FAQ</a><a href="/about">About</a><a href="/glossary">Glossary</a><a href="/win-back-intelligence">Guides</a><a href="https://www.linkedin.com/company/intellible/">LinkedIn</a><a href="https://calendly.com/vikrant-intellible/30min">Book a call</a><a href="/privacy">Privacy</a><a href="/llms.txt">AI view</a><button type="button" class="ck-set" data-cookie-settings>Cookie settings</button><span class="meta">vikrant@intellible.io · © 2026 Intellible, Dubai</span></nav>
   </footer>
 </section>
 </main>
 
 <div class="askbar is-hidden" inert>
-  <a href="#faq" class="g" data-ask><span>Do you contact our customers?</span><b><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="#eeeadc" stroke-width="1.6"><path d="M6 10V2M2.5 5.5 6 2l3.5 3.5"/></svg></b></a>
+  <a href="#faq" class="g" data-ask><span>What does Intellible do?</span><b><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="#eeeadc" stroke-width="1.6"><path d="M6 10V2M2.5 5.5 6 2l3.5 3.5"/></svg></b></a>
   <a class="btn btn-dark" href="https://calendly.com/vikrant-intellible/30min">Book a call</a>
 </div>
 

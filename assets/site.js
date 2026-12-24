@@ -181,10 +181,11 @@
     new IntersectionObserver(([e]) => { inView = e.isIntersecting; if (inView) start(); }, { threshold: .35 }).observe(list);
   });
 
-  // Home setup: copy the email address and the pilot inquiry template ([data-copy-mail]).
-  const copyBtn = document.querySelector('[data-copy-mail]');
-  if (copyBtn) {
-    const mail = document.querySelector('[data-mail]'), ok = copyBtn.parentElement.querySelector('.copy-ok');
+  // Home (Setup, Pricing, closing CTA): copy the email address and the pilot inquiry template ([data-copy-mail]).
+  // Each button reads the mailto link ([data-mail]) in its own .mail-alt group and reports in that group's .copy-ok.
+  document.querySelectorAll('[data-copy-mail]').forEach(copyBtn => {
+    const group = copyBtn.closest('.mail-alt') || copyBtn.parentElement;
+    const mail = group.querySelector('[data-mail]') || document.querySelector('[data-mail]'), ok = group.querySelector('.copy-ok');
     let t = 0;
     const say = msg => { if (!ok) return; ok.textContent = msg; clearTimeout(t); t = setTimeout(() => { ok.textContent = ''; }, 2200); };
     const text = () => {
@@ -211,7 +212,7 @@
         else fail();
       } catch (e) { fail(); }
     });
-  }
+  });
 
   // Home hero: a static ranked call list (HTML). The full demo opens in the dialog below.
 

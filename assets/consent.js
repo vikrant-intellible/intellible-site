@@ -57,7 +57,7 @@
   // if that spot covers one of them, it slides up the right edge, then tries the bottom-left corner.
   // It is position:fixed, so moving it never shifts page layout. scroll-padding-bottom lets keyboard
   // focus and in-page jumps land above the banner instead of behind it.
-  var AVOID = ".btn, .play, [data-play], .askbar, .foot a, .foot button, .foot .meta, .plan li, .plan .desc";
+  var AVOID = ".btn, .play, [data-play], .askbar, .foot a, .foot button, .foot .meta, .plan li, .plan .desc, .plan-price, .copy-btn, [data-mail], .soon-strip";
   var GAP = 8, TOPMIN = 72;
   function visible(e) {
     var q = e.getBoundingClientRect();
