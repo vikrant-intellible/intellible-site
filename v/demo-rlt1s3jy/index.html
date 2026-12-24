@@ -11,22 +11,21 @@
 <title>Intellible Demo</title>
 <meta property="og:title" content="Intellible Demo">
 <meta name="theme-color" content="#010001">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Work+Sans:wght@400;500;600;700&display=swap">
+<link rel="preload" href="/Archivo-Variable.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:Archivo;src:url(/Archivo-Variable.woff2) format("woff2");font-weight:100 900;font-display:swap}
 *{box-sizing:border-box;margin:0}
 html,body{height:100%;background:#010001;color:#eeeadc}
 body{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(20px,4vh,40px);padding:clamp(16px,4vw,48px);min-height:100svh}
-.mark{font:400 18px "Work Sans",system-ui,-apple-system,sans-serif;letter-spacing:.24em;color:#eeeadc;text-decoration:none}
+.mark{font:400 18px Archivo,"Arial Narrow",sans-serif;letter-spacing:.24em;color:#eeeadc;text-decoration:none}
 video{display:block;width:100%;max-width:1200px;max-height:80vh;aspect-ratio:16/9;background:#000;border-radius:12px}
 .speeds{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
-.speeds button{min-width:64px;min-height:44px;padding:10px 18px;border-radius:999px;border:1px solid #5e594a;background:transparent;color:#eeeadc;font:500 15px "Work Sans",system-ui,-apple-system,sans-serif;letter-spacing:.08em;cursor:pointer;transition:color .25s,border-color .25s}
+.speeds button{min-width:64px;min-height:44px;padding:10px 18px;border-radius:999px;border:1px solid #5e594a;background:transparent;color:#eeeadc;font:500 15px Archivo,"Arial Narrow",sans-serif;letter-spacing:.08em;cursor:pointer;transition:color .25s,border-color .25s}
 .speeds button:hover{border-color:#ff9d00}
 .speeds button[aria-pressed="true"]{color:#ff9d00;border-color:#ff9d00}
 .speeds button:focus-visible{outline:2px solid #eeeadc;outline-offset:3px}
 @media(max-width:640px){.mark{font-size:15px;letter-spacing:.2em}}
-.ck-links{display:flex;gap:18px;font:14px "Work Sans",system-ui,-apple-system,sans-serif;color:#a9a490}.ck-links a,.ck-links button{color:inherit;background:none;border:0;padding:0;font:inherit;cursor:pointer;text-decoration:none}.ck-links a:hover,.ck-links button:hover{text-decoration:underline}</style>
+.ck-links{display:flex;gap:18px;font:14px Archivo,"Arial Narrow",sans-serif;color:#a9a490}.ck-links a,.ck-links button{color:inherit;background:none;border:0;padding:0;font:inherit;cursor:pointer;text-decoration:none}.ck-links a:hover,.ck-links button:hover{text-decoration:underline}</style>
 <!-- Apollo website visitor tracking: starts only after the window load event -->
 <script>(function(){function initApollo(){var n=Math.random().toString(36).substring(7),o=document.createElement("script");o.src="https://assets.apollo.io/micro/website-tracker/tracker.iife.js?nocache="+n,o.async=!0,o.defer=!0,o.onload=function(){window.trackingFunctions.onLoad({appId:"6acde4494623fb001013aed3"})},document.head.appendChild(o)}function startApollo(){try{if(localStorage.getItem("intellible-consent")==="denied")return}catch(e){}if(window.requestIdleCallback){requestIdleCallback(initApollo,{timeout:3000})}else{setTimeout(initApollo,1)}}if(document.readyState==="complete"){startApollo()}else{window.addEventListener("load",startApollo,{once:true})}})();</script>
 <!-- Microsoft Clarity: starts only after the window load event -->

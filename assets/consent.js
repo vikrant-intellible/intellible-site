@@ -11,12 +11,12 @@
   function set(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
 
   var CSS = [
-    ".ck{position:fixed;right:16px;bottom:16px;z-index:40;display:flex;align-items:center;gap:12px;width:max-content;max-width:calc(100vw - 32px);padding:8px 8px 8px 14px;border-radius:14px;background:#fbfaf6;border:1px solid #e0dbc9;box-shadow:0 10px 30px rgba(49,44,33,.14);color:#161210;font:13px/1.4 \"Work Sans\",system-ui,-apple-system,sans-serif}",
+    ".ck{position:fixed;right:16px;bottom:16px;z-index:40;display:flex;align-items:center;gap:12px;width:max-content;max-width:calc(100vw - 32px);padding:8px 8px 8px 14px;border-radius:14px;background:#fbfaf6;border:1px solid #e0dbc9;box-shadow:0 10px 30px rgba(49,44,33,.14);color:#161210;font:13px/1.4 \"Inter Tight\",\"Helvetica Neue\",Arial,sans-serif}",
     ".ck[hidden]{display:none}",
     ".ck p{margin:0;max-width:220px}",
     ".ck a{text-decoration:underline;text-underline-offset:2px}",
     ".ck-btns{display:flex;gap:6px;flex:none}",
-    ".ck-btns button{min-width:72px;height:32px;padding:0 12px;border-radius:999px;border:1px solid #010001;background:#010001;color:#eeeadc;font:500 13px \"Work Sans\",system-ui,-apple-system,sans-serif;cursor:pointer}",
+    ".ck-btns button{min-width:72px;height:32px;padding:0 12px;border-radius:999px;border:1px solid #010001;background:#010001;color:#eeeadc;font:500 13px \"Inter Tight\",\"Helvetica Neue\",Arial,sans-serif;cursor:pointer}",
     ".ck-btns button:hover{opacity:.88}",
     ".ck :focus-visible,.ck-set:focus-visible{outline:2px solid #ff9d00;outline-offset:3px}",
     ".ck-set{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-align:left}",
