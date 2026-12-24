@@ -252,13 +252,29 @@
     const st = { x: 0, y: 0, vx: 0, vy: 0, p: 0, vp: 0, r: 0, vr: 0, tx: 0, ty: 0, tp: 0 };
     let raf = 0, last = 0, src = null;
     const fill = a => { t.textContent = a.textContent.trim(); d.textContent = a.dataset.pvDesc; u.textContent = 'intellible.io' + a.getAttribute('href'); };
+    // never cover the section's call-to-action button: try above the pointer, then below the
+    // hovered link, then (last resort) above but slid sideways clear of the button
+    const avoid = lp.closest('section') && lp.closest('section').querySelector('.then .btn');
     const target = (cx, cy) => {
-      const h = lp.offsetHeight || 150;
-      let x = cx - W / 2, y = cy - h - 22;
-      if (y < 64 + M) y = cy + 26;
-      x = Math.max(M, Math.min(innerWidth - W - M, x));
-      y = Math.max(M, Math.min(innerHeight - h - M, y));
-      st.tx = x; st.ty = y;
+      const h = lp.offsetHeight || 150, G = 10;
+      const cx0 = x => Math.max(M, Math.min(innerWidth - W - M, x));
+      const cy0 = y => Math.max(64 + M, Math.min(innerHeight - h - M, y));
+      const b = avoid && avoid.getBoundingClientRect();
+      const hits = (x, y) => b && b.width && x < b.right + G && x + W > b.left - G && y < b.bottom + G && y + h > b.top - G;
+      const r = src ? src.getBoundingClientRect() : { top: cy, bottom: cy };
+      const x = cx0(cx - W / 2);
+      const above = cy - h - 22, below = Math.max(cy + 26, r.bottom + 12);
+      let pick = null;
+      for (const y of [above, below]) {
+        if (y < 64 + M || y + h > innerHeight - M) continue;
+        if (!hits(x, y)) { pick = [x, y]; break; }
+      }
+      if (!pick) {
+        let y = cy0(above < 64 + M ? below : above), sx = x;
+        if (hits(sx, y)) sx = b.right + G + W + M <= innerWidth ? b.right + G : cx0(b.left - G - W);
+        pick = [sx, y];
+      }
+      st.tx = pick[0]; st.ty = pick[1];
     };
     const paint = () => {
       const s = .94 + .06 * st.p, rise = (1 - st.p) * 10;

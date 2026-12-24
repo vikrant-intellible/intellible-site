@@ -106,7 +106,7 @@
 <main id="main" tabindex="-1">
 <style>
 /* layout */
-.li-sec{padding:clamp(72px,10vw,136px) var(--pad)}
+.li-sec{padding:clamp(48px,5vw,72px) var(--pad)}
 .li-sec h2{font-size:clamp(32px,4.2vw,52px);line-height:1.05;letter-spacing:-.03em}
 .li-lede{margin:18px 0 0;max-width:520px;font-size:clamp(16px,1.4vw,18px);line-height:1.55;color:var(--olive)}
 .rv.mo{transition:opacity .6s ease,transform .6s ease}
@@ -128,7 +128,7 @@
 .li-hero h1{font-size:clamp(40px,5.4vw,72px);line-height:1.02;letter-spacing:-.035em}
 .li-hero .a-lede{max-width:500px}
 .hero-cta{margin-top:30px}
-.hero-art{min-height:clamp(420px,42vw,540px);border-radius:32px;padding:clamp(22px,3vw,40px);display:flex;align-items:center;justify-content:flex-start}
+.hero-art{min-height:clamp(420px,42vw,540px);border-radius:32px;padding:clamp(22px,3vw,40px);display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
 .win{position:relative;width:min(380px,82%);border-radius:20px;overflow:hidden;background:rgba(255,255,255,.88);box-shadow:0 24px 60px rgba(140,70,0,.2)}
 .win-bar{display:flex;gap:6px;padding:12px 14px;border-bottom:1px solid var(--line)}
 .win-bar i{width:9px;height:9px;border-radius:999px;background:#e6e1d0}
@@ -136,7 +136,9 @@
 .acct{display:flex;align-items:center;gap:10px;font-size:14px}
 .note{border-radius:12px;padding:12px;background:#fbfaf6;border:1px solid var(--line);display:grid;gap:7px}
 .note .chip{justify-self:start}
-.real{position:absolute;right:clamp(14px,3vw,36px);bottom:clamp(28px,5vw,64px);width:min(240px,62%);display:grid;gap:10px}
+.note-t{margin:0;font-size:13px;line-height:1.4;color:var(--olive)}
+/* the "Real reason" card sits under the CRM window (tucked into its bottom padding) so it never covers the notes */
+.real{position:relative;align-self:flex-end;margin:-14px clamp(0px,1vw,12px) 0 0;width:min(240px,62%);display:grid;gap:10px}
 .js:not(.rm) .real{animation:bob 6s ease-in-out infinite}
 .real .rr{display:flex;align-items:center;gap:8px;font-size:17px;font-weight:600;color:var(--ink)}
 .real .rr svg{flex:none}
@@ -146,7 +148,7 @@
 /* what your CRM says: static 4-column comparison table with a takeaway column. No JS. */
 .says-head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,5vw,72px);align-items:end}
 .says-head .li-lede{margin:0}
-.ct-card{margin-top:clamp(28px,4vw,48px);background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.ct-card{margin-top:clamp(24px,3vw,36px);background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
 .ct{width:100%;border-collapse:collapse;table-layout:fixed;font-size:15px;line-height:1.5;color:var(--olive)}
 .ct-cap{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
 .ct col.c1{width:16%}.ct col.c2{width:21%}.ct col.c3{width:23%}.ct col.c4{width:40%}
@@ -179,12 +181,15 @@
 .stack i:nth-child(1){background:#ff9d00}.stack i:nth-child(2){background:#e34608}.stack i:nth-child(3){background:#ffd28a}
 .fun{display:grid;gap:6px;justify-items:center}
 .fun i{display:block;height:16px;border-radius:6px;background:rgba(49,44,33,.14)}
-.fun i.on{background:linear-gradient(90deg,#ff9d00,#e34608)}
+.fun i{display:flex;align-items:center;height:22px;padding:0 10px;font-style:normal;font-size:12px;font-weight:500;color:var(--olive);white-space:nowrap;background:rgba(49,44,33,.08)}
+.fun i.on{background:linear-gradient(90deg,#ffcf7a,#ff9d00);color:var(--ink);font-weight:600}
+.mk-f{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.mk-n{font-size:12px;font-weight:500;color:var(--olive)}
 .fun-row{display:flex;align-items:center;gap:8px;width:100%;justify-content:center}
 .logo{flex:none;width:28px;height:28px;display:grid;place-items:center}
 .rival{display:flex;align-items:center;gap:10px;padding:8px 0}
 .rival+.rival{border-top:1px solid var(--line)}
-.rival .sk{flex:1}
+.rival .rn{flex:1;font-size:13px;font-weight:600;color:var(--ink)}
 .chk{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 0;font-size:12px;color:var(--olive)}
 .chk+.chk{border-top:1px solid var(--line)}
 .dot{width:16px;height:16px;border-radius:999px;display:grid;place-items:center;flex:none;background:#ffe2b0}
@@ -197,7 +202,7 @@
 /* together: interactive timeline. Without JS all five findings stack as a list; intel.js adds the step rail. */
 .fx-sec{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .fx-sec h2{max-width:720px}
-.fx{margin-top:clamp(32px,4vw,52px)}
+.fx{margin-top:clamp(24px,3vw,36px)}
 .fx-top{display:flex;align-items:flex-start;gap:clamp(12px,2vw,24px)}
 .fx-top[hidden]{display:none}
 .fx-rail{flex:1;min-width:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
@@ -220,10 +225,10 @@
 .fx-vis{min-height:210px;display:grid;place-items:center;padding:28px;border-radius:20px;background:#fff;border:1px solid var(--line)}
 .fx-d{display:grid;place-items:center;width:100%}
 .fx.is-live .fx-list{display:grid;border:0}
-.fx.is-live .fx-item{grid-area:1/1;border:0;padding:clamp(28px,4vw,44px) 0 0;visibility:hidden;opacity:0}
+.fx.is-live .fx-item{grid-area:1/1;border:0;padding:clamp(24px,3vw,32px) 0 0;visibility:hidden;opacity:0}
 .fx.is-live .fx-item.on{visibility:visible;opacity:1}
 .fx.is-live .fx-cap{font-size:clamp(28px,3.4vw,44px);line-height:1.1;letter-spacing:-.025em}
-.fx.is-live .fx-vis{min-height:280px}
+.fx.is-live .fx-vis{min-height:260px}
 @media (min-width:901px){.fx.is-live .fx-d{transform:scale(1.3)}}
 .js:not(.rm) .fx.is-live .fx-item{transform:translateY(10px);transition:opacity .45s ease,transform .45s ease,visibility 0s linear .45s}
 .js:not(.rm) .fx.is-live .fx-item.on{transform:none;transition:opacity .45s ease,transform .45s ease,visibility 0s}
@@ -242,15 +247,18 @@
 .life .tl{position:absolute;bottom:0;font-size:12px;color:var(--muted)}
 .dstack{width:min(360px,100%);display:grid;gap:10px}
 .dstack .stack{height:14px;margin:0}
+.dr{display:grid;gap:5px}
+.dr>span{font-size:12px;font-weight:500;color:var(--olive)}
+.dstack .legend{margin-top:2px}
 .legend{display:flex;flex-wrap:wrap;gap:14px;margin-top:6px;font-size:12px;color:var(--muted)}
 .legend span{display:inline-flex;align-items:center;gap:6px}
 .legend span::before{content:"";width:9px;height:9px;border-radius:2px;background:var(--c)}
 .rv2{display:flex;gap:16px;align-items:center}
 .lt-card{display:flex;align-items:center;gap:10px;border-radius:14px;padding:12px 14px;background:var(--bg);border:1px solid var(--line)}
 .lt-card.dim svg{opacity:.6}
-.lt-card.dim .sk{background:rgba(49,44,33,.12)}
+.lt-card .rn{display:grid;gap:1px;font-size:13px;font-weight:600;color:var(--ink);white-space:nowrap}
+.lt-card .rn small{font-size:12px;font-weight:400;color:var(--muted)}
 .lt-card.hot{background:#fff1d6;border-color:rgba(227,70,8,.4)}
-.lt-card.hot .sk{background:rgba(227,70,8,.35)}
 .cal{position:relative;width:180px;border-radius:14px;overflow:hidden;background:#fff;border:1px solid var(--line)}
 .cal-h{padding:7px 12px;background:var(--sun);color:#1a0f00;font-size:13px;font-weight:600}
 .cal-g{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;padding:12px}
@@ -269,13 +277,16 @@
 .lead-row{display:flex;align-items:center;gap:12px;padding-bottom:14px;border-bottom:1px solid var(--line)}
 .lead-row .who{display:grid;flex:1;font-size:14px}
 .lead-row .who span{font-size:12px;color:var(--muted)}
-.lead-f{display:grid;grid-template-columns:104px 1fr;align-items:center;gap:10px;padding:10px 0;font-size:12px;color:var(--muted)}
+.lead-sr{margin:10px 0 2px}
+.lead-f{display:grid;grid-template-columns:104px minmax(0,1fr);align-items:start;gap:12px;padding:10px 0;font-size:12px;color:var(--muted)}
+.lead-k{padding-top:2px;line-height:1.4}
+.lead-v{font-size:13px;line-height:1.45;color:var(--ink);text-align:left}
 .lead-f+.lead-f{border-top:1px dashed var(--line)}
 
 /* seven questions: cover-flow reel. Without JS the seven cards are a plain grid. intel.js adds .is-live
    (one card at a time, prev/next, swipe) and, when the reel is wide enough, .is-wide (landscape hero + slats). */
 .qs-sec h2{max-width:760px}
-.cf{margin-top:clamp(28px,4vw,48px)}
+.cf{margin-top:clamp(24px,3vw,36px)}
 .cf-reel{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:20px}
 .cf-card{position:relative;border-radius:22px;background:#fff;border:1px solid var(--line);overflow:hidden}
 .cf-body{display:flex;flex-direction:column-reverse;height:100%}
@@ -326,40 +337,65 @@
 .js:not(.rm) .cf.is-wide .cf-card:not(.on) .cf-slat{transition:opacity .35s ease .18s,visibility 0s}
 
 /* decisions by team: settings-style vertical tabs, manual switching only. Without JS all six panels stack. */
-.vt{margin-top:clamp(32px,4vw,48px);background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.vt{margin-top:clamp(24px,3vw,36px);background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden}
 .vt-rail[hidden]{display:none}
 .vt-panels{display:grid;min-width:0}
-.vt-panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:clamp(20px,3vw,40px);align-items:center;padding:clamp(24px,3vw,40px);scroll-margin-top:calc(var(--head) + 24px)}
+.vt-panel{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,3vw,40px);align-items:center;padding:clamp(22px,2.6vw,36px);scroll-margin-top:calc(var(--head) + 24px)}
 .vt-panel+.vt-panel{border-top:1px solid var(--line)}
 .vt-panel:focus-visible{outline:2px solid var(--ember);outline-offset:-4px;border-radius:16px}
 .vt-k{display:block;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.vt-txt h3{margin-top:12px;font-size:clamp(24px,2.6vw,34px);line-height:1.12;max-width:460px}
-.vt-vis{display:grid;place-items:center;min-height:200px;padding:clamp(20px,2.6vw,36px);border-radius:14px;background:var(--bg2);border:1px solid var(--line)}
-.vt-vis .mk{width:100%;max-width:300px;background:#fff;border:1px solid var(--line);box-shadow:none}
+.vt-txt h3{margin-top:12px;font-size:clamp(24px,2.4vw,32px);line-height:1.12;max-width:460px}
+.vt-p{margin:14px 0 0;max-width:420px;font-size:16px;line-height:1.55;color:var(--olive)}
+/* sample readout: labelled rows inside the warm preview box */
+.vt-vis{display:grid;align-content:start;gap:12px;padding:clamp(18px,2vw,24px);border-radius:14px;background:var(--bg);border:1px solid var(--line);font-size:14px;line-height:1.4;color:var(--ink)}
+.ro-l{display:block;font-size:12px;letter-spacing:.04em;color:var(--muted)}
+.ro-h{font-size:15px;font-weight:600;color:var(--ink)}
+.rks{display:grid;gap:10px}
+.rk{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:baseline;font-size:13px;line-height:1.35;color:var(--ink)}
+.rk b{font-weight:600;font-size:12px;color:var(--olive);white-space:nowrap}
+.rk i{grid-column:1/-1;display:block;height:6px;width:var(--w);border-radius:999px;background:linear-gradient(90deg,#ff9d00,#ffcf7a)}
+.vt-vis .rk{font-size:14px}.vt-vis .rk b{font-size:13px}.vt-vis .rk i{height:8px}
+.ro-q{margin:2px 0 0;padding:2px 0 2px 12px;border-left:2px solid var(--ember);font-size:14px;line-height:1.45;font-style:italic;color:var(--olive)}
+.ro-t{margin:2px 0 0;padding:9px 12px;border-radius:10px;background:#fff1d6;border:1px solid rgba(255,157,0,.45);font-size:13px;font-weight:500;line-height:1.4;color:#6b3a00}
+.seg{display:flex;height:14px;border-radius:999px;overflow:hidden;gap:2px}
+.seg i{display:block;height:100%;background:var(--c)}
+.lg{display:grid;gap:7px}
+.lg-r{display:grid;grid-template-columns:10px minmax(0,1fr) auto;align-items:center;gap:10px;font-size:14px;color:var(--ink)}
+.lg-r i{width:10px;height:10px;border-radius:3px;background:var(--c)}
+.lg-r b{font-weight:600;font-variant-numeric:tabular-nums}
+.lg2{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px}
+.ac{display:grid}
+.ac-r{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12px;padding:10px 0}
+.ac-r+.ac-r{border-top:1px solid var(--line)}
+.ac-w{display:grid;gap:2px;font-size:14px}
+.ac-w span{font-size:13px;color:var(--olive)}
+.dec-s{background:#fff;border-color:rgba(49,44,33,.25);color:var(--olive)}
+.st{display:grid}
+.st-r{display:grid;grid-template-columns:72px minmax(0,1fr);align-items:baseline;gap:12px;padding:10px 0}
+.st-r+.st-r{border-top:1px solid var(--line)}
+.st-r b{font-family:Archivo,sans-serif;font-size:28px;font-weight:500;letter-spacing:-.02em;line-height:1;color:var(--ink)}
+.st-r span{font-size:14px;line-height:1.4;color:var(--olive)}
 .vt.is-live{display:grid;grid-template-columns:232px minmax(0,1fr)}
-.vt-rail{display:flex;flex-direction:column;gap:4px;padding:32px 0 32px 28px;border-right:1px solid var(--line);background:var(--bg)}
+.vt-rail{display:flex;flex-direction:column;gap:4px;padding:28px 0 28px 28px;border-right:1px solid var(--line);background:var(--bg)}
 .vt-tab{position:relative;display:flex;align-items:center;min-height:46px;padding:0 20px 0 22px;border:0;border-radius:0 8px 8px 0;background:none;font-size:15px;font-weight:500;color:var(--muted);text-align:left;cursor:pointer;transition:color .2s}
 .vt-tab::before{content:"";position:absolute;left:0;top:6px;bottom:6px;width:2px;border-radius:2px;background:var(--line);transition:background-color .2s}
 .vt-tab:hover{color:var(--ink)}
 .vt-tab[aria-selected="true"]{color:var(--ink);font-weight:600}
 .vt-tab[aria-selected="true"]::before{background:var(--ember)}
 .vt-tab:focus-visible{outline:2px solid var(--ember);outline-offset:-2px}
-.vt.is-live .vt-panel{grid-area:1/1;grid-template-columns:minmax(0,1fr);align-content:start;align-items:start;gap:24px;padding:clamp(28px,3.4vw,44px);border-top:0;visibility:hidden;opacity:0}
+.vt.is-live .vt-panel{grid-area:1/1;border-top:0;visibility:hidden;opacity:0}
 .vt.is-live .vt-panel.on{visibility:visible;opacity:1}
-.vt.is-live .vt-txt{padding-bottom:22px;border-bottom:1px solid var(--line)}
-.vt.is-live .vt-vis{min-height:250px}
-@media (min-width:901px){.vt.is-live .vt-vis .mk{max-width:320px;transform:scale(1.2)}}
 .js:not(.rm) .vt.is-live .vt-panel{transition:opacity .25s ease,visibility 0s linear .25s}
 .js:not(.rm) .vt.is-live .vt-panel.on{transition:opacity .25s ease,visibility 0s}
 
 /* then, who is worth calling back: flat warm editorial surface, plus a link index whose links show a
    floating preview on hover/focus (intel.js; fine pointers and wider screens only). */
-.then{border-radius:28px;background:var(--bg2);border:1px solid var(--line);padding:clamp(24px,5vw,64px)}
+.then{border-radius:28px;background:var(--bg2);border:1px solid var(--line);padding:clamp(24px,4vw,52px)}
 .then-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
 .then .btn{margin-top:26px}
 .then .li-lede{color:var(--ink2)}
 .then .lead-card{background:#fff;border:1px solid var(--line);box-shadow:0 1px 2px rgba(49,44,33,.05)}
-.lx{margin-top:clamp(36px,5vw,56px);padding-top:clamp(22px,3vw,30px);border-top:1px solid #dcd6c3;display:grid;grid-template-columns:180px minmax(0,1fr);gap:8px 40px}
+.lx{margin-top:clamp(28px,4vw,44px);padding-top:clamp(22px,3vw,30px);border-top:1px solid #dcd6c3;display:grid;grid-template-columns:180px minmax(0,1fr);gap:8px 40px}
 .lx-h{padding-top:15px;font-family:inherit;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .lx-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px}
 .lx-list li{border-bottom:1px solid #dcd6c3}
@@ -383,20 +419,23 @@
   .hero2,.says-head,.then-top{grid-template-columns:1fr}
   .fx-item{grid-template-columns:minmax(0,1fr)}
   .fx-item{gap:20px}
-  .vt-panel{grid-template-columns:minmax(0,1fr)}
+  .vt-panel,.vt.is-live .vt-panel{grid-template-columns:minmax(0,1fr);align-items:start;gap:20px}
   .vt-vis{justify-self:stretch}
 }
 @media (max-width:600px){
   .hero-art{min-height:440px;padding:20px}
   .win{width:88%}
   /* stack the "Real reason" card under the CRM window so it never covers the notes chip */
-  .hero-art{flex-direction:column;align-items:flex-start;justify-content:center}
-  .real{position:relative;right:auto;bottom:auto;align-self:flex-end;width:min(230px,78%);margin:-6px 2px 0 0}
+  .real{width:min(230px,78%);margin:-6px 2px 0 0}
   .fx-w{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
   .fx-rail{gap:6px}
   .fx-play{margin-top:-8px;padding:7px 12px}
   .fx.is-live .fx-cap{font-size:clamp(24px,7vw,30px)}
   .fx.is-live .fx-vis,.fx-vis{min-height:200px;padding:20px}
+  .rv2{gap:8px}
+  .lt-card{padding:10px 12px;gap:8px}
+  .lt-card .rn{white-space:normal}
+  .lt-card .rn small{max-width:84px}
 }
 @media (max-width:720px){
   /* stack each row as a card; explicit ARIA roles on the table keep its semantics when display changes */
@@ -418,8 +457,14 @@
   .vt-tab::before{display:none}
   .vt-tab[aria-selected="true"]{background:var(--ink);border-color:var(--ink);color:var(--cream)}
   .vt-tab:focus-visible{outline-offset:2px}
-  .vt.is-live .vt-panel,.vt-panel{padding:22px 20px 24px;gap:20px}
-  .vt.is-live .vt-vis,.vt-vis{min-height:190px;padding:20px}
+  .vt.is-live .vt-panel,.vt-panel{padding:22px 18px 22px;gap:18px}
+  .vt-vis{padding:16px}
+  .vt-p{font-size:15px}
+  .lg2{grid-template-columns:minmax(0,1fr)}
+  .st-r{grid-template-columns:60px minmax(0,1fr)}
+  .st-r b{font-size:24px}
+  .ac-r{grid-template-columns:auto minmax(0,1fr);row-gap:8px}
+  .ac-r .dec{grid-column:2;justify-self:start}
   .then{border-radius:22px}
   .lx{grid-template-columns:minmax(0,1fr)}
   .lx-h{padding-top:0}
@@ -444,8 +489,8 @@
           <div class="acct"><span class="av">HR</span><b>Harbour Retail</b></div>
           <div><span class="lbl">Lost reason</span><div class="field">Price<svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="#312c21" stroke-width="1.6"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></div></div>
           <span class="lbl">Notes</span>
-          <div class="note"><span class="sk" style="width:88%"></span><span class="sk" style="width:62%"></span></div>
-          <div class="note"><span class="sk" style="width:74%"></span><span class="chip hot">Champion left</span><span class="sk" style="width:80%"></span></div>
+          <div class="note"><p class="note-t">“Price came up, but the real issue was the missing integration.”</p></div>
+          <div class="note"><span class="chip hot">Champion left</span><p class="note-t">“Our champion left in week 6 and the new lead restarted the review.”</p></div>
         </div>
       </div>
       <div class="mk real">
@@ -520,9 +565,9 @@
           <div class="cf-body">
             <div class="cf-txt"><span class="cf-n">Question 02</span><h3>Why do customers leave?</h3><p>Churn you caused against churn they chose. Accounts still paying with usage gone flat.</p><span class="dec">Step in early</span></div>
             <div class="stage soft2 qart" aria-hidden="true"><div class="mk">
-        <div class="mk-h"><b>Usage</b><span class="chip hot">Still paying</span></div>
+        <div class="mk-h"><b>Northfield Clinics</b><span class="chip hot">Still paying</span></div>
         <svg class="spark" aria-hidden="true" viewBox="0 0 200 58" preserveAspectRatio="none"><path d="M0 40 C25 30 40 12 62 14 S96 30 112 44 S160 52 200 52" stroke="#e34608" stroke-width="2.2" fill="none"/><path d="M0 40 C25 30 40 12 62 14 S96 30 112 44 S160 52 200 52 L200 58 L0 58Z" fill="#ff9d00" fill-opacity=".14"/></svg>
-        <span class="chip">Never switched on</span>
+        <div class="mk-f"><span class="chip">Never switched on</span><span class="mk-n">Flat 42 days</span></div>
       </div></div>
           </div>
         </li>
@@ -531,10 +576,12 @@
           <div class="cf-body">
             <div class="cf-txt"><span class="cf-n">Question 03</span><h3>What should we build next?</h3><p>Features you lost deals over, priced. The customer's own words for the gap.</p><span class="dec">Rank the roadmap</span></div>
             <div class="stage soft3 qart" aria-hidden="true"><div class="mk">
-        <div class="quote">No multi-branch reporting</div>
-        <div class="stack" style="margin-top:14px"><i style="width:46%"></i><i style="width:30%"></i><i style="width:24%"></i></div>
-        <div class="stack" style="width:72%"><i style="width:50%"></i><i style="width:20%"></i><i style="width:30%"></i></div>
-        <div class="stack" style="width:44%"><i style="width:60%"></i><i style="width:25%"></i><i style="width:15%"></i></div>
+        <div class="quote">“We can’t roll out without multi-branch reporting.”</div>
+        <div class="rks" style="margin-top:12px">
+          <div class="rk"><span>No multi-branch reporting</span><b>5 lost deals</b><i style="--w:100%"></i></div>
+          <div class="rk"><span>Native ERP sync</span><b>4 lost deals</b><i style="--w:80%"></i></div>
+          <div class="rk"><span>Audit log export</span><b>2 lost deals</b><i style="--w:40%"></i></div>
+        </div>
       </div></div>
           </div>
         </li>
@@ -543,9 +590,9 @@
           <div class="cf-body">
             <div class="cf-txt"><span class="cf-n">Question 04</span><h3>Where do deals die?</h3><p>Losses and value by stage. Deals that stalled far past normal.</p><span class="dec">Fix the stage</span></div>
             <div class="stage soft2 qart" aria-hidden="true"><div class="mk fun">
-        <i style="width:100%"></i><i style="width:84%"></i>
-        <div class="fun-row"><i class="on" style="width:64%"></i><span class="chip hot">Stalled</span></div>
-        <i style="width:40%"></i><i style="width:24%"></i>
+        <i style="width:100%">Discovery</i><i style="width:86%">Demo</i>
+        <div class="fun-row"><i class="on" style="width:64%">Proposal</i><span class="chip hot">Stalled</span></div>
+        <i style="width:52%">Negotiation</i><i style="width:38%">Closed</i>
       </div></div>
           </div>
         </li>
@@ -554,8 +601,8 @@
           <div class="cf-body">
             <div class="cf-txt"><span class="cf-n">Question 05</span><h3>Who do we lose to?</h3><p>Revenue lost per rival. The stage where each one wins.</p><span class="dec">Know the rival</span></div>
             <div class="stage soft1 qart" aria-hidden="true"><div class="mk">
-        <div class="rival"><svg class="logo" aria-hidden="true" viewBox="0 0 28 28"><circle cx="14" cy="14" r="10" fill="none" stroke="#312c21" stroke-width="4"/></svg><span class="sk" style="max-width:90px"></span><span class="chip">In deals</span></div>
-        <div class="rival"><svg class="logo" aria-hidden="true" viewBox="0 0 28 28"><path d="M14 3 26 25H2Z" fill="#e34608"/></svg><span class="sk" style="max-width:70px"></span><span class="chip hot">Takes customers</span></div>
+        <div class="rival"><svg class="logo" aria-hidden="true" viewBox="0 0 28 28"><circle cx="14" cy="14" r="10" fill="none" stroke="#312c21" stroke-width="4"/></svg><span class="rn">Rival A</span><span class="chip">In deals</span></div>
+        <div class="rival"><svg class="logo" aria-hidden="true" viewBox="0 0 28 28"><path d="M14 3 26 25H2Z" fill="#e34608"/></svg><span class="rn">Rival B</span><span class="chip hot">Takes customers</span></div>
       </div></div>
           </div>
         </li>
@@ -619,18 +666,18 @@
         <li class="fx-item" id="fx-3">
           <div class="fx-txt"><span class="fx-k">Finding 03</span><p class="fx-cap">One number per missing feature, arguing for itself.</p></div>
           <div class="fx-vis" aria-hidden="true"><div class="fx-d"><div class="dstack">
-            <div class="stack"><i style="width:44%"></i><i style="width:34%"></i><i style="width:22%"></i></div>
-            <div class="stack" style="width:70%"><i style="width:40%"></i><i style="width:35%"></i><i style="width:25%"></i></div>
-            <div class="stack" style="width:42%"><i style="width:55%"></i><i style="width:20%"></i><i style="width:25%"></i></div>
+            <div class="dr"><span>Native ERP sync</span><div class="stack"><i style="width:44%"></i><i style="width:34%"></i><i style="width:22%"></i></div></div>
+            <div class="dr"><span>Role-based permissions</span><div class="stack" style="width:70%"><i style="width:40%"></i><i style="width:35%"></i><i style="width:25%"></i></div></div>
+            <div class="dr"><span>Audit log export</span><div class="stack" style="width:42%"><i style="width:55%"></i><i style="width:20%"></i><i style="width:25%"></i></div></div>
             <div class="legend"><span style="--c:#ff9d00">Deals</span><span style="--c:#e34608">Customers</span><span style="--c:#ffd28a">Win-backs</span></div>
           </div></div></div>
         </li>
         <li class="fx-item" id="fx-4">
           <div class="fx-txt"><span class="fx-k">Finding 04</span><p class="fx-cap">The rival you assume, and the one taking your customers.</p></div>
           <div class="fx-vis" aria-hidden="true"><div class="fx-d"><div class="rv2">
-            <span class="lt-card dim"><svg width="22" height="22" viewBox="0 0 28 28"><circle cx="14" cy="14" r="10" fill="none" stroke="#5e594a" stroke-width="4"/></svg><span class="sk" style="width:56px"></span></span>
+            <span class="lt-card dim"><svg width="22" height="22" viewBox="0 0 28 28"><circle cx="14" cy="14" r="10" fill="none" stroke="#5e594a" stroke-width="4"/></svg><span class="rn">Rival A<small>The one you assume</small></span></span>
             <svg width="26" height="12" viewBox="0 0 26 12" fill="none" stroke="#e34608" stroke-width="1.6"><path d="M0 6h23M18 1.5 23 6l-5 4.5"/></svg>
-            <span class="lt-card hot"><svg width="22" height="22" viewBox="0 0 28 28"><path d="M14 3 26 25H2Z" fill="#e34608"/></svg><span class="sk" style="width:56px"></span></span>
+            <span class="lt-card hot"><svg width="22" height="22" viewBox="0 0 28 28"><path d="M14 3 26 25H2Z" fill="#e34608"/></svg><span class="rn">Rival B<small>Taking customers</small></span></span>
           </div></div></div>
         </li>
         <li class="fx-item" id="fx-5">
@@ -656,28 +703,76 @@
       </div>
       <div class="vt-panels">
         <div class="vt-panel" id="team-product">
-          <div class="vt-txt"><span class="vt-k">Product</span><h3>Which feature to build next.</h3></div>
-          <div class="vt-vis"><div class="mk"><div class="bars" style="margin:0"><div class="bar">Next<i style="--w:90%"></i></div><div class="bar mute">&nbsp;<i style="--w:56%"></i></div><div class="bar mute">&nbsp;<i style="--w:30%"></i></div></div></div></div>
+          <div class="vt-txt"><span class="vt-k">Product</span><h3>Which feature to build next.</h3><p class="vt-p">See which missing features cost you the most lost deals and churned accounts, in the buyer’s own words, so the roadmap follows lost revenue.</p></div>
+          <div class="vt-vis"><span class="ro-l">Sample readout</span>
+            <b class="ro-h">Top missing features by lost deals</b>
+            <div class="rks">
+              <div class="rk"><span>Native ERP sync</span><b>6 lost deals</b><i style="--w:100%"></i></div>
+              <div class="rk"><span>Role-based permissions</span><b>4 lost deals</b><i style="--w:67%"></i></div>
+              <div class="rk"><span>Audit log export</span><b>3 lost deals</b><i style="--w:50%"></i></div>
+            </div>
+            <p class="ro-q">“We loved the workflow, but without ERP sync ops couldn’t sign off.”</p>
+          </div>
         </div>
         <div class="vt-panel" id="team-pricing">
-          <div class="vt-txt"><span class="vt-k">Pricing</span><h3>Price problem, or value problem?</h3></div>
-          <div class="vt-vis"><div class="mk"><div class="mk-h"><b>Usage</b><span class="chip hot">Unused</span></div><div class="split"><i style="width:18%"></i><i style="width:82%"></i></div></div></div>
+          <div class="vt-txt"><span class="vt-k">Pricing</span><h3>Price problem, or value problem?</h3><p class="vt-p">Separate the deals truly lost on price from the ones logged as “Price” that were really a missing capability or a departed champion.</p></div>
+          <div class="vt-vis"><span class="ro-l">Sample readout</span>
+            <b class="ro-h">Logged as “Price” in CRM: 18 deals</b>
+            <div class="seg"><i style="width:27.8%;--c:#ff9d00"></i><i style="width:50%;--c:#e34608"></i><i style="width:22.2%;--c:#ffd28a"></i></div>
+            <div class="lg">
+              <div class="lg-r"><i style="--c:#ff9d00"></i><span>Actual price gap</span><b>5</b></div>
+              <div class="lg-r"><i style="--c:#e34608"></i><span>Missing capability</span><b>9</b></div>
+              <div class="lg-r"><i style="--c:#ffd28a"></i><span>Champion left</span><b>4</b></div>
+            </div>
+            <p class="ro-t">13 of 18 were not really about price.</p>
+          </div>
         </div>
         <div class="vt-panel" id="team-sales">
-          <div class="vt-txt"><span class="vt-k">Sales</span><h3>Which stage to redesign.</h3></div>
-          <div class="vt-vis"><div class="mk fun"><i style="width:100%"></i><div class="fun-row"><i class="on" style="width:70%"></i><span class="chip hot">Redesign</span></div><i style="width:46%"></i><i style="width:28%"></i></div></div>
+          <div class="vt-txt"><span class="vt-k">Sales</span><h3>Which stage to redesign.</h3><p class="vt-p">See where late-stage deals stall or go to a rival, and which objections your team keeps meeting, so you fix the stage and the talk track.</p></div>
+          <div class="vt-vis"><span class="ro-l">Sample readout</span>
+            <b class="ro-h">Where late-stage deals go</b>
+            <div class="rks">
+              <div class="rk"><span>Lost to Rival A on rollout speed</span><b>5 deals</b><i style="--w:100%"></i></div>
+              <div class="rk"><span>Stalled after security review</span><b>4 deals</b><i style="--w:80%"></i></div>
+            </div>
+            <p class="ro-t">Talk track: lead with the rollout plan and security pack.</p>
+          </div>
         </div>
         <div class="vt-panel" id="team-cs">
-          <div class="vt-txt"><span class="vt-k">Customer success</span><h3>Which accounts to call now.</h3></div>
-          <div class="vt-vis"><div class="mk"><div class="acct"><span class="av">FF</span><b>Falcon Freight</b></div><div style="margin-top:12px"><span class="dec">Step in early</span></div></div></div>
+          <div class="vt-txt"><span class="vt-k">Customer success</span><h3>Which accounts to call now.</h3><p class="vt-p">Spot live payers whose usage has gone flat or whose champion has left, before the renewal, and know who to call first.</p></div>
+          <div class="vt-vis"><span class="ro-l">Sample readout</span>
+            <b class="ro-h">Accounts to call first</b>
+            <div class="ac">
+              <div class="ac-r"><span class="av">NC</span><span class="ac-w"><b>Northfield Clinics</b><span>Usage flat 42 days · renewal in 60 days</span></span><span class="dec">Call now</span></div>
+              <div class="ac-r"><span class="av">HR</span><span class="ac-w"><b>Harbour Retail</b><span>Champion left · new VP Ops joined</span></span><span class="dec dec-s">This week</span></div>
+            </div>
+            <p class="ro-t">Both still paying; reach out before renewal talks start.</p>
+          </div>
         </div>
         <div class="vt-panel" id="team-forecasting">
-          <div class="vt-txt"><span class="vt-k">Forecasting</span><h3>How much pipeline is already dead.</h3></div>
-          <div class="vt-vis"><div class="mk"><div class="pipe" aria-hidden="true"><i style="height:90%"></i><i class="dead" style="height:70%"></i><i style="height:76%"></i><i class="dead" style="height:52%"></i><i class="dead" style="height:64%"></i><i style="height:40%"></i></div><span class="chip ink">Close or kill</span></div></div>
+          <div class="vt-txt"><span class="vt-k">Forecasting</span><h3>How much pipeline is already dead.</h3><p class="vt-p">See which open deals have sat in a stage far past the point where deals usually die, so the forecast counts only what is still alive.</p></div>
+          <div class="vt-vis"><span class="ro-l">Sample readout</span>
+            <b class="ro-h">Pipeline past the stall point</b>
+            <div class="st">
+              <div class="st-r"><b>74%</b><span>of deals in Proposal stage for more than 28 days end close-lost</span></div>
+              <div class="st-r"><b>3</b><span>open deals are past that stall threshold right now</span></div>
+            </div>
+            <p class="ro-t">Close or kill: review those 3 before the forecast call.</p>
+          </div>
         </div>
         <div class="vt-panel" id="team-board">
-          <div class="vt-txt"><span class="vt-k">Board</span><h3>Why we missed, backed by evidence.</h3></div>
-          <div class="vt-vis"><div class="mk"><span class="lbl">Churn</span><div class="split"><i style="width:58%"></i><i style="width:42%"></i></div><div class="split-l"><span>Preventable</span><span>Structural</span></div></div></div>
+          <div class="vt-txt"><span class="vt-k">Board</span><h3>Why we missed, backed by evidence.</h3><p class="vt-p">A quarterly breakdown of losses by verified root cause, with the win-back pipeline attached, so the miss is explained with evidence.</p></div>
+          <div class="vt-vis"><span class="ro-l">Sample readout</span>
+            <b class="ro-h">Losses by verified root cause, last quarter</b>
+            <div class="seg"><i style="width:38%;--c:#e34608"></i><i style="width:27%;--c:#ff9d00"></i><i style="width:19%;--c:#ffd28a"></i><i style="width:16%;--c:#cdc6b2"></i></div>
+            <div class="lg lg2">
+              <div class="lg-r"><i style="--c:#e34608"></i><span>Product gaps</span><b>38%</b></div>
+              <div class="lg-r"><i style="--c:#ff9d00"></i><span>Champion turnover</span><b>27%</b></div>
+              <div class="lg-r"><i style="--c:#ffd28a"></i><span>True price</span><b>19%</b></div>
+              <div class="lg-r"><i style="--c:#cdc6b2"></i><span>Timing / other</span><b>16%</b></div>
+            </div>
+            <p class="ro-t">Win-back pipeline: 7 accounts worth reopening.</p>
+          </div>
         </div>
       </div>
     </div>
@@ -690,10 +785,11 @@
       <div class="then-top">
       <div class="mk lead-card">
         <div class="lead-row"><span class="av">HR</span><span class="who"><b>Harbour Retail</b><span>Champion left</span></span><span class="dec">Winnable</span></div>
-        <div class="lead-f">Why now<span class="sk" style="width:86%"></span></div>
-        <div class="lead-f">Who to contact<span class="sk" style="width:62%"></span></div>
-        <div class="lead-f">Opening line<span class="sk" style="width:92%"></span></div>
-        <div class="lead-f">Objections<span class="sk" style="width:74%"></span></div>
+        <span class="ro-l lead-sr">Sample readout</span>
+        <div class="lead-f"><span class="lead-k">Why now</span><span class="lead-v">New VP Ops joined 6 weeks ago; current contract renews next quarter.</span></div>
+        <div class="lead-f"><span class="lead-k">Who to contact</span><span class="lead-v">Incoming VP Operations + former technical evaluator.</span></div>
+        <div class="lead-f"><span class="lead-k">Opening line</span><span class="lead-v">“When we spoke in March, the ERP integration was the blocker — it’s live now.”</span></div>
+        <div class="lead-f"><span class="lead-k">Objections</span><span class="lead-v">Switching effort and rollout time; lead with the 2-week onboarding plan.</span></div>
       </div>
       <div class="rv" data-motion>
         <h2 id="then-title">Then, who is worth calling back</h2>
