@@ -7,14 +7,14 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-L0TV23B7ZS"></script>
 <script defer src="/analytics.js"></script>
 <script defer src="/assets/consent.js"></script>
-<title>How it works · Intellible</title>
-<meta name="description" content="Five stages, from your CRM to a ranked call list of the lost customers and deals worth winning back.">
+<title>How Intellible works</title>
+<meta name="description" content="See how Intellible goes from your CRM data to clear answers in Slack and a ranked list of accounts worth winning back.">
 <link rel="canonical" href="https://www.intellible.io/how-it-works">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.intellible.io/how-it-works">
 <meta property="og:site_name" content="Intellible">
-<meta property="og:title" content="How it works · Intellible">
-<meta property="og:description" content="Five stages, from your CRM to a ranked call list of the lost customers and deals worth winning back.">
+<meta property="og:title" content="How Intellible works">
+<meta property="og:description" content="See how Intellible goes from your CRM data to clear answers in Slack and a ranked list of accounts worth winning back.">
 <meta property="og:image" content="https://www.intellible.io/og-v2.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#fbfaf6">
@@ -30,8 +30,8 @@
    "@type": "WebPage",
    "@id": "https://www.intellible.io/how-it-works#page",
    "url": "https://www.intellible.io/how-it-works",
-   "name": "How it works · Intellible",
-   "description": "Five stages, from your CRM to a ranked call list of the lost customers and deals worth winning back.",
+   "name": "How Intellible works",
+   "description": "See how Intellible goes from your CRM data to clear answers in Slack and a ranked list of accounts worth winning back.",
    "isPartOf": {
     "@id": "https://www.intellible.io/#site"
    },
@@ -48,44 +48,44 @@
   {
    "@type": "HowTo",
    "@id": "https://www.intellible.io/how-it-works#howto",
-   "name": "How a win-back audit works",
-   "description": "Five stages, from your CRM to a list your team can call. Churned customers and closed-lost deals, side by side.",
+   "name": "From your CRM to the accounts worth winning back",
+   "description": "Intellible works through your lost deals and past customers together, so you can see why you lost them and who to go back to.",
    "inLanguage": "en-GB",
    "step": [
     {
      "@type": "HowToStep",
      "position": 1,
-     "name": "Connect",
+     "name": "Connect HubSpot or upload a file",
      "url": "https://www.intellible.io/how-it-works#connect",
-     "text": "Connect your CRM. Or upload a CSV or Excel file. Lost deals and churned accounts, in one go."
+     "text": "HubSpot connects in one click with read-only access, and you can send a CSV or Excel export if you use another CRM."
     },
     {
      "@type": "HowToStep",
      "position": 2,
-     "name": "Research",
-     "url": "https://www.intellible.io/how-it-works#research",
-     "text": "We research every lost account and deal. Notes, deal path, usage and the reason they left, checked by two witnesses."
+     "name": "Add product usage if you have it",
+     "url": "https://www.intellible.io/how-it-works#usage",
+     "text": "Monthly totals from BigQuery, Snowflake, PostHog or Mixpanel (paid plans) help show whether customers were really using your product before they left."
     },
     {
      "@type": "HowToStep",
      "position": 3,
-     "name": "Rank",
-     "url": "https://www.intellible.io/how-it-works#rank",
-     "text": "Each one gets a score. And the reasons behind it."
+     "name": "Find the real reasons",
+     "url": "https://www.intellible.io/how-it-works#research",
+     "text": "Intellible compares the lost reason in your CRM with the notes, deal history and usage, then shows you what the evidence suggests."
     },
     {
      "@type": "HowToStep",
      "position": 4,
-     "name": "Deliver",
-     "url": "https://www.intellible.io/how-it-works#deliver",
-     "text": "The list lands where your team works. In your CRM or as a file, with churn reasons and missing features."
+     "name": "Ask questions in Slack",
+     "url": "https://www.intellible.io/how-it-works#slack",
+     "text": "Your team can ask @intellible why deals or customers were lost and get an answer with proof and one change to try."
     },
     {
      "@type": "HowToStep",
      "position": 5,
-     "name": "Win-back calling",
-     "url": "https://www.intellible.io/how-it-works#calling",
-     "text": "Calls in your name. From your numbers, only with your approval, booked with your team. Coming soon"
+     "name": "Work through your Winnable List",
+     "url": "https://www.intellible.io/how-it-works#deliver",
+     "text": "You get a ready-to-use Excel file that ranks who to go back to, with what changed, who to contact and how to open the conversation."
     }
    ]
   },
@@ -131,151 +131,183 @@
 
 <main id="main" tabindex="-1">
 <style>
-.strip{margin-top:52px;border-radius:24px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));overflow:hidden}
-.strip a{padding:20px 22px 24px;display:flex;flex-direction:column;gap:34px;border-left:1px solid rgba(205,201,181,.55);transition:background .2s}
+.strip{margin-top:44px;border-radius:24px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));overflow:hidden}
+.strip a{padding:18px 18px 22px;display:flex;flex-direction:column;gap:28px;border-left:1px solid rgba(205,201,181,.55);transition:background .2s}
 .strip a:first-child{border-left:0}
 .strip a:hover{background:rgba(255,255,255,.5)}
 .strip small{font-size:13px;color:var(--muted)}
-.strip .disp{font-size:20px}
-.soon{display:inline-block;margin-top:8px;font-size:12px;font-weight:600;color:#6b3a00;background:rgba(255,157,0,.14);padding:4px 9px;border-radius:999px}
+.strip .disp{font-size:18px;line-height:1.2}
+.soon{display:inline-block;margin-top:8px;font-size:12px;font-weight:600;color:#6b3a00;background:#fff1d6;padding:4px 9px;border-radius:999px}
+.hiw-lab{display:inline-block;margin-top:18px;font-size:13px;font-weight:500;color:var(--olive);padding:5px 12px;border-radius:999px;background:rgba(255,255,255,.7);border:1px solid var(--line)}
+@media (max-width:1000px){.strip{grid-template-columns:repeat(3,minmax(0,1fr))}.strip a:nth-child(4){border-left:0}.strip a:nth-child(n+4){border-top:1px solid rgba(205,201,181,.55)}}
 @media (max-width:900px){.strip{grid-template-columns:1fr}.strip a{flex-direction:row;justify-content:space-between;align-items:center;gap:12px;border-left:0;border-top:1px solid rgba(205,201,181,.55)}.strip a:first-child{border-top:0}}
 </style>
 <section class="screen" aria-labelledby="hiw-title">
   <div class="wrap">
-    <h1 id="hiw-title">How a win-back audit works</h1>
-    <p class="lead" style="font-size:18px;max-width:640px">Five stages, from your CRM to a list your team can call. Churned customers and closed-lost deals, side by side.</p>
-    <nav class="strip gl" aria-label="Stages">
-      <a href="#connect"><small>01</small><span class="disp">Connect</span></a>
-      <a href="#research"><small>02</small><span class="disp">Research</span></a>
-      <a href="#rank"><small>03</small><span class="disp">Rank</span></a>
-      <a href="#deliver"><small>04</small><span class="disp">Deliver</span></a>
-      <a href="#calling"><small>05</small><span><span class="disp">Win-back calling</span><br><span class="soon">Coming soon</span></span></a>
+    <h1 id="hiw-title">From your CRM to the accounts worth winning back</h1>
+    <p class="lead" style="font-size:18px;max-width:640px">Intellible works through your lost deals and past customers together, so you can see why you lost them and who to go back to.</p>
+    <span class="hiw-lab">All examples: Sample B2B company</span>
+    <nav class="strip gl" aria-label="Steps">
+      <a href="#connect"><small>01</small><span class="disp">Connect HubSpot or upload a file</span></a>
+      <a href="#usage"><small>02</small><span class="disp">Add product usage if you have it</span></a>
+      <a href="#research"><small>03</small><span class="disp">Find the real reasons</span></a>
+      <a href="#slack"><small>04</small><span class="disp">Ask questions in Slack</span></a>
+      <a href="#deliver"><small>05</small><span class="disp">Work through your Winnable List</span></a>
+      <a href="#calling"><small>Next</small><span><span class="disp">Win-back calling</span><br><span class="soon">Coming soon</span></span></a>
     </nav>
   </div>
 </section>
-
 <style>
 .flow{display:grid;grid-template-columns:240px minmax(0,1fr);gap:64px;padding:0 var(--pad);max-width:calc(1168px + 2 * var(--pad));margin:0 auto}
-.side{position:sticky;top:calc(var(--head) + 80px);align-self:start;height:max-content;margin-top:calc(var(--head) + 80px);border-top:1px solid var(--line)}
-.side a{display:block;padding:13px 0;border-bottom:1px solid var(--line);font-size:16px;font-weight:500;color:var(--muted);transition:color .25s}
+.side{position:sticky;top:calc(var(--head) + 80px);align-self:start;height:max-content;margin-top:calc(var(--head) + 64px);border-top:1px solid var(--line)}
+.side a{display:block;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px;font-weight:500;line-height:1.35;color:var(--muted);transition:color .25s}
 .side a.on{color:var(--ink);font-weight:600}
-.flow .screen{padding-left:0;padding-right:0}
-.claim{margin:0;max-width:540px;font-size:clamp(20px,2vw,24px);line-height:1.3;letter-spacing:-.01em;color:var(--ink)}
-h2.claim{font-family:inherit;font-weight:inherit;text-wrap:wrap}
-.claim span{color:var(--muted)}
-.svis{margin-top:32px;height:clamp(380px,58svh,520px)}
+.flow .screen{padding-left:0;padding-right:0;padding-top:clamp(56px,7vw,96px);padding-bottom:0;min-height:0}
+.flow .screen:last-child{padding-bottom:clamp(56px,7vw,96px)}
+.claim{margin:0;max-width:640px;font-size:clamp(24px,2.4vw,30px);line-height:1.2;letter-spacing:-.015em;color:var(--ink)}
+.claim small{display:block;margin-bottom:10px;font-family:"Inter Tight",sans-serif;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.claim-sub{margin:12px 0 0;max-width:600px;font-size:17px;line-height:1.55;color:var(--olive)}
+.svis{margin-top:28px;height:clamp(360px,52svh,460px)}
 .svis .card{position:absolute;border-radius:22px;padding:20px 22px}
+.svis .smp{position:absolute;top:14px;right:16px;z-index:2;font-size:12px;font-weight:500;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.85);color:var(--olive)}
 .row{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid rgba(255,255,255,.55);font-size:13px;color:var(--olive)}
 .row span:last-child{text-align:right}
+.row b{font-weight:600;color:var(--ink)}
+.tch{display:inline-flex;font-size:12px;padding:5px 11px;border-radius:999px;background:rgba(255,255,255,.7);border:1px solid rgba(255,255,255,.9);color:var(--ink)}
+.sl-q{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--ink)}
+.sl-av{flex:none;width:30px;height:30px;border-radius:8px;display:grid;place-items:center;font:600 13px/1 Archivo,sans-serif}
+.sl-f{margin-top:12px;display:grid;gap:8px}
+.sl-f div{font-size:13px;line-height:1.45;color:var(--olive)}
+.sl-f b{display:block;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .tabs{display:none}
 @media (max-width:900px){
   .flow{grid-template-columns:1fr;gap:0}
   .side{display:none}
-  .tabs{display:flex;gap:6px;position:sticky;top:var(--head);z-index:10;overflow-x:auto;padding:10px var(--pad);background:rgba(251,250,246,.85);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);scrollbar-width:none}
+  .tabs{display:flex;gap:6px;position:sticky;top:var(--head);z-index:10;overflow-x:auto;padding:10px var(--pad);background:rgba(251,250,246,.92);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);scrollbar-width:none}
   .tabs a{flex:none;font-size:14px;font-weight:500;padding:8px 14px;border-radius:999px;color:var(--muted)}
   .tabs a.on{background:var(--ink);color:var(--cream)}
-  .svis{height:auto;min-height:460px}
+  .svis{height:auto;min-height:440px}
   .svis .card{left:14px!important;right:14px!important;width:auto!important}
+  .claim-sub{font-size:16px}
 }
 </style>
-<nav class="tabs" aria-label="Stages">
-  <a href="#connect" data-stage-link>Connect</a><a href="#research" data-stage-link>Research</a><a href="#rank" data-stage-link>Rank</a><a href="#deliver" data-stage-link>Deliver</a><a href="#calling" data-stage-link>Win-back calling</a>
+<nav class="tabs" aria-label="Steps">
+  <a href="#connect" data-stage-link>Connect</a><a href="#usage" data-stage-link>Product usage</a><a href="#research" data-stage-link>Real reasons</a><a href="#slack" data-stage-link>Slack</a><a href="#deliver" data-stage-link>Winnable List</a><a href="#calling" data-stage-link>Win-back calling</a>
 </nav>
 <div class="flow">
-  <nav class="side" aria-label="Stages">
-    <a href="#connect" data-stage-link>Connect</a>
-    <a href="#research" data-stage-link>Research</a>
-    <a href="#rank" data-stage-link>Rank</a>
-    <a href="#deliver" data-stage-link>Deliver</a>
+  <nav class="side" aria-label="Steps">
+    <a href="#connect" data-stage-link>1. Connect HubSpot or upload a file</a>
+    <a href="#usage" data-stage-link>2. Add product usage</a>
+    <a href="#research" data-stage-link>3. Find the real reasons</a>
+    <a href="#slack" data-stage-link>4. Ask questions in Slack</a>
+    <a href="#deliver" data-stage-link>5. Work through your Winnable List</a>
     <a href="#calling" data-stage-link>Win-back calling · soon</a>
   </nav>
   <div>
-    <section class="screen" id="connect" data-stage aria-label="Connect">
-      <h2 class="claim">Connect your CRM. <span>Or upload a CSV or Excel file. Lost deals and churned accounts, in one go.</span></h2>
+    <section class="screen" id="connect" data-stage aria-labelledby="s1-t">
+      <h2 class="claim" id="s1-t"><small>Step 1</small>Connect HubSpot or upload a file</h2>
+      <p class="claim-sub">HubSpot connects in one click with read-only access, and you can send a CSV or Excel export if you use another CRM.</p>
       <div class="svis stage warm1">
-        <div class="card g" style="top:44px;left:6%;width:40%">
-          <div style="font-size:15px;font-weight:600">Connect your CRM</div>
-          <div style="margin-top:14px;height:38px;border-radius:999px;background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.8)"></div>
-          <div style="margin-top:10px;height:40px;border-radius:999px;background:var(--ink);color:var(--cream);font-size:13px;display:grid;place-items:center">Connect</div>
-          <div style="margin-top:14px;height:64px;border-radius:16px;border:1px dashed rgba(49,44,33,.35);display:grid;place-items:center;font-size:12px;color:var(--olive)">or upload CSV / Excel</div>
+        <span class="smp">Sample B2B company</span>
+        <div class="card g" style="top:52px;left:6%;width:40%">
+          <div style="font-size:15px;font-weight:600">Connect HubSpot</div>
+          <div style="margin-top:6px;font-size:13px;color:var(--olive)">Read-only access</div>
+          <div style="margin-top:14px;height:40px;border-radius:999px;background:var(--ink);color:var(--cream);font-size:13px;display:grid;place-items:center">Connect HubSpot</div>
+          <div style="margin-top:14px;height:64px;border-radius:16px;border:1px dashed rgba(49,44,33,.35);display:grid;place-items:center;font-size:12px;color:var(--olive)">or upload a CSV or Excel file</div>
         </div>
-        <div class="card g" style="top:110px;left:52%;width:42%">
-          <div class="lbl">MAPPED FROM YOUR EXPORT</div>
-          <div class="row" style="margin-top:10px"><span>Account name</span><span>Company</span></div>
-          <div class="row"><span>Stage</span><span>Deal stage</span></div>
-          <div class="row"><span>Closed lost reason</span><span>Reason on file</span></div>
-          <div class="row"><span>Notes</span><span>Call and email notes</span></div>
+        <div class="card g" style="top:118px;left:52%;width:42%">
+          <div class="lbl">FIELDS INTELLIBLE FOUND</div>
+          <div class="row" style="margin-top:10px"><span>Lost reason</span><span>Closed lost reason</span></div>
+          <div class="row"><span>Churn date</span><span>Cancellation date</span></div>
+          <div class="row"><span>Notes</span><span>Call and meeting notes</span></div>
           <div class="row"><span>Amount</span><span>Annual value</span></div>
         </div>
       </div>
     </section>
-
-    <section class="screen" id="research" data-stage aria-label="Research">
-      <h2 class="claim">We research every lost account and deal. <span>Notes, deal path, usage and the reason they left, checked by two witnesses.</span></h2>
+    <section class="screen" id="usage" data-stage aria-labelledby="s2-t">
+      <h2 class="claim" id="s2-t"><small>Step 2</small>Add product usage if you have it</h2>
+      <p class="claim-sub">Monthly totals from BigQuery, Snowflake, PostHog or Mixpanel (paid plans) help show whether customers were really using your product before they left.</p>
       <div class="svis stage warm2">
-        <div class="card g" style="top:44px;left:6%;width:88%">
-          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;align-items:baseline"><span class="disp" style="font-size:20px">Bridgeport Logistics</span><span style="font-size:12px;color:var(--olive)">Lost 14 Mar · AED 96,000 a year</span></div>
+        <span class="smp">Sample B2B company</span>
+        <div class="card g" style="top:52px;left:6%;width:88%">
+          <div style="display:flex;flex-wrap:wrap;gap:8px"><span class="tch">BigQuery</span><span class="tch">Snowflake</span><span class="tch">PostHog</span><span class="tch">Mixpanel (paid plans)</span></div>
+          <div class="lbl" style="margin-top:18px">MONTHLY ACTIVE USERS, LAST 3 MONTHS BEFORE LEAVING</div>
+          <div class="row" style="margin-top:8px"><span><b>Falcon Freight</b></span><span>42 · 18 · 3</span></div>
+          <div class="row"><span><b>Northfield Clinics</b></span><span>36 · 34 · 31</span></div>
+          <div class="row"><span><b>Harbour Retail</b></span><span>12 · 4 · 0</span></div>
+        </div>
+        <div class="card g" style="bottom:36px;left:16%;width:70%;padding:14px 18px;font-size:14px;color:var(--ink)">Monthly totals for each account only, never raw events.</div>
+      </div>
+    </section>
+    <section class="screen" id="research" data-stage aria-labelledby="s3-t">
+      <h2 class="claim" id="s3-t"><small>Step 3</small>Find the real reasons</h2>
+      <p class="claim-sub">Intellible compares the lost reason in your CRM with the notes, deal history and usage, then shows you what the evidence suggests.</p>
+      <div class="svis stage warm1">
+        <span class="smp">Sample B2B company</span>
+        <div class="card g" style="top:52px;left:6%;width:88%">
+          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;align-items:baseline"><span class="disp" style="font-size:20px">A lost deal</span><span style="font-size:12px;color:var(--olive)">$40,000 a year</span></div>
           <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;margin-top:18px">
-            <div><div class="lbl">WITNESS 1 · THE NOTES</div><div style="margin-top:8px;font-size:16px;line-height:1.35;color:var(--ink)">"We went with a cheaper rival. They came in lower per transaction."</div></div>
-            <div><div class="lbl">WITNESS 2 · THE DEAL PATH</div><div class="row" style="margin-top:8px"><span>Discovery</span><span>22 Jan</span></div><div class="row"><span>Demo</span><span>5 Feb</span></div><div class="row"><span>Stalled after demo, 29 days</span><span>6 Feb</span></div><div class="row"><span>Lost</span><span>14 Mar</span></div></div>
+            <div><div class="lbl">WHAT YOUR CRM SAYS</div><div style="margin-top:8px;font-size:18px;line-height:1.35;color:var(--ink)">Price</div><div class="lbl" style="margin-top:16px">WHAT THE EVIDENCE SUGGESTS</div><div style="margin-top:8px;font-size:18px;line-height:1.35;color:var(--ink)">The notes point to a missing integration</div></div>
+            <div><div class="lbl">DEAL HISTORY</div><div class="row" style="margin-top:8px"><span>Discovery</span><span>22 Jan</span></div><div class="row"><span>Demo</span><span>5 Feb</span></div><div class="row"><span>Stalled after demo, 29 days</span><span>6 Feb</span></div><div class="row"><span>Lost</span><span>14 Mar</span></div></div>
           </div>
         </div>
-        <div class="card g" style="bottom:40px;left:16%;width:70%;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;padding:14px 18px"><span style="font-size:15px;font-weight:500">Price. Went with a cheaper rival.</span><span style="font-size:12px;padding:6px 12px;border-radius:999px;background:var(--ink);color:var(--cream)">Both witnesses agree</span></div>
       </div>
     </section>
-
-    <section class="screen" id="rank" data-stage aria-label="Rank">
-      <h2 class="claim">Each one gets a score. <span>And the reasons behind it.</span></h2>
-      <div class="svis stage warm1">
-        <div class="card g" style="top:44px;left:6%;width:58%">
-          <div style="display:flex;justify-content:space-between;align-items:center"><span class="disp" style="font-size:20px">Falcon Freight</span><span class="disp" style="font-size:34px;color:#c54616">92</span></div>
-          <div class="row" style="margin-top:12px"><span>Why they left</span><span>Price rise at renewal</span></div>
-          <div class="row"><span>How sure</span><span>Confirmed: notes and usage agree</span></div>
-          <div class="row"><span>What changed</span><span>New pricing tier fits them</span></div>
-          <div class="row"><span>Signals counted</span><span>2, both after they left</span></div>
-          <div class="row"><span>Who to call</span><span>Head of Operations</span></div>
-        </div>
-        <div class="card g" style="bottom:40px;left:36%;width:56%;padding:14px 18px"><div style="font-size:12px;color:var(--muted)">Suggested angle</div><div style="margin-top:4px;font-size:14px;line-height:1.4;color:var(--ink)">You left over renewal pricing. That has changed.</div></div>
-      </div>
-    </section>
-
-    <section class="screen" id="deliver" data-stage aria-label="Deliver">
-      <h2 class="claim">The list lands where your team works. <span>In your CRM or as a file, with churn reasons and missing features.</span></h2>
+    <section class="screen" id="slack" data-stage aria-labelledby="s4-t">
+      <h2 class="claim" id="s4-t"><small>Step 4</small>Ask questions in Slack</h2>
+      <p class="claim-sub">Your team can ask @intellible why deals or customers were lost and get an answer with proof and one change to try.</p>
       <div class="svis stage warm3">
-        <div class="card g" style="top:44px;left:6%;width:88%;padding:18px 22px">
-          <div style="display:flex;flex-wrap:wrap;gap:4px 8px;padding-bottom:10px;font-size:13px"><b style="font-weight:600">Your CRM</b><span style="color:var(--muted)">View: Win-back list · 13 accounts</span></div>
-          <div class="row"><span style="width:34%;font-weight:500;color:var(--ink)">Falcon Freight</span><span style="width:18%">Churned</span><span style="flex:1;text-align:left!important">Pricing after renewal</span><span style="font-weight:600;color:#452400">92</span></div>
-          <div class="row"><span style="width:34%;font-weight:500;color:var(--ink)">Bridgeport Logistics</span><span style="width:18%">Lost deal</span><span style="flex:1;text-align:left!important">Went with a cheaper rival</span><span style="font-weight:600;color:#452400">91</span></div>
-          <div class="row"><span style="width:34%;font-weight:500;color:var(--ink)">Northfield Clinics</span><span style="width:18%">Churned</span><span style="flex:1;text-align:left!important">Missing multi-branch reporting</span><span style="font-weight:600;color:#452400">88</span></div>
-          <div class="row"><span style="width:34%;font-weight:500;color:var(--ink)">Sandline Retail</span><span style="width:18%">Lost deal</span><span style="flex:1;text-align:left!important">The date they gave has passed</span><span style="font-weight:600;color:#452400">86</span></div>
-          <div class="row"><span style="width:34%;font-weight:500;color:var(--ink)">Harbour Retail</span><span style="width:18%">Churned</span><span style="flex:1;text-align:left!important">Champion left</span><span style="font-weight:600;color:#452400">84</span></div>
+        <span class="smp">Sample B2B company</span>
+        <div class="card g" style="top:52px;left:6%;width:88%">
+          <div class="sl-q"><span class="sl-av" style="background:#fff1d6;color:#6b3a00">S</span><span style="padding-top:5px">@intellible why did we lose deals last quarter?</span></div>
+          <div class="sl-q" style="margin-top:16px"><span class="sl-av" style="background:var(--ink);color:var(--sun)">i</span><div><b style="font-size:14px">Intellible</b>
+            <div class="sl-f">
+              <div><b>The finding</b>The evidence suggests most deals marked "Price" were really lost over a missing integration.</div>
+              <div><b>How we know</b>Of the 24 deals you lost, 11 were marked "Price", and the notes on 7 of those point to a missing integration, with $310,000 in value at stake.</div>
+              <div><b>Try this</b>Ask which integrations a buyer needs on the first call, before you send a price.</div>
+              <div><b>Based on</b>Sales notes from 24 deals lost last quarter</div>
+            </div></div></div>
         </div>
-        <div style="position:absolute;bottom:36px;left:10%;right:6%;display:flex;flex-wrap:wrap;gap:8px"><span class="g" style="font-size:12px;padding:8px 14px;border-radius:999px">Why customers left</span><span class="g" style="font-size:12px;padding:8px 14px;border-radius:999px">Missing features, with revenue at stake</span><span class="g" style="font-size:12px;padding:8px 14px;border-radius:999px">Or as a file</span></div>
       </div>
     </section>
-
-    <section class="screen" id="calling" data-stage aria-label="Win-back calling">
-      <h2 class="claim">Calls in your name. <span>From your numbers, only with your approval, booked with your team.</span> <span class="soon" style="vertical-align:middle">Coming soon</span></h2>
+    <section class="screen" id="deliver" data-stage aria-labelledby="s5-t">
+      <h2 class="claim" id="s5-t"><small>Step 5</small>Work through your Winnable List</h2>
+      <p class="claim-sub">You get a ready-to-use Excel file that ranks who to go back to, with what changed, who to contact and how to open the conversation.</p>
       <div class="svis stage warm2">
-        <div class="card g" style="top:44px;left:6%;width:88%;padding:18px 22px">
-          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;padding-bottom:12px"><b style="font-size:13px;font-weight:600">Your team calendar</b><span style="font-size:12px;color:var(--muted)">Calling as your company · with your approval</span></div>
+        <span class="smp">Sample B2B company</span>
+        <div class="card g" style="top:52px;left:6%;width:88%;padding:18px 22px">
+          <div style="display:flex;flex-wrap:wrap;gap:4px 8px;padding-bottom:10px;font-size:13px"><b style="font-weight:600">Winnable List</b><span style="color:var(--muted)">Excel file</span></div>
+          <div class="row"><span style="width:30%;font-weight:500;color:var(--ink)">Bridgeport Logistics</span><span style="width:14%">Lost deal</span><span style="flex:1;text-align:left!important">The rival has raised its prices since then</span><span style="width:20%">Head of Sales</span></div>
+          <div class="row"><span style="width:30%;font-weight:500;color:var(--ink)">Falcon Freight</span><span style="width:14%">Past customer</span><span style="flex:1;text-align:left!important">You now have a plan that fits their size</span><span style="width:20%">Head of Operations</span></div>
+          <div class="row"><span style="width:30%;font-weight:500;color:var(--ink)">Northfield Clinics</span><span style="width:14%">Past customer</span><span style="flex:1;text-align:left!important">You have since built multi-branch reporting</span><span style="width:20%">COO</span></div>
+        </div>
+        <div style="position:absolute;bottom:36px;left:10%;right:6%;display:flex;flex-wrap:wrap;gap:8px"><span class="g" style="font-size:12px;padding:8px 14px;border-radius:999px">What changed</span><span class="g" style="font-size:12px;padding:8px 14px;border-radius:999px">Who to contact</span><span class="g" style="font-size:12px;padding:8px 14px;border-radius:999px">How to open the conversation</span></div>
+      </div>
+    </section>
+    <section class="screen" id="calling" data-stage aria-labelledby="s6-t">
+      <h2 class="claim" id="s6-t"><small>Coming soon</small>Win-back calling</h2>
+      <p class="claim-sub">We'll soon be able to call these accounts in your company's name, with your approval, and book meetings with your team.</p>
+      <div class="svis stage warm1">
+        <span class="smp">Sample B2B company</span>
+        <div class="card g" style="top:52px;left:6%;width:88%;padding:18px 22px">
+          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;padding-bottom:12px"><b style="font-size:13px;font-weight:600">Your team calendar</b><span style="font-size:12px;color:var(--olive)">Calling as your company · with your approval</span></div>
           <div style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px">
-            <div><div style="font-size:12px;color:var(--muted)">Mon</div><div style="margin-top:6px;height:180px;border-radius:14px;background:rgba(255,255,255,.3);border:1px solid rgba(255,255,255,.55);padding:8px"><div style="margin-top:8px;border-radius:10px;background:rgba(1,0,1,.82);color:var(--cream);font-size:12px;padding:8px">Falcon Freight · Head of Ops</div></div></div>
-            <div><div style="font-size:12px;color:var(--muted)">Tue</div><div style="margin-top:6px;height:180px;border-radius:14px;background:rgba(255,255,255,.3);border:1px solid rgba(255,255,255,.55)"></div></div>
-            <div><div style="font-size:12px;color:var(--muted)">Wed</div><div style="margin-top:6px;height:180px;border-radius:14px;background:rgba(255,255,255,.3);border:1px solid rgba(255,255,255,.55);padding:8px"><div style="margin-top:60px;border-radius:10px;background:rgba(1,0,1,.82);color:var(--cream);font-size:12px;padding:8px">Bridgeport Logistics · Head of Sales</div></div></div>
-            <div><div style="font-size:12px;color:var(--muted)">Thu</div><div style="margin-top:6px;height:180px;border-radius:14px;background:rgba(255,255,255,.3);border:1px solid rgba(255,255,255,.55);padding:8px"><div style="margin-top:30px;border-radius:10px;background:rgba(1,0,1,.82);color:var(--cream);font-size:12px;padding:8px">Northfield Clinics · COO</div></div></div>
-            <div><div style="font-size:12px;color:var(--muted)">Fri</div><div style="margin-top:6px;height:180px;border-radius:14px;background:rgba(255,255,255,.3);border:1px solid rgba(255,255,255,.55)"></div></div>
+            <div><div style="font-size:12px;color:var(--olive)">Mon</div><div style="margin-top:6px;height:170px;border-radius:14px;background:rgba(255,255,255,.3);border:1px solid rgba(255,255,255,.55);padding:8px"><div style="margin-top:8px;border-radius:10px;background:rgba(1,0,1,.82);color:var(--cream);font-size:12px;padding:8px">Falcon Freight · Head of Ops</div></div></div>
+            <div><div style="font-size:12px;color:var(--olive)">Tue</div><div style="margin-top:6px;height:170px;border-radius:14px;background:rgba(255,255,255,.3);border:1px solid rgba(255,255,255,.55)"></div></div>
+            <div><div style="font-size:12px;color:var(--olive)">Wed</div><div style="margin-top:6px;height:170px;border-radius:14px;background:rgba(255,255,255,.3);border:1px solid rgba(255,255,255,.55);padding:8px"><div style="margin-top:60px;border-radius:10px;background:rgba(1,0,1,.82);color:var(--cream);font-size:12px;padding:8px">Bridgeport Logistics · Head of Sales</div></div></div>
+            <div><div style="font-size:12px;color:var(--olive)">Thu</div><div style="margin-top:6px;height:170px;border-radius:14px;background:rgba(255,255,255,.3);border:1px solid rgba(255,255,255,.55);padding:8px"><div style="margin-top:30px;border-radius:10px;background:rgba(1,0,1,.82);color:var(--cream);font-size:12px;padding:8px">Northfield Clinics · COO</div></div></div>
+            <div><div style="font-size:12px;color:var(--olive)">Fri</div><div style="margin-top:6px;height:170px;border-radius:14px;background:rgba(255,255,255,.3);border:1px solid rgba(255,255,255,.55)"></div></div>
           </div>
         </div>
       </div>
     </section>
   </div>
 </div>
-
 <style>
 .close{background:var(--bg2);justify-content:space-between;padding-bottom:40px}
 .close-box{position:relative;z-index:1;margin:auto;text-align:center;padding:28px clamp(20px,4vw,44px);border-radius:28px;display:flex;flex-direction:column;align-items:center;gap:18px}
 .close-box .disp{font-size:clamp(22px,2.4vw,30px);line-height:1.2}
+.close-box p{margin:0;max-width:520px;font-size:15px;line-height:1.5;color:var(--olive)}
 .close .foot{position:relative;z-index:1}
 </style>
 <section class="screen close" aria-labelledby="close-title">
@@ -293,11 +325,12 @@ h2.claim{font-family:inherit;font-weight:inherit;text-wrap:wrap}
     </svg>
   </div>
   <div class="close-box g">
-    <div class="disp" id="close-title">See which lost customers and deals are worth calling</div>
+    <h2 class="disp" id="close-title">Find out why you lose and who you can win back</h2>
+    <p>Book a call to see Intellible answer questions for a sample B2B company and talk through what you'd like to learn from your own data.</p>
     <a class="btn btn-dark" href="https://calendly.com/vikrant-intellible/30min">Book a call</a>
   </div>
   <footer class="wrap foot">
-    <div><div class="mark" style="font-size:15px">INTELLIBLE</div><div style="margin-top:10px;color:var(--muted)">Win-back research for churned customers and closed-lost deals</div></div>
+    <div><div class="mark" style="font-size:15px">INTELLIBLE</div><div style="margin-top:10px;max-width:420px;color:var(--muted)">Intellible shows B2B companies why they lose deals and customers, and which ones are worth winning back.</div></div>
     <nav aria-label="Footer"><a href="/how-it-works">How it works</a><a href="/loss-intelligence">Loss intelligence</a><a href="/pricing">Pricing</a><a href="/faq">FAQ</a><a href="/about">About</a><a href="/glossary">Glossary</a><a href="/win-back-intelligence">Guides</a><a href="https://www.linkedin.com/company/intellible/">LinkedIn</a><a href="https://calendly.com/vikrant-intellible/30min">Book a call</a><a href="/privacy">Privacy</a><a href="/llms.txt">AI view</a><button type="button" class="ck-set" data-cookie-settings>Cookie settings</button><span class="meta">vikrant@intellible.io · © 2026 Intellible, Dubai</span></nav>
   </footer>
 </section>
