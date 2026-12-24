@@ -11,18 +11,20 @@
   function set(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
 
   var CSS = [
-    ".ck{position:fixed;left:16px;bottom:16px;z-index:40;display:flex;align-items:center;gap:12px;width:max-content;max-width:calc(100vw - 32px);padding:7px 7px 7px 14px;border-radius:16px;background:#fbfaf6;border:1px solid #e0dbc9;box-shadow:0 10px 30px rgba(49,44,33,.14);color:#161210;font:13px/1.4 \"Inter Tight\",\"Helvetica Neue\",Arial,sans-serif}",
+    ".ck{position:fixed;right:16px;bottom:16px;z-index:40;display:flex;align-items:center;gap:12px;width:max-content;max-width:calc(100vw - 32px);padding:8px 8px 8px 14px;border-radius:14px;background:#fbfaf6;border:1px solid #e0dbc9;box-shadow:0 10px 30px rgba(49,44,33,.14);color:#161210;font:13px/1.4 \"Work Sans\",system-ui,-apple-system,sans-serif}",
     ".ck[hidden]{display:none}",
-    ".ck p{margin:0;white-space:nowrap}",
+    ".ck p{margin:0;max-width:220px}",
     ".ck a{text-decoration:underline;text-underline-offset:2px}",
     ".ck-btns{display:flex;gap:6px;flex:none}",
-    ".ck-btns button{min-width:76px;height:32px;padding:0 12px;border-radius:999px;border:1px solid #010001;background:#010001;color:#eeeadc;font:500 13px \"Inter Tight\",\"Helvetica Neue\",Arial,sans-serif;cursor:pointer}",
+    ".ck-btns button{min-width:72px;height:32px;padding:0 12px;border-radius:999px;border:1px solid #010001;background:#010001;color:#eeeadc;font:500 13px \"Work Sans\",system-ui,-apple-system,sans-serif;cursor:pointer}",
     ".ck-btns button:hover{opacity:.88}",
     ".ck :focus-visible,.ck-set:focus-visible{outline:2px solid #ff9d00;outline-offset:3px}",
     ".ck-set{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-align:left}",
     ".ck-set:hover,.foot nav a:hover{text-decoration:underline}",
-    "body:has(.askbar) .ck{bottom:72px}",
-    "@media (max-width:640px){.ck{left:12px;right:12px;bottom:12px;width:auto;max-width:none;flex-direction:column;align-items:stretch;gap:8px;padding:10px 12px;font-size:14px}.ck p{white-space:normal}.ck-btns{gap:8px}.ck-btns button{flex:1 1 0;font-size:14px}body:has(.askbar) .ck{bottom:70px}}",    "@media (prefers-reduced-motion:no-preference){.ck{transition:opacity .2s ease}}"
+    /* while the banner is open, the footer gets extra room at the end of the page so its links can scroll clear of it */
+    "html.ck-on .foot{padding-bottom:calc(var(--ck-h,64px) + 24px)}",
+    "@media (max-width:640px){.ck{left:12px;right:12px;bottom:12px;width:auto;max-width:none;flex-direction:column;align-items:stretch;gap:8px;padding:10px 12px;font-size:14px}.ck p{max-width:none}.ck-btns{gap:8px}.ck-btns button{flex:1 1 0;font-size:14px}}",
+    "@media (prefers-reduced-motion:no-preference){.ck{transition:opacity .2s ease}}"
   ].join("");
 
   var box = null, lastFocus = null;
@@ -50,54 +52,56 @@
     return box;
   }
 
-  // Keep the banner clear of call-to-action buttons (.btn, the demo play button, the bottom ask bar).
-  // The banner is position:fixed, so moving it never shifts page layout. scroll-padding-bottom lets
-  // keyboard focus and in-page jumps land above the banner instead of behind it.
-  var CTA = ".btn, .play, .askbar";
-  var GAP = 8;
+  // Keep the banner clear of things people need to reach: call-to-action buttons (.btn, demo play
+  // buttons, the bottom ask bar), pricing card bullets and footer links. The banner sits bottom-right;
+  // if that spot covers one of them, it slides up the right edge, then tries the bottom-left corner.
+  // It is position:fixed, so moving it never shifts page layout. scroll-padding-bottom lets keyboard
+  // focus and in-page jumps land above the banner instead of behind it.
+  var AVOID = ".btn, .play, [data-play], .askbar, .foot a, .foot button, .foot .meta, .plan li, .plan .desc";
+  var GAP = 8, TOPMIN = 72;
   function visible(e) {
     var q = e.getBoundingClientRect();
     if (!q.width || !q.height || q.bottom <= 0 || q.top >= window.innerHeight) return null;
     var cs = getComputedStyle(e);
-    if (cs.visibility === "hidden" || cs.display === "none") return null;
+    if (cs.visibility === "hidden" || cs.display === "none" || cs.opacity === "0") return null;
     return q;
   }
-  function hits(b, q) { return q.left < b.right && q.right > b.left && q.top < b.bottom && q.bottom > b.top; }
   function place() {
     if (!box || box.hidden) return;
-    box.style.bottom = "";
-    var base = parseFloat(getComputedStyle(box).bottom) || 0;
-    var h = box.getBoundingClientRect().height;
-    var vh = window.innerHeight;
-    var ctas = [];
-    Array.prototype.forEach.call(document.querySelectorAll(CTA), function (e) {
+    box.style.bottom = box.style.left = box.style.right = "";
+    var cs = getComputedStyle(box);
+    var base = parseFloat(cs.bottom) || 0;
+    var r = box.getBoundingClientRect();
+    var h = r.height, w = r.width;
+    var vh = window.innerHeight, vw = document.documentElement.clientWidth;
+    document.documentElement.style.setProperty("--ck-h", Math.ceil(h) + "px");
+    var obs = [];
+    Array.prototype.forEach.call(document.querySelectorAll(AVOID), function (e) {
       if (box.contains(e) || e.closest("header")) return;
       var q = visible(e);
-      if (q) ctas.push(q);
+      if (q) obs.push(q);
     });
-    function conflicts(bottom) {
-      var b = box.getBoundingClientRect();
-      var top = vh - bottom - h, bot = vh - bottom;
-      for (var i = 0; i < ctas.length; i++) {
-        var q = ctas[i];
-        if (q.left < b.right + GAP && q.right > b.left - GAP && q.top < bot + GAP && q.bottom > top - GAP) return true;
+    function conflicts(bottom, left) {
+      var top = vh - bottom - h, bot = vh - bottom, right = left + w;
+      for (var i = 0; i < obs.length; i++) {
+        var q = obs[i];
+        if (q.left < right + GAP && q.right > left - GAP && q.top < bot + GAP && q.bottom > top - GAP) return true;
       }
       return false;
     }
-    var chosen = base;
-    if (conflicts(base)) {
-      chosen = null;
-      for (var d = base + 2; d + h + GAP <= vh - 72; d += 2) {
-        if (!conflicts(d)) { chosen = d; break; }
-      }
-      if (chosen === null) {
-        for (var u = base - 2; u >= 4; u -= 2) {
-          if (!conflicts(u)) { chosen = u; break; }
-        }
-      }
-      if (chosen === null) chosen = base;
-      if (chosen !== base) box.style.bottom = chosen + "px";
+    function scan(left) {
+      if (!conflicts(base, left)) return base;
+      for (var d = base + 2; d + h + TOPMIN <= vh; d += 2) if (!conflicts(d, left)) return d;
+      return null;
     }
+    var side = r.left, chosen = scan(side);
+    if (chosen === null && vw > 640) {
+      var alt = base;
+      chosen = scan(alt);
+      if (chosen !== null) { box.style.right = "auto"; box.style.left = alt + "px"; }
+    }
+    if (chosen === null) chosen = base;
+    if (chosen !== base) box.style.bottom = chosen + "px";
     document.documentElement.style.scrollPaddingBottom = Math.ceil(chosen + h + GAP) + "px";
   }
   var placeQueued = false;
@@ -110,13 +114,15 @@
   function show(focus) {
     build();
     box.hidden = false;
+    document.documentElement.classList.add("ck-on");
     place();
     if (focus) box.querySelector("button").focus();
   }
   function hide() {
     if (!box) return;
     box.hidden = true;
-    box.style.bottom = "";
+    box.style.bottom = box.style.left = box.style.right = "";
+    document.documentElement.classList.remove("ck-on");
     document.documentElement.style.scrollPaddingBottom = "";
     if (lastFocus && document.contains(lastFocus)) lastFocus.focus();
     lastFocus = null;
