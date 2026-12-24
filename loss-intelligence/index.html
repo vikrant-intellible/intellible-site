@@ -7,21 +7,21 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-L0TV23B7ZS"></script>
 <script defer src="/analytics.js"></script>
 <script defer src="/assets/consent.js"></script>
-<title>The real reasons you lose deals and customers · Intellible</title>
-<meta name="description" content="We read every closed-lost deal and churned account, including the notes nobody opens, and turn them into short reports. Each one ends in a decision for sales, CS, product or the board.">
+<title>Loss &amp; Churn Intelligence in Slack · Intellible</title>
+<meta name="description" content="Ask why you lose deals and customers in Slack, and get the real reason, the proof and one change your team can try.">
 <link rel="canonical" href="https://www.intellible.io/loss-intelligence">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.intellible.io/loss-intelligence">
 <meta property="og:site_name" content="Intellible">
-<meta property="og:title" content="The real reasons you lose deals and customers · Intellible">
-<meta property="og:description" content="We read every closed-lost deal and churned account, including the notes nobody opens, and turn them into short reports. Each one ends in a decision for sales, CS, product or the board.">
+<meta property="og:title" content="Loss &amp; Churn Intelligence in Slack · Intellible">
+<meta property="og:description" content="Ask why you lose deals and customers in Slack, and get the real reason, the proof and one change your team can try.">
 <meta property="og:image" content="https://www.intellible.io/og-v2.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="The real reasons you lose deals and customers · Intellible">
-<meta name="twitter:description" content="We read every closed-lost deal and churned account, including the notes nobody opens, and turn them into short reports. Each one ends in a decision for sales, CS, product or the board.">
+<meta name="twitter:title" content="Loss &amp; Churn Intelligence in Slack · Intellible">
+<meta name="twitter:description" content="Ask why you lose deals and customers in Slack, and get the real reason, the proof and one change your team can try.">
 <meta name="twitter:image" content="https://www.intellible.io/og-v2.jpg">
 <script type="application/ld+json">
 {
@@ -127,7 +127,12 @@
 .hero2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(32px,5vw,72px);align-items:center}
 .li-hero h1{font-size:clamp(40px,5.4vw,72px);line-height:1.02;letter-spacing:-.035em}
 .li-hero .a-lede{max-width:500px}
-.hero-cta{margin-top:30px}
+.hero-cta{margin-top:30px;display:flex;flex-wrap:wrap;gap:10px}
+.hero-vid{margin:0}
+.slot{aspect-ratio:16/9;border-radius:22px;border:1px solid var(--line);background:linear-gradient(180deg,#f4f1e9,var(--bg2));display:grid;place-items:center;padding:16px}
+.slot p{margin:0;font-size:14px;letter-spacing:.02em;color:var(--muted);text-align:center}
+.slot-cap{margin-top:12px;font-size:13px;letter-spacing:.01em;color:var(--muted);text-align:center}
+#snippet-2{scroll-margin-top:calc(var(--head,64px) + 24px)}
 .hero-art{min-height:clamp(420px,42vw,540px);border-radius:32px;padding:clamp(22px,3vw,40px);display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
 .win{position:relative;width:min(380px,82%);border-radius:20px;overflow:hidden;background:rgba(255,255,255,.88);box-shadow:0 24px 60px rgba(140,70,0,.2)}
 .win-bar{display:flex;gap:6px;padding:12px 14px;border-bottom:1px solid var(--line)}
@@ -145,22 +150,24 @@
 .flow{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
 
-/* what your CRM says: static 4-column comparison table with a takeaway column. No JS. */
+/* CRM lost reason vs evidence: static 2-column comparison table; right column highlighted. No JS. */
 .says-head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,5vw,72px);align-items:end}
 .says-head .li-lede{margin:0}
 .ct-card{margin-top:clamp(24px,3vw,36px);background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.ct-tag{display:block;padding:12px clamp(16px,2vw,28px);border-bottom:1px solid var(--line);font-size:13px;font-weight:500;color:var(--olive)}
 .ct{width:100%;border-collapse:collapse;table-layout:fixed;font-size:15px;line-height:1.5;color:var(--olive)}
 .ct-cap{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
-.ct col.c1{width:16%}.ct col.c2{width:21%}.ct col.c3{width:23%}.ct col.c4{width:40%}
-.ct th,.ct td{padding:22px clamp(16px,2vw,28px);text-align:left;vertical-align:top}
+.ct col.c1{width:38%}.ct col.c2{width:62%}
+.ct th,.ct td{padding:20px clamp(16px,2vw,28px);text-align:left;vertical-align:top}
+.ct tbody th{font-size:16px}
+.ct tbody td{font-size:16px}
 .ct thead th{background:var(--bg2);border-bottom:1px solid var(--line);font-size:13px;font-weight:600;letter-spacing:.02em;color:var(--olive)}
 .ct tbody tr+tr>*{border-top:1px solid var(--line)}
 .ct tbody th{font-weight:600;color:var(--ink)}
 .ct td{color:var(--muted)}
-.ct td.ct-hap{color:var(--ink);font-weight:500}
 .ct .ct-take{background:#f8f4e9;border-left:1px solid var(--line)}
 .ct thead .ct-take{background:var(--cream);color:var(--ink)}
-.ct tbody .ct-take{color:var(--ink)}
+.ct tbody .ct-take{color:var(--ink);font-weight:500}
 .ct thead .ct-take::before{content:"";display:inline-block;width:7px;height:7px;margin:0 8px 1px 0;border-radius:999px;background:var(--ember);vertical-align:middle}
 .ct-blank{color:var(--muted);font-style:italic}
 .ct-lbl{display:none}
@@ -428,13 +435,29 @@
 .lp-d{margin:0;font-size:13px;line-height:1.45;color:var(--olive)}
 @media (prefers-reduced-motion:reduce){.lp,.lp.show{transition:none;transform:none}}
 
+/* what every answer includes: five-part list + empty Slack answer placeholder */
+.inc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.inc-eye{display:block;margin-bottom:14px;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.inc-sec h2{max-width:560px}
+.inc-list{margin:clamp(22px,3vw,32px) 0 0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.inc-list li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;padding:16px 0;border-bottom:1px solid var(--line)}
+.inc-n{font-size:13px;font-weight:600;color:#a8380a;padding-top:3px}
+.inc-list h3{margin:0;font-family:Archivo,sans-serif;font-size:18px;font-weight:600;line-height:1.3;letter-spacing:-.01em;color:var(--ink)}
+.inc-list p{margin:4px 0 0;font-size:15px;line-height:1.5;color:var(--olive)}
+.inc-slot{aspect-ratio:auto;min-height:clamp(320px,30vw,380px)}
+.says-sec{padding-top:clamp(32px,4vw,56px)}
+.inc-sec{padding-top:clamp(24px,3vw,40px)}
+
 @media (max-width:900px){
+  .inc{grid-template-columns:minmax(0,1fr)}
+  .inc-slot{min-height:0;aspect-ratio:4/3}
   .hero2,.says-head,.then-top{grid-template-columns:1fr}
   .fx-item{grid-template-columns:minmax(0,1fr)}
   .fx-item{gap:20px}
   .vt-panel,.vt.is-live .vt-panel{grid-template-columns:minmax(0,1fr);align-items:start;gap:20px}
   .vt-vis{justify-self:stretch}
 }
+@media (max-width:640px){.slot{border-radius:16px}.slot p{font-size:13px}}
 @media (max-width:600px){
   .hero-art{min-height:440px;padding:20px}
   .win{width:88%}
@@ -451,19 +474,13 @@
   .lt-card .rn small{max-width:84px}
 }
 @media (max-width:720px){
-  /* stack each row as a card; explicit ARIA roles on the table keep its semantics when display changes */
-  .ct-card{background:none;border:0;border-radius:0;overflow:visible}
-  .ct,.ct tbody,.ct tr,.ct th,.ct td{display:block;width:auto}
-  .ct thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
-  .ct tbody{display:grid;gap:14px}
-  .ct tbody tr{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
-  .ct tbody tr+tr>*{border-top:0}
-  .ct th,.ct td{padding:14px 16px}
-  .ct tbody th{padding:14px 16px;background:var(--bg2);border-bottom:1px solid var(--line);font-size:16px}
-  .ct tbody td+td{border-top:1px solid var(--line)}
-  .ct .ct-take{border-left:0}
-  .ct-lbl{display:block;margin-bottom:4px;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;font-style:normal;color:var(--muted)}
-  .ct .ct-take .ct-lbl{color:var(--olive)}
+  /* keep the two columns side by side; compact padding so it fits at 360px */
+  .ct-tag{padding:10px 14px}
+  .ct col.c1{width:40%}.ct col.c2{width:60%}
+  .ct th,.ct td{padding:14px}
+  .ct thead th{font-size:12px;line-height:1.35}
+  .ct tbody th,.ct tbody td{font-size:15px;line-height:1.45}
+  .ct thead .ct-take::before{display:none}
   .vt.is-live{grid-template-columns:minmax(0,1fr)}
   .vt-rail{flex-direction:row;flex-wrap:wrap;gap:8px;padding:16px;border-right:0;border-bottom:1px solid var(--line)}
   .vt-tab{min-height:40px;padding:0 15px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:14px}
@@ -490,67 +507,46 @@
   <div class="wrap hero2">
     <div>
       <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span>Loss intelligence</span></nav>
-      <h1 id="li-title">The real reasons you lose deals and customers</h1>
-      <p class="a-lede">We read every closed-lost deal and churned account, including the notes nobody opens. Each one ends in a decision for sales, CS, product or the board.</p>
-      <div class="hero-cta"><a class="btn btn-dark" href="https://calendly.com/vikrant-intellible/30min">Book a call</a></div>
+      <h1 id="li-title">Ask why you lose deals and customers</h1>
+      <p class="a-lede">And get the real reason straight in Slack</p>
+      <div class="hero-cta"><a class="btn btn-dark" href="https://calendly.com/vikrant-intellible/30min">Book a call</a><a class="btn btn-line" href="#snippet-2">Watch it in Slack</a></div>
     </div>
-    <div class="stage warm1 hero-art">
-      <svg class="flow" aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M58 52 C70 52 72 66 80 70" stroke="#fff" stroke-opacity=".85" stroke-width=".5" stroke-dasharray="1.2 1.4" fill="none" vector-effect="non-scaling-stroke"/></svg>
-      <div class="win">
-        <div class="win-bar" aria-hidden="true"><i></i><i></i><i></i></div>
-        <div class="win-body">
-          <div class="acct"><span class="av">HR</span><b>Harbour Retail</b></div>
-          <div><span class="lbl">Lost reason</span><div class="field">Price<svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="#312c21" stroke-width="1.6"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></div></div>
-          <span class="lbl">Notes</span>
-          <div class="note"><p class="note-t">“Price came up, but the real issue was the missing integration.”</p></div>
-          <div class="note"><span class="chip hot">Champion left</span><p class="note-t">“Our champion left in week 6 and the new lead restarted the review.”</p></div>
-        </div>
-      </div>
-      <div class="mk real">
-        <span class="lbl">Real reason</span>
-        <div class="rr"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#e34608" stroke-width="2"><path d="M3 8.5 6.5 12 13 4.5"/></svg>Champion left</div>
-        <span class="dec">Call now</span>
-      </div>
-    </div>
+    <figure class="hero-vid" id="snippet-2">
+      <div class="slot"><p>Sample B2B company · Video placeholder</p></div>
+      <figcaption class="slot-cap">Demo uses a sample B2B company</figcaption>
+    </figure>
   </div>
 </section>
 
-<section class="li-sec" aria-labelledby="says-title">
+<section class="li-sec says-sec" aria-labelledby="says-title">
   <div class="wrap">
     <div class="says-head rv" data-motion>
-      <h2 id="says-title">What your CRM says, and what happened</h2>
-      <p class="li-lede">Your picklist says "Price". The notes often say something else. We read both and show you where they disagree.</p>
+      <h2 id="says-title">The lost reason in your CRM is rarely the full story</h2>
+      <p class="li-lede">Intellible compares the reason someone picked in the CRM with the notes and deal history, then shows you where they disagree.</p>
     </div>
     <div class="ct-card">
+      <span class="ct-tag">Sample B2B company</span>
       <table class="ct" role="table">
-        <caption class="ct-cap">What your CRM says, what happened, and where they disagree</caption>
-        <colgroup><col class="c1"><col class="c2"><col class="c3"><col class="c4"></colgroup>
+        <caption class="ct-cap">Sample B2B company: what your CRM says compared with what the evidence suggests</caption>
+        <colgroup><col class="c1"><col class="c2"></colgroup>
         <thead role="rowgroup">
           <tr role="row">
-            <th scope="col" role="columnheader">Field</th>
             <th scope="col" role="columnheader">What your CRM says</th>
-            <th scope="col" role="columnheader">What happened</th>
-            <th scope="col" role="columnheader" class="ct-take">Where they disagree</th>
+            <th scope="col" role="columnheader" class="ct-take">What the evidence suggests</th>
           </tr>
         </thead>
         <tbody role="rowgroup">
           <tr role="row">
-            <th scope="row" role="rowheader">Lost reason</th>
-            <td role="cell"><span class="ct-lbl" aria-hidden="true">What your CRM says</span>Price</td>
-            <td role="cell" class="ct-hap"><span class="ct-lbl" aria-hidden="true">What happened</span>Needed an integration</td>
-            <td role="cell" class="ct-take"><span class="ct-lbl" aria-hidden="true">Where they disagree</span>Picklist blamed price; call notes show a missing integration blocked the deal.</td>
+            <th scope="row" role="rowheader"><span class="ct-lbl" aria-hidden="true">What your CRM says</span>Price</th>
+            <td role="cell" class="ct-take"><span class="ct-lbl" aria-hidden="true">What the evidence suggests</span>The notes point to a missing integration</td>
           </tr>
           <tr role="row">
-            <th scope="row" role="rowheader">Champion</th>
-            <td role="cell"><span class="ct-lbl" aria-hidden="true">What your CRM says</span><span class="ct-blank">— (blank)</span></td>
-            <td role="cell" class="ct-hap"><span class="ct-lbl" aria-hidden="true">What happened</span>Champion left</td>
-            <td role="cell" class="ct-take"><span class="ct-lbl" aria-hidden="true">Where they disagree</span>No contact change logged; email trail shows the sponsor left mid-cycle.</td>
+            <th scope="row" role="rowheader"><span class="ct-lbl" aria-hidden="true">What your CRM says</span>No reason given</th>
+            <td role="cell" class="ct-take"><span class="ct-lbl" aria-hidden="true">What the evidence suggests</span>Your main contact left during the deal</td>
           </tr>
           <tr role="row">
-            <th scope="row" role="rowheader">Status</th>
-            <td role="cell"><span class="ct-lbl" aria-hidden="true">What your CRM says</span>Closed lost</td>
-            <td role="cell" class="ct-hap"><span class="ct-lbl" aria-hidden="true">What happened</span>Still active on renewal</td>
-            <td role="cell" class="ct-take"><span class="ct-lbl" aria-hidden="true">Where they disagree</span>Marked dead in CRM, but timing shows an upcoming renewal window worth reopening.</td>
+            <th scope="row" role="rowheader"><span class="ct-lbl" aria-hidden="true">What your CRM says</span>No budget</th>
+            <td role="cell" class="ct-take"><span class="ct-lbl" aria-hidden="true">What the evidence suggests</span>The deal stopped moving after the proposal</td>
           </tr>
         </tbody>
       </table>
@@ -653,52 +649,20 @@
   </div>
 </section>
 
-<section class="li-sec fx-sec" aria-labelledby="tog-title">
-  <div class="wrap">
-    <h2 id="tog-title" class="rv" data-motion>What shows up when you put them together</h2>
-    <div class="fx" data-findings>
-      <div class="fx-top" hidden>
-        <div class="fx-rail" role="tablist" aria-label="Findings">
-          <button type="button" class="fx-tab" role="tab" id="fx-tab-1" aria-controls="fx-1" data-step="0"><span class="fx-trk" aria-hidden="true"><i></i></span><span class="fx-lb"><span class="fx-w">Finding </span>01</span></button>
-          <button type="button" class="fx-tab" role="tab" id="fx-tab-2" aria-controls="fx-2" data-step="1"><span class="fx-trk" aria-hidden="true"><i></i></span><span class="fx-lb"><span class="fx-w">Finding </span>02</span></button>
-          <button type="button" class="fx-tab" role="tab" id="fx-tab-3" aria-controls="fx-3" data-step="2"><span class="fx-trk" aria-hidden="true"><i></i></span><span class="fx-lb"><span class="fx-w">Finding </span>03</span></button>
-          <button type="button" class="fx-tab" role="tab" id="fx-tab-4" aria-controls="fx-4" data-step="3"><span class="fx-trk" aria-hidden="true"><i></i></span><span class="fx-lb"><span class="fx-w">Finding </span>04</span></button>
-          <button type="button" class="fx-tab" role="tab" id="fx-tab-5" aria-controls="fx-5" data-step="4"><span class="fx-trk" aria-hidden="true"><i></i></span><span class="fx-lb"><span class="fx-w">Finding </span>05</span></button>
-        </div>
-        <button type="button" class="fx-play" data-findings-toggle aria-pressed="false">Pause</button>
-      </div>
-      <ol class="fx-list">
-        <li class="fx-item" id="fx-1">
-          <div class="fx-txt"><span class="fx-k">Finding 01</span><p class="fx-cap">Left over onboarding, blamed the invoice.</p></div>
-          <div class="fx-vis" aria-hidden="true"><div class="fx-d"><div class="lt-row"><span class="chip">"price"</span><span class="lt-tog"><i></i>Unused</span></div></div></div>
-        </li>
-        <li class="fx-item" id="fx-2">
-          <div class="fx-txt"><span class="fx-k">Finding 02</span><p class="fx-cap">Deals and customers: pricing. Deals only: positioning.</p></div>
-          <div class="fx-vis" aria-hidden="true"><div class="fx-d"><div class="life"><span class="pt" style="left:22%"><b>Price</b><i></i></span><span class="sale"></span><span class="pt" style="left:78%"><b>Price</b><i></i></span><span class="tl" style="left:0">Before the sale</span><span class="tl" style="right:0">After the sale</span></div></div></div>
-        </li>
-        <li class="fx-item" id="fx-3">
-          <div class="fx-txt"><span class="fx-k">Finding 03</span><p class="fx-cap">One number per missing feature, arguing for itself.</p></div>
-          <div class="fx-vis" aria-hidden="true"><div class="fx-d"><div class="dstack">
-            <div class="dr"><span>Native ERP sync</span><div class="stack"><i style="width:44%"></i><i style="width:34%"></i><i style="width:22%"></i></div></div>
-            <div class="dr"><span>Role-based permissions</span><div class="stack" style="width:70%"><i style="width:40%"></i><i style="width:35%"></i><i style="width:25%"></i></div></div>
-            <div class="dr"><span>Audit log export</span><div class="stack" style="width:42%"><i style="width:55%"></i><i style="width:20%"></i><i style="width:25%"></i></div></div>
-            <div class="legend"><span style="--c:#ff9d00">Deals</span><span style="--c:#e34608">Customers</span><span style="--c:#ffd28a">Win-backs</span></div>
-          </div></div></div>
-        </li>
-        <li class="fx-item" id="fx-4">
-          <div class="fx-txt"><span class="fx-k">Finding 04</span><p class="fx-cap">The rival you assume, and the one taking your customers.</p></div>
-          <div class="fx-vis" aria-hidden="true"><div class="fx-d"><div class="rv2">
-            <span class="lt-card dim"><svg width="22" height="22" viewBox="0 0 28 28"><circle cx="14" cy="14" r="10" fill="none" stroke="#5e594a" stroke-width="4"/></svg><span class="rn">Rival A<small>The one you assume</small></span></span>
-            <svg width="26" height="12" viewBox="0 0 26 12" fill="none" stroke="#e34608" stroke-width="1.6"><path d="M0 6h23M18 1.5 23 6l-5 4.5"/></svg>
-            <span class="lt-card hot"><svg width="22" height="22" viewBox="0 0 28 28"><path d="M14 3 26 25H2Z" fill="#e34608"/></svg><span class="rn">Rival B<small>Taking customers</small></span></span>
-          </div></div></div>
-        </li>
-        <li class="fx-item" id="fx-5">
-          <div class="fx-txt"><span class="fx-k">Finding 05</span><p class="fx-cap">Nobody chased the renewal — the cheapest fix.</p></div>
-          <div class="fx-vis" aria-hidden="true"><div class="fx-d"><div class="cal"><div class="cal-h">Renewal</div><div class="cal-g"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="x"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="strike"></span></div></div></div>
-        </li>
+<section class="li-sec inc-sec" aria-labelledby="inc-title">
+  <div class="wrap inc">
+    <div class="inc-txt">
+      <span class="inc-eye">What every answer includes</span>
+      <h2 id="inc-title">Every answer comes with proof and something to try</h2>
+      <ol class="inc-list">
+          <li><span class="inc-n" aria-hidden="true">01</span><div><h3>The finding</h3><p>The main reason, explained in one line</p></div></li>
+          <li><span class="inc-n" aria-hidden="true">02</span><div><h3>How we know</h3><p>The evidence behind it in a few short sentences</p></div></li>
+          <li><span class="inc-n" aria-hidden="true">03</span><div><h3>Try this</h3><p>One specific change your team can make</p></div></li>
+          <li><span class="inc-n" aria-hidden="true">04</span><div><h3>Based on</h3><p>The source, number of deals, time period and date of the last update</p></div></li>
+          <li><span class="inc-n" aria-hidden="true">05</span><div><h3>Show the deals</h3><p>A list of the deals behind the answer</p></div></li>
       </ol>
     </div>
+    <div class="slot inc-slot"><p>Sample B2B company · Slack answer example</p></div>
   </div>
 </section>
 
