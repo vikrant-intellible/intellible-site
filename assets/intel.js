@@ -240,91 +240,58 @@
     addEventListener('hashchange', fromHash);
   }
 
-  // Link index: a floating preview card follows the pointer and leans toward its motion
-  // (fine pointers on screens wider than 720px). It is aria-hidden; the links work without JS.
-  const lp = document.querySelector('.lp');
+  // Link index: a preview card docked in the left column under "Read more" shows the hovered or
+  // keyboard-focused link (fine pointers, wider than 900px). It sits beside the links, never over
+  // them, and its height is reserved for the tallest preview so the page never shifts.
+  // It is aria-hidden; the links work without JS.
+  const lp = document.querySelector('.lx .lp');
   const lxs = [...document.querySelectorAll('.lx-a[data-pv-desc]')];
   if (lp && lxs.length) {
-    const can = matchMedia('(hover: hover) and (pointer: fine) and (min-width: 721px)');
+    const lx = lp.closest('.lx');
+    const can = matchMedia('(hover: hover) and (pointer: fine) and (min-width: 901px)');
     const t = lp.querySelector('.lp-t'), d = lp.querySelector('.lp-d'), u = lp.querySelector('.lp-url');
-    const W = 300, M = 12;
-    // spring state: position (x,y), presence (p: 0 hidden, 1 shown) and lean (r)
-    const st = { x: 0, y: 0, vx: 0, vy: 0, p: 0, vp: 0, r: 0, vr: 0, tx: 0, ty: 0, tp: 0 };
-    let raf = 0, last = 0, src = null;
+    const body = lp.querySelector('.lp-body');
+    let hov = null, foc = null, cur = null, hideT = 0;
     const fill = a => { t.textContent = a.textContent.trim(); d.textContent = a.dataset.pvDesc; u.textContent = 'intellible.io' + a.getAttribute('href'); };
-    // never cover the section's call-to-action button: try above the pointer, then below the
-    // hovered link, then (last resort) above but slid sideways clear of the button
-    const avoid = lp.closest('section') && lp.closest('section').querySelector('.then .btn');
-    const target = (cx, cy) => {
-      const h = lp.offsetHeight || 150, G = 10;
-      const cx0 = x => Math.max(M, Math.min(innerWidth - W - M, x));
-      const cy0 = y => Math.max(64 + M, Math.min(innerHeight - h - M, y));
-      const b = avoid && avoid.getBoundingClientRect();
-      const hits = (x, y) => b && b.width && x < b.right + G && x + W > b.left - G && y < b.bottom + G && y + h > b.top - G;
-      const r = src ? src.getBoundingClientRect() : { top: cy, bottom: cy };
-      const x = cx0(cx - W / 2);
-      const above = cy - h - 22, below = Math.max(cy + 26, r.bottom + 12);
-      let pick = null;
-      for (const y of [above, below]) {
-        if (y < 64 + M || y + h > innerHeight - M) continue;
-        if (!hits(x, y)) { pick = [x, y]; break; }
-      }
-      if (!pick) {
-        let y = cy0(above < 64 + M ? below : above), sx = x;
-        if (hits(sx, y)) sx = b.right + G + W + M <= innerWidth ? b.right + G : cx0(b.left - G - W);
-        pick = [sx, y];
-      }
-      st.tx = pick[0]; st.ty = pick[1];
-    };
-    const paint = () => {
-      const s = .94 + .06 * st.p, rise = (1 - st.p) * 10;
-      lp.style.opacity = Math.max(0, Math.min(1, st.p)).toFixed(3);
-      lp.style.transform = `translate3d(${st.x.toFixed(1)}px,${(st.y + rise).toFixed(1)}px,0) rotate(${st.r.toFixed(2)}deg) scale(${s.toFixed(3)})`;
-    };
-    const step = now => {
-      const dt = Math.min(.032, last ? (now - last) / 1000 : .016);
-      last = now;
-      const spring = (k, c, x, v, to) => { const a = -k * (x - to) - c * v; v += a * dt; return [x + v * dt, v]; };
-      [st.x, st.vx] = spring(170, 22, st.x, st.vx, st.tx);
-      [st.y, st.vy] = spring(170, 22, st.y, st.vy, st.ty);
-      [st.p, st.vp] = spring(260, 30, st.p, st.vp, st.tp);
-      const lean = Math.max(-6, Math.min(6, st.vx / 120));
-      [st.r, st.vr] = spring(220, 24, st.r, st.vr, lean);
-      paint();
-      const settled = Math.abs(st.x - st.tx) < .3 && Math.abs(st.y - st.ty) < .3 && Math.abs(st.p - st.tp) < .005 && Math.abs(st.vx) < 1 && Math.abs(st.r) < .02;
-      if (settled) { raf = 0; last = 0; if (!st.tp) { st.p = 0; paint(); lp.classList.remove('show'); } return; }
-      raf = requestAnimationFrame(step);
-    };
-    const kick = () => { if (!raf) { last = 0; raf = requestAnimationFrame(step); } };
-    const open = (a, cx, cy) => {
+    // reserve the height of the tallest preview at the current column width
+    const reserve = () => {
       if (!can.matches) return;
-      const fresh = src !== a || !st.tp;
-      src = a; fill(a); lp.classList.add('show');
-      target(cx, cy);
-      if (fresh && st.p < .05) { st.x = st.tx; st.y = st.ty; st.vx = st.vy = st.r = st.vr = 0; }
-      st.tp = 1;
-      if (reduce) { st.x = st.tx; st.y = st.ty; st.p = 1; st.r = 0; paint(); return; }
-      kick();
+      lp.style.minHeight = '';
+      let h = 0;
+      lxs.forEach(a => { fill(a); h = Math.max(h, lp.getBoundingClientRect().height); });
+      lp.style.minHeight = Math.ceil(h) + 'px';
+      if (cur) fill(cur);
     };
-    const close = a => {
-      if (a && src !== a) return;
-      src = null; st.tp = 0;
-      if (reduce) { st.p = 0; paint(); lp.classList.remove('show'); return; }
-      kick();
+    const render = () => {
+      const a = hov || foc;
+      if (!a || !can.matches) {
+        clearTimeout(hideT);
+        // a short grace period lets the pointer cross the border between rows without a blink
+        hideT = setTimeout(() => { if (!(hov || foc)) { lp.classList.remove('show'); cur = null; } }, a ? 0 : 90);
+        return;
+      }
+      clearTimeout(hideT);
+      if (a !== cur) {
+        const swap = cur && lp.classList.contains('show');
+        cur = a; fill(a);
+        if (swap && !reduce && body.animate) body.animate([{ opacity: .35, transform: 'translateY(3px)' }, { opacity: 1, transform: 'none' }], { duration: 200, easing: 'cubic-bezier(.2,.7,.2,1)' });
+      }
+      lp.classList.add('show');
     };
     lxs.forEach(a => {
-      a.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') open(a, e.clientX, e.clientY); });
-      a.addEventListener('pointermove', e => {
-        if (e.pointerType !== 'mouse') return;
-        if (src !== a) { open(a, e.clientX, e.clientY); return; }
-        target(e.clientX, e.clientY);
-        if (reduce) { st.x = st.tx; st.y = st.ty; paint(); } else kick();
-      });
-      a.addEventListener('pointerleave', () => { if (document.activeElement !== a) close(a); });
-      a.addEventListener('focus', () => { if (!a.matches(':focus-visible')) return; const r = a.getBoundingClientRect(); open(a, r.left + Math.min(r.width, 260) / 2, r.top); });
-      a.addEventListener('blur', () => close(a));
+      a.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') { hov = a; render(); } });
+      a.addEventListener('pointerleave', e => { if (hov === a) { hov = null; render(); } });
+      a.addEventListener('focus', () => { if (a.matches(':focus-visible')) { foc = a; render(); } });
+      a.addEventListener('blur', () => { if (foc === a) { foc = null; render(); } });
     });
-    addEventListener('scroll', () => { if (src && document.activeElement !== src) close(); }, { passive: true });
-    can.addEventListener && can.addEventListener('change', () => { if (!can.matches) { src = null; st.tp = st.p = 0; paint(); lp.classList.remove('show'); } });
+    const live = () => {
+      lx.classList.toggle('is-live', can.matches);
+      if (can.matches) reserve(); else { hov = foc = cur = null; lp.classList.remove('show'); }
+    };
+    live();
+    can.addEventListener && can.addEventListener('change', live);
+    let rz = 0;
+    addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(reserve, 120); });
+    document.fonts && document.fonts.ready.then(reserve);
   }
 }
