@@ -126,6 +126,93 @@
     });
   }
 
+  // Home setup timeline ([data-stl]): steps advance on their own every 4.8s while the list is on screen.
+  // Hover, keyboard focus or a click/tap pauses it; it resumes 1.2s after the pointer and focus leave.
+  // A click also selects that step and restarts its interval. No auto-advance with reduced motion.
+  document.querySelectorAll('[data-stl]').forEach(list => {
+    const btns = [...list.querySelectorAll('.stl-b')];
+    if (!btns.length) return;
+    const DUR = 4800, RESUME = 1200;
+    let cur = Math.max(0, btns.findIndex(b => b.getAttribute('aria-current') === 'step'));
+    let elapsed = 0, last = 0, raf = 0, inView = false, hover = false, focus = false, holdUntil = 0;
+    const select = i => {
+      cur = (i + btns.length) % btns.length;
+      btns.forEach((b, j) => {
+        if (j === cur) b.setAttribute('aria-current', 'step'); else b.removeAttribute('aria-current');
+        b.style.setProperty('--p', 0);
+      });
+      elapsed = 0;
+    };
+    const paused = now => hover || focus || now < holdUntil;
+    const frame = now => {
+      raf = 0;
+      if (!inView) return;
+      const dt = last ? Math.min(now - last, 100) : 0;
+      last = now;
+      if (!paused(now)) {
+        elapsed += dt;
+        if (elapsed >= DUR) select(cur + 1);
+        btns[cur].style.setProperty('--p', Math.min(elapsed / DUR, 1).toFixed(4));
+      }
+      raf = requestAnimationFrame(frame);
+    };
+    const start = () => { if (!raf && inView) { last = 0; raf = requestAnimationFrame(frame); } };
+    const hold = () => { holdUntil = performance.now() + RESUME; };
+    btns.forEach((b, i) => b.addEventListener('click', () => { select(i); hold(); }));
+    list.addEventListener('keydown', e => {
+      const i = btns.indexOf(document.activeElement);
+      if (i < 0) return;
+      let n = -1;
+      if (e.key === 'ArrowDown' || e.key === 'ArrowRight') n = i + 1;
+      else if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') n = i - 1;
+      else if (e.key === 'Home') n = 0;
+      else if (e.key === 'End') n = btns.length - 1;
+      if (n < 0 && e.key !== 'ArrowUp' && e.key !== 'ArrowLeft') return;
+      e.preventDefault();
+      n = (n + btns.length) % btns.length;
+      btns[n].focus(); select(n);
+    });
+    if (reduce || !('IntersectionObserver' in window)) return;
+    list.classList.add('is-auto');
+    list.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') hover = true; });
+    list.addEventListener('pointerleave', () => { if (hover) { hover = false; hold(); } });
+    list.addEventListener('focusin', e => { let kb = true; try { kb = e.target.matches(':focus-visible'); } catch (x) {} if (kb) focus = true; });
+    list.addEventListener('focusout', e => { if (!list.contains(e.relatedTarget)) { focus = false; hold(); } });
+    new IntersectionObserver(([e]) => { inView = e.isIntersecting; if (inView) start(); }, { threshold: .35 }).observe(list);
+  });
+
+  // Home setup: copy the email address and the pilot inquiry template ([data-copy-mail]).
+  const copyBtn = document.querySelector('[data-copy-mail]');
+  if (copyBtn) {
+    const mail = document.querySelector('[data-mail]'), ok = copyBtn.parentElement.querySelector('.copy-ok');
+    let t = 0;
+    const say = msg => { if (!ok) return; ok.textContent = msg; clearTimeout(t); t = setTimeout(() => { ok.textContent = ''; }, 2200); };
+    const text = () => {
+      try {
+        const u = new URL(mail.getAttribute('href'));
+        const to = decodeURIComponent(u.pathname), q = u.searchParams;
+        return 'To: ' + to + '\nSubject: ' + (q.get('subject') || '') + '\n\n' + (q.get('body') || '');
+      } catch (e) { return 'vikrant@intellible.io'; }
+    };
+    const fallback = s => {
+      const ta = document.createElement('textarea');
+      ta.value = s; ta.setAttribute('readonly', ''); ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0;pointer-events:none';
+      document.body.appendChild(ta); ta.select();
+      let done = false;
+      try { done = document.execCommand('copy'); } catch (e) { done = false; }
+      ta.remove(); copyBtn.focus();
+      return done;
+    };
+    copyBtn.addEventListener('click', () => {
+      const s = text();
+      const fail = () => say(fallback(s) ? 'Copied' : 'Copy failed: email vikrant@intellible.io');
+      try {
+        if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(s).then(() => say('Copied'), fail);
+        else fail();
+      } catch (e) { fail(); }
+    });
+  }
+
   // Home hero: a static ranked call list (HTML). The full demo opens in the dialog below.
 
   // Full demo in a dialog, with sound and controls.

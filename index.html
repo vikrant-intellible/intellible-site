@@ -335,20 +335,15 @@ html.article{scroll-snap-type:none!important}
 </header>
 
 <main id="main" tabindex="-1">
-<!-- 1 HERO: copy on top, ranked call list (output list) with the demo trigger below -->
+<!-- 1 HERO -->
 <style>
 .hero{justify-content:flex-start;padding-top:calc(var(--head) + clamp(16px,3.2svh,40px));padding-bottom:clamp(24px,4svh,48px)}
 .hero-copy{position:relative;z-index:3;text-align:center;display:flex;flex-direction:column;align-items:center}
 .hero-copy h1{max-width:900px;font-size:clamp(34px,min(5.2vw,7svh),66px);line-height:1.04}
-.hero-sub{margin:clamp(8px,1.4svh,14px) 0 0;font-size:clamp(20px,1.9vw,26px);font-weight:600;letter-spacing:-.015em;line-height:1.3;color:var(--ink);max-width:880px;text-wrap:balance}
-.hero-for{margin:clamp(6px,1.1svh,10px) 0 0;font-size:14px;line-height:1.4;color:var(--muted)}
+.hero-sub{margin:clamp(10px,1.6svh,16px) 0 0;font-size:clamp(17px,1.45vw,21px);font-weight:600;letter-spacing:-.01em;line-height:1.38;color:var(--olive);max-width:880px;text-wrap:balance}
+.hero-sub .hl{color:var(--ink);padding:0 .14em;margin:0 -.04em;border-radius:3px;background:linear-gradient(transparent 56%,#ffd9a0 56%,#ffd9a0 94%,transparent 94%);-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .hero-ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:clamp(14px,2.3svh,22px)}
-.hero-note{margin:10px 0 0;font-size:13px;line-height:1.4;color:var(--muted);text-wrap:balance}
-/* highlighted demo triggers: warm sun accent, ink text (about 10:1 contrast) */
-.btn-demo{background:#ffe9c4;color:var(--ink);border:1.5px solid var(--sun);box-shadow:0 0 0 4px rgba(255,157,0,.14);padding:0 20px 0 8px}
-.btn-demo:hover{background:#ffdfa8}
-.btn-demo .pi{width:28px;height:28px;flex:none;border-radius:999px;background:var(--ink);display:grid;place-items:center}
-.btn-demo:focus-visible,.demo-btn:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:999px}
+.hero-price{margin:10px 0 0;font-size:13px;line-height:1.4;color:var(--muted);text-wrap:balance}
 .hero-stage{position:relative;margin-top:clamp(18px,3svh,34px)}
 .ribbon{position:absolute;left:50%;width:100vw;transform:translateX(-50%);top:-84px;height:260px;max-width:none;z-index:1;pointer-events:none}
 .hero-frame{position:relative;z-index:2;margin:0 auto;width:min(880px,100%);padding:8px;border-radius:26px}
@@ -356,9 +351,9 @@ html.article{scroll-snap-type:none!important}
 .cl-head{display:flex;align-items:center;justify-content:space-between;gap:10px 16px;padding-bottom:clamp(8px,1.4svh,14px)}
 .cl-head .disp{font-size:clamp(18px,1.6vw,21px);line-height:1.15}
 .cl-head small{display:block;margin-top:3px;font-size:12px;color:var(--muted)}
-.demo-btn{display:inline-flex;align-items:center;gap:9px;flex:none;height:42px;padding:0 16px 0 6px;border-radius:999px;border:1px solid #f08a00;background:var(--sun);color:var(--ink);font-size:14px;font-weight:600;white-space:nowrap;cursor:pointer;box-shadow:0 0 0 4px rgba(255,157,0,.18),0 6px 16px rgba(227,70,8,.18);transition:background .2s ease,box-shadow .2s ease}
-.demo-btn:hover{background:#ffad2b;box-shadow:0 0 0 5px rgba(255,157,0,.26),0 8px 20px rgba(227,70,8,.22)}
-.demo-btn i{width:30px;height:30px;border-radius:999px;background:var(--ink);display:grid;place-items:center}
+.demo-btn{display:inline-flex;align-items:center;gap:8px;flex:none;height:36px;padding:0 14px 0 5px;border-radius:999px;border:1px solid rgba(205,201,181,.85);background:#fff;color:var(--ink);font-size:13px;font-weight:500;white-space:nowrap;cursor:pointer;transition:background .2s ease}
+.demo-btn:hover{background:var(--bg2)}
+.demo-btn i{width:26px;height:26px;border-radius:999px;background:var(--sun);display:grid;place-items:center}
 .demo-btn .s{display:none}
 .cl-row{display:grid;grid-template-columns:22px 26px minmax(0,1.15fr) minmax(0,1.4fr) 44px 92px;align-items:center;column-gap:12px;padding:clamp(8px,1.35svh,12px) 0;border-top:1px solid var(--line);font-size:14px;color:var(--olive)}
 .cl-row.cols{padding:0 0 6px;border-top:0}
@@ -371,12 +366,17 @@ html.article{scroll-snap-type:none!important}
 .dec{justify-self:start;font-size:12px;font-weight:500;line-height:1;padding:6px 10px;border-radius:999px;white-space:nowrap;border:1px solid rgba(205,201,181,.9);color:var(--olive);background:#fff}
 .dec.now{background:var(--ink);border-color:var(--ink);color:var(--cream)}
 .dec.now::before{content:"";display:inline-block;width:6px;height:6px;margin-right:6px;border-radius:999px;background:var(--sun);vertical-align:1px}
+.hero-facts{position:relative;z-index:2;list-style:none;margin:clamp(16px,2.6svh,24px) auto 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px;max-width:1100px;font-size:13px;line-height:1.4;color:var(--muted)}
+.hero-facts li{display:flex;align-items:center;gap:9px}
+.hero-facts li::before{content:"";width:4px;height:4px;flex:none;border-radius:999px;background:var(--ember);opacity:.75}
 .askbar{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:15;display:flex;gap:8px;width:max-content;max-width:calc(100vw - 24px)}
 .askbar a:first-child{width:min(340px,58vw);height:44px;display:flex;align-items:center;gap:10px;padding:0 6px 0 16px;border-radius:999px;font-size:14px;color:var(--muted)}
 .askbar a:first-child span{flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;transition:opacity .25s}
 /* hidden until the cookie choice is made or the visitor scrolls past the hero (site.js); hidden = not focusable or clickable */
 .askbar{transition:opacity .3s ease,transform .3s ease,visibility 0s linear 0s}
 .askbar.is-hidden{opacity:0;visibility:hidden;pointer-events:none;transform:translate(-50%,12px);transition:opacity .3s ease,transform .3s ease,visibility 0s linear .3s}
+body:has(.askbar.is-hidden) .ck{bottom:16px}
+@media (max-width:640px){body:has(.askbar.is-hidden) .ck{bottom:12px}}
 .askbar b{width:32px;height:32px;flex:none;border-radius:999px;background:var(--ink);display:grid;place-items:center}
 @media (max-width:420px){
   .cl-head{flex-wrap:wrap}
@@ -384,30 +384,29 @@ html.article{scroll-snap-type:none!important}
 }
 @media (max-width:700px){
   .hero-copy h1{font-size:clamp(30px,8.6vw,36px)}
-  .hero-sub{font-size:19px;line-height:1.3;max-width:420px}
-  .hero-for{font-size:13px}
-  .hero-note{font-size:12px;margin-top:8px}
+  .hero-sub{font-size:17px;line-height:1.36;max-width:420px}
+  .hero-price{font-size:12.5px;max-width:300px}
   .hero-frame{padding:6px;border-radius:22px}
   .hero-frame .in{border-radius:17px;padding:12px 14px 2px}
-  .demo-btn{height:38px;padding-right:13px;font-size:13px}.demo-btn i{width:26px;height:26px}
+  .demo-btn{height:34px;padding-right:12px}
   .demo-btn .l{display:none}.demo-btn .s{display:inline}
   .cl-row.cols{display:none}
   .cl-row{grid-template-columns:16px 26px minmax(0,1fr) auto;grid-template-areas:"rk av nm sc" "rk av why dec";column-gap:10px;row-gap:3px;padding:10px 0;align-items:start}
   .cl-row .rk{grid-area:rk;padding-top:4px}.cl-row .av{grid-area:av}.cl-nm{grid-area:nm}.cl-nm small{display:none}
   .cl-why{grid-area:why;font-size:12px;line-height:1.35;color:var(--muted)}
   .cl-row .score{grid-area:sc;justify-self:end}.cl-row .dec{grid-area:dec;justify-self:end;align-self:start}
+  .hero-facts{gap:4px 16px;font-size:12.5px;max-width:340px}
 }
 </style>
 <section class="screen hero" aria-labelledby="hero-title">
   <div class="hero-copy">
-    <h1 id="hero-title">Know why you lose deals and customers</h1>
-    <p class="hero-sub">And see which ones you can still win back</p>
-    <p class="hero-for">Built for B2B SaaS and subscription companies</p>
+    <h1 id="hero-title">Know why you lose deals and customers.</h1>
+    <p class="hero-sub">And get a <span class="hl">ranked list</span> of the lost deals and churned accounts still worth winning back.</p>
     <div class="hero-ctas">
       <a class="btn btn-dark" href="https://calendly.com/vikrant-intellible/30min"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="#ff9d00" stroke-width="1.6"><circle cx="7" cy="7" r="5.5" stroke-dasharray="2 2.6"/><circle cx="7" cy="7" r="2"/></svg>Book a call</a>
-      <button type="button" class="btn btn-demo" data-play><span class="pi" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 16 16"><path d="M5.5 3.2v9.6L13 8z" fill="#ff9d00"/></svg></span>Watch the demo</button>
+      <a class="btn gl" href="#what-you-get">See what you get</a>
     </div>
-    <p class="hero-note">Demo uses a sample B2B company</p>
+    <p class="hero-price">Win-back audit: US$599 early access pricing, one-off, excl. VAT.</p>
   </div>
   <div class="hero-stage">
     <svg class="ribbon" aria-hidden="true" viewBox="0 0 1280 260" preserveAspectRatio="none">
@@ -424,58 +423,27 @@ html.article{scroll-snap-type:none!important}
       </g>
     </svg>
     <div class="hero-frame g">
-      <div class="in" role="group" aria-label="Sample B2B company: ranked call list">
+      <div class="in" role="group" aria-label="Sample ranked call list">
         <div class="cl-head">
-          <div><div class="disp">Who to win back</div><small>Sample B2B company · Ranked call list</small></div>
-          <button type="button" class="demo-btn" data-play aria-label="Watch the demo, 2 minutes, full Intellible demo with sound"><i><svg aria-hidden="true" width="12" height="12" viewBox="0 0 16 16"><path d="M5.5 3.2v9.6L13 8z" fill="#ff9d00"/></svg></i><span class="l">Watch the demo · 2 min</span><span class="s">Demo · 2 min</span></button>
+          <div><div class="disp">Who to win back</div><small>Meridian Pay · Ranked call list</small></div>
+          <button type="button" class="demo-btn" data-play aria-label="Watch the demo, 2 minutes, full Intellible demo with sound"><i><svg aria-hidden="true" width="11" height="11" viewBox="0 0 16 16"><path d="M5 3.2v9.6L13 8z" fill="#010001"/></svg></i><span class="l">Watch the demo · 2 min</span><span class="s">Demo · 2 min</span></button>
         </div>
         <div class="cl-row cols" aria-hidden="true"><span>#</span><span></span><span>ACCOUNT</span><span>REASON</span><span>SCORE</span><span>DECISION</span></div>
-        <div class="cl-row"><span class="rk">01</span><span class="av">FF</span><span class="cl-nm"><b>Falcon Freight</b><small>Past customer · $48,000/yr</small></span><span class="cl-why">Renewal pricing has changed</span><span class="score">92</span><span class="dec now">Call now</span></div>
-        <div class="cl-row"><span class="rk">02</span><span class="av">BL</span><span class="cl-nm"><b>Bridgeport Logistics</b><small>Lost deal · $26,000/yr</small></span><span class="cl-why">A new head of sales joined</span><span class="score">91</span><span class="dec now">Call now</span></div>
-        <div class="cl-row"><span class="rk">03</span><span class="av">NC</span><span class="cl-nm"><b>Northfield Clinics</b><small>Past customer · $62,000/yr</small></span><span class="cl-why">Still in contract with a rival</span><span class="score">88</span><span class="dec">Wait</span></div>
-        <div class="cl-row"><span class="rk">04</span><span class="av">HR</span><span class="cl-nm"><b>Harbour Retail</b><small>Past customer</small></span><span class="cl-why">Champion left</span><span class="score">84</span><span class="dec now">Call now</span></div>
+        <div class="cl-row"><span class="rk">01</span><span class="av">FF</span><span class="cl-nm"><b>Falcon Freight</b><small>Churned</small></span><span class="cl-why">Renewal pricing has changed</span><span class="score">92</span><span class="dec now">Call now</span></div>
+        <div class="cl-row"><span class="rk">02</span><span class="av">BL</span><span class="cl-nm"><b>Bridgeport Logistics</b><small>Lost deal · AED 96,000</small></span><span class="cl-why">A new head of sales joined</span><span class="score">91</span><span class="dec now">Call now</span></div>
+        <div class="cl-row"><span class="rk">03</span><span class="av">NC</span><span class="cl-nm"><b>Northfield Clinics</b><small>Churned</small></span><span class="cl-why">Still in contract with a rival</span><span class="score">88</span><span class="dec">Wait</span></div>
+        <div class="cl-row"><span class="rk">04</span><span class="av">HR</span><span class="cl-nm"><b>Harbour Retail</b><small>Churned</small></span><span class="cl-why">Champion left</span><span class="score">84</span><span class="dec now">Call now</span></div>
       </div>
     </div>
   </div>
+  <ul class="hero-facts">
+    <li>Churned customers and closed-lost deals</li>
+    <li>Connect your CRM or upload a file</li>
+    <li>Ranked call list with the reasons behind every score</li>
+    <li>Delivered into your CRM or as a file</li>
+  </ul>
 </section>
 
-<!-- Styles from the previous section 2: kept because .nb still styles the "A call list your team can work today" section below -->
-<style>
-.both{margin-top:28px;padding:clamp(28px,3.2vw,40px) clamp(16px,3vw,40px) clamp(20px,2.6vw,32px)}
-.both-head{text-align:center}
-.both-head small{display:block;font-size:14px;color:var(--olive);margin-bottom:8px}
-.lists{margin:28px auto 0;max-width:1040px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.list{border-radius:24px;padding:22px 24px 8px;display:flex;flex-direction:column}
-.list h3{font-size:clamp(22px,2vw,26px);line-height:1.15}
-.list p{margin:8px 0 0;font-size:14px;line-height:1.5;color:var(--olive);max-width:440px}
-.list .rows{padding-top:16px}
-.who{flex:1;display:flex;align-items:center;gap:12px}
-.who b{flex:1;font-weight:500}
-.who .tag{width:46%;font-size:12px;line-height:1.35;color:var(--muted)}
-.lrow .score{white-space:nowrap}
-.notes{display:grid;gap:6px;margin-top:16px}
-.nb{position:relative;height:24px;width:var(--w);display:flex;align-items:center;padding-left:12px;font-size:12px;color:var(--olive);white-space:nowrap}
-.nb i{position:absolute;inset:0;border-radius:999px;background:rgba(255,255,255,.45);border:1px solid rgba(255,255,255,.75);transform-origin:left center}
-.nb:first-child i{background:linear-gradient(90deg,#ffc56b,#ff9d00);border-color:rgba(255,255,255,.5)}
-.nb:first-child{color:var(--ink)}
-.nb span{position:relative}
-.nb span::before{content:"";position:absolute;inset:-4px -10px;border-radius:999px;background:rgba(255,255,255,.85);box-shadow:0 6px 16px rgba(140,70,0,.12);opacity:0;z-index:-1}
-.notes.mo .nb{transition:transform .7s cubic-bezier(.2,.7,.2,1) calc(var(--k)*80ms),opacity .4s ease calc(var(--k)*80ms)}
-.notes.mo .nb i{transition:transform .45s ease calc(.6s + var(--k)*40ms),opacity .3s ease calc(.55s + var(--k)*40ms)}
-.notes.mo .nb span::before{transition:opacity .35s ease calc(.6s + var(--k)*40ms)}
-.notes.mo.pre .nb,.notes.mo.pre .nb i,.notes.mo.pre .nb span::before{transition:none}
-.notes.mo.pre .nb{transform:translate(var(--x),var(--y)) rotate(var(--r))}
-.notes.mo.pre .nb i{transform:scaleX(0);opacity:0}
-.notes.mo.pre .nb span::before{opacity:1}
-.lists.mo>.list{transition:opacity .5s ease calc(var(--k)*80ms),transform .5s ease calc(var(--k)*80ms)}
-.lists.mo.pre>.list{transition:none;opacity:0;transform:translateY(16px)}
-.intel-band{padding:clamp(56px,8vw,96px) var(--pad);text-align:center}
-.intel-band h2{max-width:760px;margin:0 auto}
-.intel-band a{display:inline-block;margin-top:16px;font-size:15px;font-weight:500;color:var(--ink);text-decoration:underline;text-decoration-color:rgba(227,70,8,.5);text-underline-offset:4px}
-.intel-band a:hover{text-decoration-color:var(--ember)}
-@media (max-width:900px){.lists{grid-template-columns:1fr}.list{padding:20px 18px 6px}}
-@media (max-width:600px){.who{flex-direction:column;align-items:flex-start;gap:1px}.who .tag{width:auto}}
-</style>
 <!-- 2 WHAT YOU GET (v2) -->
 <style>
 .v2s{position:relative;padding:72px var(--pad)}
@@ -490,11 +458,12 @@ html.article{scroll-snap-type:none!important}
 .slot p{margin:0;font-size:14px;letter-spacing:.02em;color:var(--muted);text-align:center}
 .slot-line{margin:20px auto 0;max-width:640px;text-align:center;font-size:16px;line-height:1.55;color:var(--olive);text-wrap:balance}
 #ask-slack{padding-top:24px}
+#what-you-get{scroll-margin-top:24px}
 @media (max-width:900px){.parts{grid-template-columns:1fr;margin-top:28px}.part-ic{margin-bottom:16px}}
 @media (max-width:640px){.v2s{padding:48px var(--pad)}#ask-slack{padding-top:8px}.slot{margin-top:24px;border-radius:16px}.slot p{font-size:13px}.slot-line{font-size:15px}}
 </style>
 <section class="v2s" id="parts" aria-labelledby="parts-title">
-  <div class="wrap">
+  <div class="wrap" id="what-you-get">
     <h2 id="parts-title">Understand why you lose, then win back the accounts worth going back to</h2>
     <div class="parts">
       <div class="part">
@@ -522,223 +491,192 @@ html.article{scroll-snap-type:none!important}
   </div>
 </section>
 
-<!-- 3-5 FEATURES -->
+<!-- shared bits the hero still uses (.av avatars, .score badges), plus a visually hidden helper -->
 <style>
-.feat{display:grid;grid-template-columns:minmax(0,520px) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:center}
-.feat.flip .copy{order:2}
-.copy .pill{margin-bottom:18px}
-.copy [data-acc]{margin-top:40px}
-.vis{height:clamp(380px,56svh,500px)}
-.vis .card{position:absolute;border-radius:22px;padding:18px 20px}
-.lrow{display:flex;align-items:center;gap:12px;padding:11px 0;border-top:1px solid rgba(255,255,255,.5);font-size:13px}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 .av{width:26px;height:26px;flex:none;border-radius:999px;background:rgba(22,18,16,.82);color:var(--cream);font-size:12px;font-weight:600;display:grid;place-items:center}
 .score{font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.45);border:1px solid rgba(255,255,255,.75);color:#6b3a00}
-.chips{position:absolute;display:flex;flex-wrap:wrap;gap:8px}
-.chip{font-size:12px;padding:7px 14px;border-radius:999px;color:var(--olive)}
-.chip.dark{background:rgba(1,0,1,.8);color:var(--cream)}
-.intro{margin-bottom:40px}
-@media (max-width:900px){.feat{grid-template-columns:1fr}.feat.flip .copy{order:0}.vis{height:auto;min-height:440px}.vis .card,.chips{left:16px!important;right:16px!important;width:auto!important}.intro{margin-bottom:28px}}
 </style>
-<section class="screen" aria-labelledby="f1">
-  <div class="wrap">
-    <div class="rule"></div>
-    <div class="intro" style="margin-top:36px">
-      <h2>Two kinds of lost revenue. One audit.</h2>
-      <p class="lead">Customers who bought and left, and deals that never closed. We research both and hand you one ranked list.</p>
-    </div>
-    <div class="feat">
-      <div class="copy">
-        <span class="pill gl">Churned customers</span>
-        <h3 id="f1">Win back the customers<br>who left</h3>
-        <div data-acc data-auto data-i="0">
-          <div class="acc open"><button type="button" aria-expanded="true">Why they really left</button><div class="body"><div><p>We read the exit notes and check them against how the account actually used you.</p></div></div></div>
-          <div class="acc"><button type="button" aria-expanded="false">What has changed since</button><div class="body"><div><p>Hiring, funding, new leaders, a feature you shipped. Only signals dated after they left count.</p></div></div></div>
-          <div class="acc"><button type="button" aria-expanded="false">Who to call, and the opening line</button><div class="body"><div><p>Each account comes with the right person and a suggested first line, tied to why they left.</p></div></div></div>
-        </div>
-      </div>
-      <div class="vis stage warm1">
-        <div class="card g" style="top:48px;left:8%;width:84%;padding-bottom:8px">
-          <div style="display:flex;gap:8px;padding-bottom:12px;font-size:13px"><b style="font-weight:600">Meridian Pay</b><span style="color:var(--muted)">Churned customers</span></div>
-          <div class="lrow"><span style="width:12px;color:var(--muted)">1</span><span class="av">FF</span><span style="flex:1;font-weight:500">Falcon Freight</span><span style="width:38%;font-size:12px;color:var(--muted)">Pricing after renewal</span><span class="score">92</span></div>
-          <div class="lrow"><span style="width:12px;color:var(--muted)">2</span><span class="av">NC</span><span style="flex:1;font-weight:500">Northfield Clinics</span><span style="width:38%;font-size:12px;color:var(--muted)">Missing multi-branch reporting</span><span class="score">88</span></div>
-          <div class="lrow"><span style="width:12px;color:var(--muted)">3</span><span class="av">HR</span><span style="flex:1;font-weight:500">Harbour Retail</span><span style="width:38%;font-size:12px;color:var(--muted)">Champion left</span><span class="score">84</span></div>
-        </div>
-        <div class="card g" style="top:62%;left:18%;width:72%;transform:translateY(-50%)"><div style="font-size:12px;color:var(--muted)">Opening line · Falcon Freight</div><div style="margin-top:4px;font-size:14px;line-height:1.4;color:var(--ink)">You left over renewal pricing. That has changed.</div></div>
-        <div class="chips" style="bottom:28px;left:18%"><span class="chip g">Call: Head of Operations</span><span class="chip dark">Score 92</span></div>
-      </div>
-    </div>
-  </div>
-</section>
 
-<section class="screen" aria-labelledby="f2">
-  <div class="wrap">
-    <div class="feat flip">
-      <div class="copy">
-        <span class="pill gl">Closed-lost deals</span>
-        <h3 id="f2">Reopen the deals<br>worth a second go</h3>
-        <div data-acc data-auto data-i="0">
-          <div class="acc open"><button type="button" aria-expanded="true">Call now, wait or leave it</button><div class="body"><div><p>Every lost deal gets a decision, and the reason behind it.</p></div></div></div>
-          <div class="acc"><button type="button" aria-expanded="false">Comes back when the date they gave arrives</button><div class="body"><div><p>"Call us after March" is kept. The deal returns to the list on its own when the date passes.</p></div></div></div>
-          <div class="acc"><button type="button" aria-expanded="false">Spots a rival contract up for renewal</button><div class="body"><div><p>Lost to a rival? We estimate when that contract renews and bring the deal back in time.</p></div></div></div>
-        </div>
-      </div>
-      <div class="vis stage warm2">
-        <div class="card g" style="top:48px;left:8%;width:84%;padding:20px 22px">
-          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;align-items:baseline"><span class="disp" style="font-size:20px">Bridgeport Logistics</span><span style="font-size:12px;color:var(--olive)">Lost 14 Mar · AED 96,000</span></div>
-          <div class="lbl" style="margin-top:16px">WHY IT WAS LOST</div>
-          <div style="margin-top:6px;font-size:14px;color:var(--ink)">Price. Went with a cheaper rival.</div>
-          <div class="lbl" style="margin-top:16px">WHAT HAS CHANGED</div>
-          <div style="margin-top:8px;display:grid;gap:8px;font-size:13px;color:var(--olive)"><span>The rival raised its fees for logistics merchants</span><span>A new head of sales joined in December</span></div>
-        </div>
-        <div class="card g" style="top:64%;left:18%;width:72%;transform:translateY(-50%);display:flex;justify-content:space-between;align-items:center;gap:12px"><div><div style="font-size:12px;color:var(--muted)">Decision</div><div style="margin-top:4px;font-size:15px;font-weight:500">Call now</div></div><span class="chip dark" style="color:var(--sun)">Winnable now</span></div>
-        <div class="chips" style="bottom:28px;left:18%"><span class="chip g">Waiting for their date: 19</span><span class="chip g">Still a bad fit: 8</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="screen" id="rehearse" aria-labelledby="f3">
-  <div class="wrap">
-    <div class="feat">
-      <div class="copy">
-        <span class="pill gl">Both lists</span>
-        <h3 id="f3">Walk into the call<br>knowing the pushback</h3>
-        <div data-acc data-auto data-i="0">
-          <div class="acc open"><button type="button" aria-expanded="true">Three objections, three starting answers</button><div class="body"><div><p>Each pitch is pressure-tested against an AI-simulated version of that specific buyer before it goes to your rep.</p></div></div></div>
-          <div class="acc"><button type="button" aria-expanded="false">What is still open</button><div class="body"><div><p>The objections no answer settled yet, so nobody is caught off guard.</p></div></div></div>
-          <div class="acc"><button type="button" aria-expanded="false">What to decide before the call</button><div class="body"><div><p>Pricing, support or migration help: the calls your team should make first.</p></div></div></div>
-        </div>
-      </div>
-      <div class="vis stage warm1">
-        <div style="position:absolute;top:44px;left:7%;right:7%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px">
-          <div class="g" style="border-radius:16px;padding:12px"><div class="lbl">OWNER</div><div style="margin-top:4px;font-size:13px;font-weight:500">Managing director</div></div>
-          <div class="g" style="border-radius:16px;padding:12px"><div class="lbl">FINANCE</div><div style="margin-top:4px;font-size:13px;font-weight:500">Finance director</div></div>
-          <div class="g" style="border-radius:16px;padding:12px"><div class="lbl">NEW LEADER</div><div style="margin-top:4px;font-size:13px;font-weight:500">Head of sales</div></div>
-          <div class="g" style="border-radius:16px;padding:12px"><div class="lbl">ADVOCATE</div><div style="margin-top:4px;font-size:13px;font-weight:500">Sceptic</div></div>
-        </div>
-        <div class="card g" style="top:34%;left:7%;width:70%"><div style="font-size:12px;color:var(--muted)">Finance director</div><div style="margin-top:4px;font-size:14px;color:var(--ink)">"Switching costs more than we save."</div></div>
-        <div class="card g" style="top:52%;left:23%;width:70%"><div style="font-size:12px;color:var(--muted)">Starting answer</div><div style="margin-top:4px;font-size:14px;color:var(--ink)">Show the saving at their volume, net of setup.</div></div>
-        <div class="card g" style="top:70%;left:7%;width:70%"><div style="font-size:12px;color:var(--muted)">Sceptic</div><div style="margin-top:4px;font-size:14px;color:var(--ink)">"The rival works. Why take the risk?"</div></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 6 CRMS + GET STARTED -->
+<!-- 4 SETUP (v2): auto-advancing step timeline + empty slot for Snippet 1 (Setup). Timeline logic lives in site.js ([data-stl]). -->
 <style>
-.tiles{margin-top:28px;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:10px}
-.tile{height:92px;border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:10px;text-align:center}
-.tile img{height:30px;width:auto;max-width:86%;object-fit:contain}
-.tile span{font-size:13px;color:var(--olive)}
-.steps-wrap{display:grid;grid-template-columns:minmax(0,330px) minmax(0,1fr);gap:48px;margin-top:24px;align-items:start}
-.step{padding:8px 0 12px;border-bottom:1px solid var(--line)}
-.step .disp{font-size:26px}
-.step div:last-child{margin-top:4px;font-size:14px;color:var(--olive)}
-.setup{height:clamp(260px,32svh,300px)}
-.setup .card{position:absolute;border-radius:22px;padding:20px}
-@media (max-width:1000px){.tiles{grid-template-columns:repeat(3,minmax(0,1fr))}.steps-wrap{grid-template-columns:1fr}}
-@media (max-width:700px){.setup{height:auto;min-height:420px}.setup .card{left:16px!important;right:16px!important;width:auto!important}}
+.v2s .v2-sub{margin:14px auto 0;max-width:640px;text-align:center;font-size:16px;line-height:1.55;color:var(--olive);text-wrap:balance}
+.setup2{margin:32px auto 0;max-width:1100px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(28px,4vw,56px);align-items:center}
+.stl{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.stl-i{position:relative}
+.stl-b{position:relative;z-index:1;display:grid;grid-template-columns:32px minmax(0,1fr);column-gap:16px;width:100%;padding:10px 14px 12px 10px;border:1px solid transparent;border-radius:16px;background:none;font:inherit;text-align:left;color:var(--muted);cursor:pointer;transition:background .25s ease,border-color .25s ease,color .25s ease}
+.stl-b:hover{background:rgba(241,238,230,.6)}
+.stl-b[aria-current="step"]{background:var(--bg2);border-color:var(--line);color:var(--olive)}
+.stl-b:focus-visible{outline:2px solid var(--ember);outline-offset:2px}
+.stl-n{grid-row:1/3;width:32px;height:32px;border-radius:999px;display:grid;place-items:center;font-size:13px;font-weight:600;font-variant-numeric:tabular-nums;background:#fff;border:1px solid rgba(49,44,33,.28);color:var(--olive);transition:background .25s ease,color .25s ease,border-color .25s ease}
+.stl-b[aria-current="step"] .stl-n{background:var(--ink);border-color:var(--ink);color:var(--cream)}
+/* the rail between the numbered dots */
+.stl-i:not(:last-child)::before{content:"";position:absolute;left:26px;top:48px;bottom:-12px;width:1px;background:rgba(49,44,33,.22);z-index:0;pointer-events:none}
+.stl-t{display:block;padding-top:5px;font-family:Archivo,sans-serif;font-weight:500;font-size:clamp(18px,1.5vw,20px);line-height:1.25;letter-spacing:-.01em;color:var(--ink)}
+.stl-d{display:block;margin-top:4px;font-size:15px;line-height:1.45}
+/* progress cue on the active step: a thin line that fills over the auto-advance interval (site.js sets --p) */
+.stl-p{display:none;grid-column:2;margin-top:10px;height:2px;border-radius:2px;background:rgba(49,44,33,.12);overflow:hidden}
+.stl-p i{display:block;height:100%;background:var(--ember);transform-origin:left center;transform:scaleX(var(--p,0))}
+.stl.is-auto .stl-b[aria-current="step"] .stl-p{display:block}
+.setup2 .slot{margin:0;max-width:none;width:100%}
+.v2-ctas{margin:28px auto 0;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px 20px}
+.mail-alt{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;font-size:14px;color:var(--muted)}
+.mail-alt a{color:var(--ink);font-weight:500;text-decoration:underline;text-decoration-color:rgba(227,70,8,.5);text-underline-offset:4px}
+.mail-alt a:hover{text-decoration-color:var(--ember)}
+.copy-btn{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 14px;border-radius:999px;border:1px solid rgba(49,44,33,.28);background:#fff;font:inherit;font-size:13px;font-weight:500;color:var(--ink);cursor:pointer}
+.copy-btn:hover{border-color:var(--ink)}
+.copy-btn:focus-visible,.mail-alt a:focus-visible{outline:2px solid var(--ember);outline-offset:3px}
+.copy-ok{min-width:52px;font-size:13px;font-weight:500;color:var(--olive)}
+@media (max-width:900px){.setup2{grid-template-columns:1fr;gap:24px;margin-top:28px}}
+@media (max-width:640px){.v2s .v2-sub{font-size:15px}.stl-b{column-gap:12px;padding:10px 10px 12px 6px}.stl-i:not(:last-child)::before{left:22px;top:44px}.stl-d{font-size:14px}.v2-ctas{margin-top:24px;flex-direction:column;gap:12px}.mail-alt{justify-content:center;text-align:center}}
+@media (prefers-reduced-motion:reduce){.stl-b,.stl-n{transition:none}}
 </style>
-<section class="screen" aria-labelledby="crm-title">
+<section class="v2s" id="setup" aria-labelledby="setup-title">
   <div class="wrap">
-    <div class="rule"></div>
-    <h2 id="crm-title" style="margin-top:28px">Works with your CRM</h2>
-    <p class="lead">Connect it, or send an export. Any of these, or a plain spreadsheet.</p>
-    <div class="tiles">
-      <div class="tile gl"><img src="/assets/logos/hubspot.svg" alt="" width="512" height="149" loading="lazy" decoding="async"><span>HubSpot</span></div>
-      <div class="tile gl"><img src="/assets/logos/salesforce.svg" alt="" width="256" height="180" loading="lazy" decoding="async"><span>Salesforce</span></div>
-      <div class="tile gl"><img src="/assets/logos/pipedrive.svg" alt="" width="512" height="117" loading="lazy" decoding="async"><span>Pipedrive</span></div>
-      <div class="tile gl"><img src="/assets/logos/zoho.svg" alt="" width="512" height="220" loading="lazy" decoding="async"><span>Zoho</span></div>
-      <div class="tile gl"><img src="/assets/logos/monday.svg" alt="" width="256" height="156" loading="lazy" decoding="async"><span>monday.com</span></div>
-      <div class="tile gl"><img src="/assets/logos/odoo.svg" alt="" width="24" height="24" loading="lazy" decoding="async"><span>Odoo</span></div>
-      <div class="tile gl"><img src="/assets/logos/excel.svg" alt="" width="32" height="32" loading="lazy" decoding="async"><span>Excel</span></div>
-      <div class="tile gl"><img src="/assets/logos/googlesheets.svg" alt="" width="24" height="24" loading="lazy" decoding="async"><span>Google Sheets</span></div>
-      <div class="tile gl"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 30 30" fill="none" stroke="#312c21" stroke-width="1.6"><path d="M8 3h10l6 6v18H8z"/><path d="M18 3v6h6M11 17h10M11 21h10M11 13h4"/></svg><span>Any CSV</span></div>
+    <h2 id="setup-title">Connect your stack in minutes or upload a spreadsheet</h2>
+    <p class="v2-sub">HubSpot connects with one sign-in and Intellible finds the right fields for you, so there's nothing to export or map.</p>
+    <div class="setup2">
+      <ol class="stl" data-stl aria-label="Setup steps">
+        <li class="stl-i"><button type="button" class="stl-b" aria-current="step"><span class="stl-n" aria-hidden="true">1</span><span class="stl-t">Connect HubSpot or upload a file</span><span class="stl-d">Sign in to HubSpot and approve read-only access in one click, or send a CSV or Excel export if you use another CRM.</span><span class="stl-p" aria-hidden="true"><i></i></span></button></li>
+        <li class="stl-i"><button type="button" class="stl-b"><span class="stl-n" aria-hidden="true">2</span><span class="stl-t">Confirm your fields</span><span class="stl-d">Intellible finds details like lost reasons and churn dates on its own, and only asks you when something isn't clear.</span><span class="stl-p" aria-hidden="true"><i></i></span></button></li>
+        <li class="stl-i"><button type="button" class="stl-b"><span class="stl-n" aria-hidden="true">3</span><span class="stl-t">Add product usage if you have it</span><span class="stl-d">Connect BigQuery, Snowflake, PostHog or Mixpanel to bring in monthly totals that show which customers were really using your product.</span><span class="stl-p" aria-hidden="true"><i></i></span></button></li>
+        <li class="stl-i"><button type="button" class="stl-b"><span class="stl-n" aria-hidden="true">4</span><span class="stl-t">Start asking in Slack</span><span class="stl-d">Mention @intellible in a channel or send it a direct message whenever you want an answer.</span><span class="stl-p" aria-hidden="true"><i></i></span></button></li>
+      </ol>
+      <div class="slot"><p>Sample B2B company · Video placeholder</p></div>
     </div>
-    <div class="rule" style="margin-top:40px"></div>
-    <h2 style="margin-top:32px">Get started in three steps</h2>
-    <div class="steps-wrap">
-      <div>
-        <div class="step"><div class="disp">1.</div><div>Connect your CRM or upload a file</div></div>
-        <div class="step"><div class="disp">2.</div><div>We research every lost account and deal</div></div>
-        <div class="step"><div class="disp">3.</div><div>You get a ranked call list</div></div>
-      </div>
-      <div class="setup stage warm3">
-        <div class="card g" style="top:28px;left:6%;width:42%">
-          <div style="font-size:15px;font-weight:600">Connect your CRM</div>
-          <div style="margin-top:14px;height:38px;border-radius:999px;background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.8)"></div>
-          <div style="margin-top:10px;height:40px;border-radius:999px;background:var(--ink);color:var(--cream);font-size:13px;display:grid;place-items:center">Connect</div>
-          <div style="margin-top:14px;height:64px;border-radius:16px;border:1px dashed rgba(49,44,33,.35);display:grid;place-items:center;font-size:12px;color:var(--olive)">or upload CSV / Excel</div>
-        </div>
-        <div class="card g" style="top:56px;left:52%;width:42%">
-          <div style="font-size:12px;color:var(--muted)">Mapped from your export</div>
-          <div style="margin-top:10px;display:grid;gap:8px;font-size:13px;color:var(--olive)"><span>Account name → Company</span><span>Closed lost reason → Reason on file</span><span>Notes → Call and email notes</span><span>Amount → Annual value</span></div>
-        </div>
+    <div class="v2-ctas">
+      <a class="btn btn-dark" href="https://calendly.com/vikrant-intellible/30min">Book a call</a>
+      <div class="mail-alt">
+        <a href="mailto:vikrant@intellible.io?subject=Intellible%201-month%20paid%20pilot%20inquiry&amp;body=Hi%20Vikrant%2C%0A%0AI%27d%20like%20to%20learn%20more%20about%20Intellible%27s%20%24599%201-month%20paid%20pilot%20for%20our%20team.%0A%0A-%20Company%3A%0A-%20CRM%20we%20use%20%28HubSpot%20%2F%20CSV%20or%20Excel%20export%20%2F%20other%29%3A%0A-%20Team%20size%3A%0A-%20What%20we%27d%20like%20to%20learn%20from%20our%20lost%20deals%20or%20customers%3A%0A%0ABest%2C%0A" data-mail>Email vikrant@intellible.io</a>
+        <button type="button" class="copy-btn" data-copy-mail><svg aria-hidden="true" width="13" height="13" viewBox="0 0 14 14" fill="none" stroke="#010001" stroke-width="1.4"><rect x="4.5" y="4.5" width="8" height="8" rx="1.6"/><path d="M9.5 4.5V2.8A1.3 1.3 0 0 0 8.2 1.5H2.8a1.3 1.3 0 0 0-1.3 1.3v5.4a1.3 1.3 0 0 0 1.3 1.3h1.7"/></svg>Copy email template</button>
+        <span class="copy-ok" role="status" aria-live="polite"></span>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 7 WHAT YOU GET -->
+<!-- 5 WORKS WITH (v2) -->
 <style>
-.gets{margin-top:44px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.get{min-height:240px;border-radius:24px;padding:26px;display:flex;flex-direction:column;gap:18px}
-.get .disp{font-size:clamp(22px,2vw,26px);line-height:1.15}
-.get p{margin:auto 0 0;font-size:14px;line-height:1.5;color:var(--muted);max-width:290px}
-/* previews inside the cards: real text on a light panel */
-.pv{border-radius:16px;padding:4px 14px;background:rgba(255,255,255,.7);border:1px solid rgba(205,201,181,.55);box-shadow:inset 0 1px 0 #fff;font-size:13px;color:var(--olive)}
-.pv-row{display:flex;align-items:center;gap:10px;padding:10px 0;border-top:1px solid var(--line)}
-.pv-row:first-child{border-top:0}
-.pv-row .rk{width:12px;flex:none;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
-.pv-main{flex:1}
-.pv-main b{display:block;font-weight:500;color:var(--ink);line-height:1.3}
-.pv-main small{display:block;font-size:12px;line-height:1.35;color:var(--muted)}
-.pv .dec{flex:none}
-.pv-bars{display:grid;gap:8px;padding:12px 0}
-.pv-bar{display:flex;align-items:center;gap:10px}
-.pv-bar .rk{width:12px;flex:none;font-size:12px;color:var(--muted)}
-.pv-bar>div{flex:1}
-.pv .nb{width:var(--w)}
-.pv .nb i{background:rgba(255,157,0,.13);border-color:rgba(227,70,8,.18)}
-.pv-bar:first-child .nb i{background:linear-gradient(90deg,#ffc56b,#ff9d00);border-color:rgba(255,255,255,.5)}
-.pv-bar:first-child .nb{color:var(--ink)}
-.pv .lbl{display:block;padding:12px 0 2px}
-.pv-meter{display:block;height:6px;margin-top:7px;border-radius:999px;background:rgba(49,44,33,.08);overflow:hidden}
-.pv-meter i{display:block;height:100%;width:var(--w);border-radius:inherit;background:linear-gradient(90deg,#ffc56b,#ff9d00)}
-@media (max-width:900px){.gets{grid-template-columns:1fr}.get{min-height:0;gap:16px;padding:22px}.get p{margin-top:0}}
+#works{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.ww{margin:36px auto 0;max-width:1040px;border-radius:22px;background:var(--bg);border:1px solid var(--line);padding:4px clamp(18px,2.6vw,32px)}
+.ww-row{display:grid;grid-template-columns:170px minmax(0,1fr);gap:12px 24px;align-items:start;padding:20px 0;border-top:1px solid var(--line)}
+.ww-row:first-child{border-top:0}
+.ww-k{padding-top:9px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.ww-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 24px}
+.ww-pair>div{display:grid;grid-template-columns:170px minmax(0,1fr);gap:12px 24px;align-items:start}
+.ww-chips{display:flex;flex-wrap:wrap;gap:8px}
+.ww-c{display:inline-flex;align-items:center;gap:9px;min-height:40px;padding:6px 14px;border-radius:12px;background:#fff;border:1px solid var(--line);font-size:14px;font-weight:500;color:var(--ink);line-height:1.2}
+.ww-c img,.ww-c svg{height:20px;width:auto;max-width:56px;flex:none}
+.ww-c.ww-wm{padding:6px 16px}.ww-c.ww-wm img{height:24px;max-width:84px}
+.ww-c.soon{background:transparent;border-style:dashed;border-color:rgba(49,44,33,.24);color:var(--olive)}
+.ww-c.soon img{filter:grayscale(1);opacity:.6}
+.ww-c .tag{font-size:12px;font-weight:500;padding:2px 8px;border-radius:999px;background:#fff1d6;border:1px solid #f2d9a8;color:#6b3a00;white-space:nowrap}
+.ww-note{margin:12px 0 0;font-size:14px;line-height:1.5;color:var(--olive)}
+.ww-use{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.ww-u{padding:12px 14px 14px;border-radius:14px;background:#fff;border:1px solid var(--line)}
+.ww-u b{display:block;font-size:15px;font-weight:600;color:var(--ink);line-height:1.25}
+.ww-u b small{font-size:13px;font-weight:500;color:var(--muted)}
+.ww-u p{margin:6px 0 0;font-size:13px;line-height:1.45;color:var(--olive)}
+@media (max-width:980px){.ww-pair{grid-template-columns:1fr}.ww-use{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:700px){.ww-row,.ww-pair>div{grid-template-columns:1fr;gap:10px}.ww-k{padding-top:0}.ww-row{padding:18px 0}.ww-use{grid-template-columns:1fr}}
 </style>
-<div id="winnable-list" aria-hidden="true"></div>
-<section class="screen" id="what-you-get" aria-labelledby="get-title">
+<section class="v2s" id="works" aria-labelledby="works-title">
   <div class="wrap">
-    <div class="rule"></div>
-    <h2 id="get-title" style="margin-top:36px">A call list your team can work today</h2>
-    <p class="lead">Every account comes with its score, the reasons behind it, and who to call. Plus the bigger picture.</p>
-    <div class="gets">
-      <div class="get gl"><div class="disp">Ranked call list</div>
-        <div class="pv">
-          <div class="pv-row"><span class="rk">1</span><span class="av">FF</span><span class="pv-main"><b>Falcon Freight</b><small>Renewal pricing has changed</small></span><span class="dec now">Call now</span></div>
-          <div class="pv-row"><span class="rk">2</span><span class="av">BL</span><span class="pv-main"><b>Bridgeport Logistics</b><small>A new head of sales joined</small></span><span class="dec now">Call now</span></div>
-          <div class="pv-row"><span class="rk">3</span><span class="av">NC</span><span class="pv-main"><b>Northfield Clinics</b><small>Still in contract with a rival</small></span><span class="dec">Wait</span></div>
+    <h2 id="works-title">Works with the tools you already use</h2>
+    <div class="ww">
+      <div class="ww-row">
+        <div class="ww-k">CRM</div>
+        <div>
+          <ul class="ww-chips" role="list" style="list-style:none;margin:0;padding:0">
+            <li class="ww-c ww-wm"><img src="/assets/logos/hubspot.svg" alt="HubSpot" width="512" height="149" loading="lazy" decoding="async"></li>
+            <li class="ww-c soon"><img src="/assets/logos/salesforce.svg" alt="" width="256" height="180" loading="lazy" decoding="async">Salesforce <span class="tag">Coming soon</span></li>
+            <li class="ww-c soon"><img src="/assets/logos/pipedrive.svg" alt="" width="512" height="117" loading="lazy" decoding="async">Pipedrive <span class="tag">Coming soon</span></li>
+            <li class="ww-c soon"><img src="/assets/logos/zoho.svg" alt="" width="512" height="220" loading="lazy" decoding="async">Zoho <span class="tag">Coming soon</span></li>
+            <li class="ww-c soon"><img src="/assets/logos/monday.svg" alt="" width="256" height="156" loading="lazy" decoding="async">monday.com <span class="tag">Coming soon</span></li>
+            <li class="ww-c soon"><img src="/assets/logos/odoo.svg" alt="" width="24" height="24" loading="lazy" decoding="async">Odoo <span class="tag">Coming soon</span></li>
+          </ul>
+          <p class="ww-note">If your CRM is coming soon, you can start today with a CSV or Excel export.</p>
         </div>
-        <p>Lost customers and lost deals worth a call, with the reasons for every score.</p></div>
-      <div class="get gl"><div class="disp">Why customers really left</div>
-        <div class="pv">
-          <span class="lbl">TOP REASONS, RANKED</span>
-          <div class="pv-bars">
-            <div class="pv-bar"><span class="rk">1</span><div><div class="nb" style="--w:100%"><i></i><span>chose a rival</span></div></div></div>
-            <div class="pv-bar"><span class="rk">2</span><div><div class="nb" style="--w:84%"><i></i><span>needed an integration</span></div></div></div>
-            <div class="pv-bar"><span class="rk">3</span><div><div class="nb" style="--w:66%"><i></i><span>Champion left</span></div></div></div>
-            <div class="pv-bar"><span class="rk">4</span><div><div class="nb" style="--w:52%"><i></i><span>went quiet</span></div></div></div>
+      </div>
+      <div class="ww-row" style="display:block">
+        <div class="ww-pair">
+          <div>
+            <div class="ww-k">File upload</div>
+            <ul class="ww-chips" role="list" style="list-style:none;margin:0;padding:0">
+              <li class="ww-c"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 30 30" fill="none" stroke="#312c21" stroke-width="1.8"><path d="M8 3h10l6 6v18H8z"/><path d="M18 3v6h6M11 17h10M11 21h10M11 13h4"/></svg>CSV</li>
+              <li class="ww-c"><img src="/assets/logos/excel.svg" alt="" width="32" height="32" loading="lazy" decoding="async">Excel</li>
+            </ul>
+          </div>
+          <div>
+            <div class="ww-k">Where you ask</div>
+            <ul class="ww-chips" role="list" style="list-style:none;margin:0;padding:0">
+              <li class="ww-c">Slack</li>
+            </ul>
           </div>
         </div>
-        <p>The top reasons for churn, so your CS team can protect the accounts you still have.</p></div>
-      <div class="get gl"><div class="disp">Missing features, with revenue at stake</div>
-        <div class="pv">
-          <span class="lbl">FEATURE GAPS · REVENUE AT STAKE</span>
-          <div class="pv-row"><span class="rk">1</span><span class="pv-main"><b>Missing multi-branch reporting</b><small>Northfield Clinics · Churned</small><span class="pv-meter" aria-hidden="true"><i style="--w:100%"></i></span></span></div>
-          <div class="pv-row"><span class="rk">2</span><span class="pv-main"><b>Needed an integration</b><small>Lost deals and churned customers</small><span class="pv-meter" aria-hidden="true"><i style="--w:70%"></i></span></span></div>
-        </div>
-        <p>What lost customers and prospects needed, and what it was worth.</p></div>
+      </div>
+      <div class="ww-row">
+        <div class="ww-k">Product usage (optional)</div>
+        <ul class="ww-use" role="list" style="list-style:none;margin:0;padding:0">
+          <li class="ww-u"><b>BigQuery</b><p>Share one dataset in about 2 minutes and remove access in one click.</p></li>
+          <li class="ww-u"><b>Snowflake</b><p>Your admin runs a short read-only script that we prepare for you.</p></li>
+          <li class="ww-u"><b>PostHog</b><p>Sign in with one click to give read-only access.</p></li>
+          <li class="ww-u"><b>Mixpanel <small>(paid plans)</small></b><p>Your admin adds a read-only service account, which needs a paid Mixpanel plan.</p></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 WINNABLE LIST (v2): preview of the ready-to-use Excel file. Section 2's "See an example" jumps here. -->
+<style>
+#winnable-list{scroll-margin-top:0}
+.xl{margin:36px auto 0;max-width:1100px;border-radius:18px;background:#fff;border:1px solid var(--line);box-shadow:0 16px 44px rgba(49,44,33,.08);overflow:hidden}
+.xl-bar{display:flex;align-items:flex-end;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;padding:10px 14px 0;background:var(--bg2);border-bottom:1px solid var(--line)}
+.xl-tab{display:inline-flex;align-items:center;gap:8px;padding:9px 16px 10px 12px;margin-bottom:-1px;border-radius:10px 10px 0 0;background:#fff;border:1px solid var(--line);border-bottom-color:#fff;font-size:14px;font-weight:600;color:var(--ink)}
+.xl-tab img{width:18px;height:18px}
+.xl-lab{padding:0 2px 10px;font-size:13px;font-weight:500;color:var(--olive)}
+.xl-t{width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;line-height:1.5;color:var(--olive)}
+.xl-t th,.xl-t td{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 16px;text-align:left;vertical-align:top}
+.xl-t tr>*:last-child{border-right:0}
+.xl-t tbody tr:last-child>*{border-bottom:0}
+.xl-t thead th{padding:10px 16px;background:#faf8f2;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.xl-t .rn{width:44px;padding:14px 0;text-align:center;font-size:12px;font-variant-numeric:tabular-nums;color:var(--muted);background:#faf8f2}
+.xl-t thead .rn{padding:10px 0}
+.xl-t col.c-acc{width:24%}.xl-t col.c-why{width:20%}.xl-t col.c-chg{width:21%}
+.xl-t td b{font-weight:600;color:var(--ink)}
+.xl-t .open{color:var(--ink)}
+.xl-k{display:none}
+@media (max-width:760px){
+  .xl{border-radius:16px}
+  .xl-t,.xl-t tbody,.xl-t tr,.xl-t td{display:block;width:auto}
+  .xl-t thead,.xl-t colgroup{display:none}
+  .xl-t tr{padding:14px 16px 16px;border-bottom:1px solid var(--line)}
+  .xl-t tbody tr:last-child{border-bottom:0}
+  .xl-t td{border:0!important;padding:0;margin-top:10px}
+  .xl-t td.rn{display:inline-block;margin:0 0 2px;padding:2px 8px;border-radius:6px;width:auto}
+  .xl-t td.acc{margin-top:6px;font-size:15px}
+  .xl-k{display:block;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+}
+</style>
+<section class="v2s" id="winnable-list" aria-labelledby="wl-title">
+  <div class="wrap">
+    <h2 id="wl-title">See which lost deals and customers to win back first</h2>
+    <p class="v2-sub">Each account on your Winnable List shows why you lost it, what has changed since and how to open the conversation, all in a ready-to-use Excel file.</p>
+    <div class="xl" role="group" aria-label="Sample B2B company: Winnable List.xlsx preview">
+      <div class="xl-bar">
+        <span class="xl-tab"><img src="/assets/logos/excel.svg" alt="" width="32" height="32" loading="lazy" decoding="async">Winnable List.xlsx</span>
+        <span class="xl-lab">Sample B2B company</span>
+      </div>
+      <table class="xl-t">
+        <colgroup><col class="c-rn" style="width:44px"><col class="c-acc"><col class="c-why"><col class="c-chg"><col class="c-open"></colgroup>
+        <thead><tr><th class="rn" scope="col"><span class="sr">Row</span></th><th scope="col">Account</th><th scope="col">Why you lost it</th><th scope="col">What changed</th><th scope="col">How to open</th></tr></thead>
+        <tbody>
+          <tr><td class="rn">1</td><td class="acc"><b>Bridgeport Logistics</b>, a lost deal worth $26,000 a year</td><td><span class="xl-k">Why you lost it</span>They chose a cheaper rival.</td><td><span class="xl-k">What changed</span>The rival has raised its prices since then.</td><td class="open"><span class="xl-k">How to open</span>"You went with another supplier on price, so I wanted to check if it's still the better deal for you."</td></tr>
+          <tr><td class="rn">2</td><td class="acc"><b>Falcon Freight</b>, a past customer worth $48,000 a year</td><td><span class="xl-k">Why you lost it</span>The price went up at renewal.</td><td><span class="xl-k">What changed</span>You now have a plan that fits their size.</td><td class="open"><span class="xl-k">How to open</span>"You left when the renewal price went up, and we now have a plan that fits your size better."</td></tr>
+          <tr><td class="rn">3</td><td class="acc"><b>Northfield Clinics</b>, a past customer worth $62,000 a year</td><td><span class="xl-k">Why you lost it</span>They needed reporting across all their branches.</td><td><span class="xl-k">What changed</span>You have since built that feature.</td><td class="open"><span class="xl-k">How to open</span>"You needed reporting across all your branches, and that's now ready for you to see."</td></tr>
+        </tbody>
+      </table>
     </div>
   </div>
 </section>
