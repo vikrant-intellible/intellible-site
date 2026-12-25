@@ -107,7 +107,7 @@ void main(){
   'use strict';
   const base = '/assets/v3/video/', small = () => Math.min(innerWidth, screen.width) < 700 ? '-sm' : '';
   const ga = (n, v, p) => { if (window.gtag) gtag('event', n, { video_title: v, video_url: location.pathname, video_percent: p }); };
-  document.querySelectorAll('[data-vid]').forEach((box) => {
+  window.setupVideo = (box) => {
     const name = box.dataset.vid, link = box.querySelector('.vplay'); let v, end, marks = {};
     const play = () => {
       if (!v) {
@@ -125,13 +125,15 @@ void main(){
           v.controls = false; box.append(end); end.querySelector('a').focus({ preventScroll: true });
         });
         v.addEventListener('play', () => { document.querySelectorAll('[data-vid] video').forEach((o) => { if (o !== v) o.pause(); }); });
-        box.append(v); link.hidden = true; link.style.display = 'none'; ga('video_start', name, 0);
+        box.classList.add('on'); box.classList.add('on'); box.append(v); link.hidden = true; link.style.display = 'none'; ga('video_start', name, 0);
       }
       if (end) { end.remove(); end = null; }
       v.controls = true; v.play().catch(() => {}); v.focus({ preventScroll: true });
     };
     link.addEventListener('click', (e) => { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); play(); });
-  });
+    return play;
+  };
+  document.querySelectorAll('[data-vid]').forEach(window.setupVideo);
   document.querySelectorAll('[data-loop]').forEach((box) => {
     const v = document.createElement('video'), b = document.createElement('button'); let stopped = matchMedia('(prefers-reduced-motion: reduce)').matches, seen = false;
     v.muted = true; v.loop = true; v.playsInline = true; v.preload = 'none'; v.setAttribute('aria-hidden', 'true'); v.style.opacity = 0; v.style.background = 'none';
