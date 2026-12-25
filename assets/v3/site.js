@@ -118,7 +118,9 @@ void main(){
           if (!marks.end) { marks.end = 1; ga('video_complete', name, 100); }
           if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
           end = document.createElement('div'); end.className = 'vend';
-          end.innerHTML = '<a href="https://calendly.com/vikrant-intellible/30min">Book a call</a><button type="button">Watch again</button>';
+          // The main film closes on its own drawn button, so that one is made clickable instead of adding a second
+          const own = box.hasAttribute('data-cta');
+          end.innerHTML = '<a' + (own ? ' class="hot" aria-label="Book a call"' : '') + ' href="https://calendly.com/vikrant-intellible/30min">' + (own ? '' : 'Book a call') + '</a><button type="button">Watch again</button>';
           end.querySelector('button').addEventListener('click', () => { v.currentTime = 0; play(); });
           v.controls = false; box.append(end); end.querySelector('a').focus({ preventScroll: true });
         });
