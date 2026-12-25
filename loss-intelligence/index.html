@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en-GB" class="article">
+<html lang="en-GB">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -10,6 +10,8 @@
 <title>Loss &amp; Churn Intelligence in Slack · Intellible</title>
 <meta name="description" content="Ask why you lose deals and customers in Slack, and get the real reason, the proof and one change your team can try.">
 <link rel="canonical" href="https://www.intellible.io/loss-intelligence">
+<link rel="preload" href="/assets/v3/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/v3/inter.woff2" as="font" type="font/woff2" crossorigin>
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.intellible.io/loss-intelligence">
 <meta property="og:site_name" content="Intellible">
@@ -18,7 +20,6 @@
 <meta property="og:image" content="https://www.intellible.io/og-v2.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Loss &amp; Churn Intelligence in Slack · Intellible">
 <meta name="twitter:description" content="Ask why you lose deals and customers in Slack, and get the real reason, the proof and one change your team can try.">
@@ -49,13 +50,7 @@
     "name": "Intellible",
     "url": "https://www.intellible.io/"
    },
-   "primaryImageOfPage": {
-    "@type": "ImageObject",
-    "url": "https://www.intellible.io/og-v2.jpg",
-    "width": 1200,
-    "height": 630
-   },
-   "dateModified": "2026-12-24"
+   "dateModified": "2026-12-25"
   },
   {
    "@type": "BreadcrumbList",
@@ -78,12 +73,69 @@
  ]
 }
 </script>
-<meta name="theme-color" content="#fbfaf6">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23010001'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23ff9d00'/%3E%3C/svg%3E">
-<link rel="preload" href="/Archivo-Variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/InterTight-Variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css">
-<script>document.documentElement.classList.add("js");if(matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("rm")</script>
+<meta name="theme-color" content="#ffffff">
+<style>
+@font-face{font-family:Fraunces;src:url(/assets/v3/fraunces.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Inter;src:url(/assets/v3/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+body{margin:0}
+@font-face{font-family:"Archivo Intellible";src:url(/Archivo-Variable.woff2) format("woff2");font-weight:100 900}
+.wordmark{font-family:"Archivo Intellible",Archivo,sans-serif}
+a{color:#000000}a:hover{color:#5C5B57}
+h1,h2,h3,summary{font-optical-sizing:none;font-variation-settings:"opsz" 30}
+.wl,.cl{width:100%;border-collapse:separate;border-spacing:0}
+.cl tbody tr:last-child td,.cl tbody tr:last-child th{border-bottom:0 !important}
+summary{list-style:none}summary::-webkit-details-marker{display:none}
+.plus svg{transition:transform .25s}details[open] .plus svg{transform:rotate(45deg)}
+.glass{background:rgba(255,255,255,.74);-webkit-backdrop-filter:blur(16px) saturate(1.2);backdrop-filter:blur(16px) saturate(1.2);box-shadow:inset 0 0 0 1px rgba(255,255,255,.75),0 10px 30px rgba(110,50,20,.10)}
+.lift{box-shadow:0 1px 2px rgba(80,40,10,.06),0 14px 36px rgba(110,50,20,.16)}
+.gl{box-shadow:0 6px 18px rgba(110,50,20,.16)}
+.card,.btn{transition:transform .25s ease,box-shadow .25s ease}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(110,60,20,.12)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(110,60,20,.22)}
+.fade{background:linear-gradient(#FFFFFF 0,#E3E0D8 58%,#FFFFFF 100%)}
+.orb{background:url(/assets/v3/t3.webp) center/cover;box-shadow:inset -.3em -.4em 1em rgba(140,50,20,.35),inset .2em .3em .7em rgba(255,255,255,.75),0 8px 22px rgba(110,50,20,.18)}
+.dead{background:radial-gradient(circle at 35% 30%,#F6F5F1,#CFCBC0 75%);box-shadow:0 8px 18px rgba(80,70,50,.10)}
+.planet{box-shadow:0 30px 80px rgba(190,90,40,.28)}
+.shade{box-shadow:inset -26px -34px 70px rgba(150,55,20,.38),inset 18px 22px 50px rgba(255,255,255,.8)}
+.tl{color:#5C5B57;transition:color .2s}.tl[data-on="1"]{color:#000000;border-bottom-color:#000000 !important}.tl[data-on="1"]::before{content:"";width:7px;height:7px;border-radius:9px;background:#E2714C;margin-right:10px}
+@keyframes flt{0%,100%{transform:none}50%{transform:translateY(-8px)}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+@keyframes blink{50%{opacity:0}}
+.float{animation:flt 7s ease-in-out infinite}.float2{animation:flt 9s ease-in-out -3s infinite}.rise{animation:rise .5s ease-out}.caret{animation:blink 1s step-end infinite}
+@media (prefers-reduced-motion:reduce){.float,.float2,.rise,.caret{animation:none}.card,.btn,.plus svg{transition:none}}
+.g-m2{background:url(/assets/v3/m2.webp) center/cover #EFE9D6}
+.g-video{background:url(/assets/v3/video.webp) center/cover #EFE9D6}
+button{font:inherit;letter-spacing:inherit;color:inherit;cursor:pointer}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #C94A2C;outline-offset:3px}
+.cl tbody tr:has(button[aria-pressed="true"]) td,.cl tbody tr:has(button[aria-pressed="true"]) th{background:#FFF7E6}
+.cl button:hover{text-decoration:underline}
+.q{transition:background .2s,transform .2s}.q:hover{transform:translateX(4px)}
+.q[aria-pressed="true"]{background:#000000 !important;color:#FFFFFF !important}
+.q[aria-pressed="true"] span{color:#FFFFFF !important}
+.tab .go{opacity:0;transform:translateX(-8px);transition:.25s}.tab:hover .go,.tab[aria-pressed="true"] .go{opacity:1;transform:none}
+.tab{color:#6B6963 !important;transition:color .2s}.tab:hover,.tab[aria-pressed="true"]{color:#000000 !important}
+.tool{transition:.2s}.tool:hover{transform:translateY(-3px)}.tool[aria-pressed="true"]{background:#FFFFFF !important;box-shadow:inset 0 0 0 2px #000000}
+.pop{animation:rise .35s ease-out}
+.peek .arrow{transition:.25s}.peek:hover .arrow{background:#000000 !important;color:#FFFFFF}
+.peek:hover{color:#000000}.peek .tile{transition:transform .35s}.peek:hover .tile{transform:scale(.985)}
+.menu>summary{font-variation-settings:normal}.menu[open]>summary svg{transform:rotate(180deg)}
+@media (prefers-reduced-motion:reduce){.pop{animation:none}.q,.tool,.tab .go,.peek .tile{transition:none}}
+.fade2{background:linear-gradient(#FFFFFF 0,#E3E0D8 50%,#FFFFFF 100%)}
+*{-webkit-tap-highlight-color:transparent}
+[hidden]{display:none !important}
+html{scroll-behavior:smooth}
+.skip{position:absolute;left:-999px;top:8px;z-index:50;background:#000000;color:#FFFFFF;padding:12px 18px;border-radius:999px}.skip:focus{left:16px}
+.m-only{display:none !important}
+.ck{font-family:Inter,sans-serif !important}
+@media (max-width:760px){h1{font-size:42px !important}h2{font-size:33px !important}.m-only{display:flex !important}span.m-only{display:inline !important}.d-only{display:none !important}
+header nav{flex-wrap:nowrap !important}.head-links{gap:14px !important;flex-wrap:nowrap !important;flex:none}.head-links>.btn{padding:0 15px !important;font-size:14px !important}header .wordmark{font-size:14px !important;letter-spacing:.24em !important}
+.menu{position:static !important}.menu .lift{left:16px !important;right:16px;top:68px !important;width:auto !important}
+.cl{min-width:0 !important}.cl th:nth-child(1),.cl td:nth-child(3),.cl th:nth-child(3){display:none}.cl th,.cl td{width:auto !important}
+#book>div>[aria-hidden=true]:first-child{display:none}.planet{width:230px !important;height:230px !important}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<script defer src="/assets/v3/site.js"></script>
 <!-- Apollo website visitor tracking: starts only after the window load event -->
 <script>(function(){function initApollo(){var n=Math.random().toString(36).substring(7),o=document.createElement("script");o.src="https://assets.apollo.io/micro/website-tracker/tracker.iife.js?nocache="+n,o.async=!0,o.defer=!0,o.onload=function(){window.trackingFunctions.onLoad({appId:"6acde4494623fb001013aed3"})},document.head.appendChild(o)}function startApollo(){try{if(localStorage.getItem("intellible-consent")==="denied")return}catch(e){}if(window.requestIdleCallback){requestIdleCallback(initApollo,{timeout:3000})}else{setTimeout(initApollo,1)}}if(document.readyState==="complete"){startApollo()}else{window.addEventListener("load",startApollo,{once:true})}})();</script>
 <!-- Microsoft Clarity: starts only after the window load event -->
@@ -91,816 +143,20 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-
-<header class="site-head">
-  <a class="mark" href="/" aria-label="Intellible home">INTELLIBLE</a>
-  <nav class="nav" aria-label="Main">
-    <a href="/how-it-works">How it works</a>
-    <a href="/loss-intelligence" aria-current="page">Loss intelligence</a>
-    <a href="/pricing">Pricing</a>
-    <a href="/#faq">FAQ</a>
-    <a class="btn btn-dark" href="https://calendly.com/vikrant-intellible/30min">Book a call</a>
-  </nav>
-</header>
-
-<main id="main" tabindex="-1">
-<style>
-/* layout */
-.li-sec{padding:clamp(48px,5vw,72px) var(--pad)}
-.li-sec h2{font-size:clamp(32px,4.2vw,52px);line-height:1.05;letter-spacing:-.03em}
-.li-lede{margin:18px 0 0;max-width:520px;font-size:clamp(16px,1.4vw,18px);line-height:1.55;color:var(--olive)}
-.rv.mo{transition:opacity .6s ease,transform .6s ease}
-.rv.mo.pre{transition:none;opacity:0;transform:translateY(16px)}
-.lbl{display:block;font-size:12px;letter-spacing:.04em;color:var(--muted)}
-.chip{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:500;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.75);border:1px solid rgba(205,201,181,.7);color:var(--olive);white-space:nowrap}
-.chip.hot{background:#fff1d6;border-color:rgba(255,157,0,.55);color:#6b3a00}
-.chip.ink{background:var(--ink);border-color:var(--ink);color:var(--cream)}
-.dec{display:inline-flex;align-self:flex-start;font-size:12px;font-weight:600;padding:5px 12px;border-radius:999px;background:#fff1d6;border:1px solid rgba(255,157,0,.6);color:#6b3a00;white-space:nowrap}
-.av{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:999px;background:var(--ink);color:var(--cream);font-size:12px;font-weight:600;letter-spacing:.02em}
-.sk{display:block;height:7px;border-radius:999px;background:rgba(49,44,33,.14)}
-.mk{border-radius:18px;padding:16px;background:rgba(255,255,255,.86);border:1px solid rgba(255,255,255,.9);box-shadow:0 18px 40px rgba(140,70,0,.16);color:var(--ink2);font-size:13px;line-height:1.35}
-.field{margin-top:8px;height:42px;border-radius:12px;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 14px;background:#fff;border:1px solid rgba(205,201,181,.9);font-size:15px;font-weight:500;color:var(--ink)}
-
-/* hero */
-.li-hero{padding-bottom:clamp(24px,4vw,48px)}
-.li-hero::before{display:none}
-.hero2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(32px,5vw,72px);align-items:center}
-.li-hero h1{font-size:clamp(40px,5.4vw,72px);line-height:1.02;letter-spacing:-.035em}
-.li-hero .a-lede{max-width:500px}
-.hero-cta{margin-top:30px;display:flex;flex-wrap:wrap;gap:10px}
-.hero-vid{margin:0}
-.slot{aspect-ratio:16/9;border-radius:22px;border:1px solid var(--line);background:linear-gradient(180deg,#f4f1e9,var(--bg2));display:grid;place-items:center;padding:16px}
-.slot p{margin:0;font-size:14px;letter-spacing:.02em;color:var(--muted);text-align:center}
-.slot-cap{margin-top:12px;font-size:13px;letter-spacing:.01em;color:var(--muted);text-align:center}
-#snippet-2{scroll-margin-top:calc(var(--head,64px) + 24px)}
-.hero-art{min-height:clamp(420px,42vw,540px);border-radius:32px;padding:clamp(22px,3vw,40px);display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
-.win{position:relative;width:min(380px,82%);border-radius:20px;overflow:hidden;background:rgba(255,255,255,.88);box-shadow:0 24px 60px rgba(140,70,0,.2)}
-.win-bar{display:flex;gap:6px;padding:12px 14px;border-bottom:1px solid var(--line)}
-.win-bar i{width:9px;height:9px;border-radius:999px;background:#e6e1d0}
-.win-body{padding:16px 18px 20px;display:grid;gap:12px}
-.acct{display:flex;align-items:center;gap:10px;font-size:14px}
-.note{border-radius:12px;padding:12px;background:#fbfaf6;border:1px solid var(--line);display:grid;gap:7px}
-.note .chip{justify-self:start}
-.note-t{margin:0;font-size:13px;line-height:1.4;color:var(--olive)}
-/* the "Real reason" card sits under the CRM window (tucked into its bottom padding) so it never covers the notes */
-.real{position:relative;align-self:flex-end;margin:-14px clamp(0px,1vw,12px) 0 0;width:min(240px,62%);display:grid;gap:10px}
-.js:not(.rm) .real{animation:bob 6s ease-in-out infinite}
-.real .rr{display:flex;align-items:center;gap:8px;font-size:17px;font-weight:600;color:var(--ink)}
-.real .rr svg{flex:none}
-.flow{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
-
-/* CRM lost reason vs evidence: static 2-column comparison table; right column highlighted. No JS. */
-.says-head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,5vw,72px);align-items:end}
-.says-head .li-lede{margin:0}
-.ct-card{margin-top:clamp(24px,3vw,36px);background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
-.ct-tag{display:block;padding:12px clamp(16px,2vw,28px);border-bottom:1px solid var(--line);font-size:13px;font-weight:500;color:var(--olive)}
-.ct{width:100%;border-collapse:collapse;table-layout:fixed;font-size:15px;line-height:1.5;color:var(--olive)}
-.ct-cap{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
-.ct col.c1{width:38%}.ct col.c2{width:62%}
-.ct th,.ct td{padding:20px clamp(16px,2vw,28px);text-align:left;vertical-align:top}
-.ct tbody th{font-size:16px}
-.ct tbody td{font-size:16px}
-.ct thead th{background:var(--bg2);border-bottom:1px solid var(--line);font-size:13px;font-weight:600;letter-spacing:.02em;color:var(--olive)}
-.ct tbody tr+tr>*{border-top:1px solid var(--line)}
-.ct tbody th{font-weight:600;color:var(--ink)}
-.ct td{color:var(--muted)}
-.ct .ct-take{background:#f8f4e9;border-left:1px solid var(--line)}
-.ct thead .ct-take{background:var(--cream);color:var(--ink)}
-.ct tbody .ct-take{color:var(--ink);font-weight:500}
-.ct thead .ct-take::before{content:"";display:inline-block;width:7px;height:7px;margin:0 8px 1px 0;border-radius:999px;background:var(--ember);vertical-align:middle}
-.ct-blank{color:var(--muted);font-style:italic}
-.ct-lbl{display:none}
-
-.soft1{background:radial-gradient(90% 80% at 20% 15%,#fff1d6 0,rgba(255,241,214,0) 60%),radial-gradient(90% 90% at 90% 90%,#ffb43d 0,rgba(255,180,61,0) 62%),#f8e1b8}
-.soft2{background:radial-gradient(90% 80% at 85% 10%,#ffe2b0 0,rgba(255,226,176,0) 60%),radial-gradient(90% 90% at 10% 95%,#ff9d00 0,rgba(255,157,0,0) 58%),#f6d7a6}
-.soft3{background:radial-gradient(90% 80% at 50% 0%,#fff6e6 0,rgba(255,246,230,0) 62%),radial-gradient(80% 80% at 95% 80%,#e9a25a 0,rgba(233,162,90,0) 60%),radial-gradient(80% 80% at 0% 90%,#ffcf7a 0,rgba(255,207,122,0) 60%),#f3dcb8}
-.bars{display:grid;gap:9px;margin-top:10px}
-.bar{display:grid;grid-template-columns:118px 1fr;align-items:center;gap:8px;font-size:12px;color:var(--olive)}
-.bar i{display:block;height:10px;border-radius:999px;background:linear-gradient(90deg,#ff9d00,#ffcf7a);width:var(--w)}
-.bar.mute i{background:rgba(49,44,33,.16)}
-.mk-h{display:flex;align-items:center;justify-content:space-between;gap:8px}
-.mk-h b{font-weight:600;font-size:13px}
-.spark{display:block;width:100%;height:58px;margin:10px 0 8px}
-.quote{position:relative;border-radius:14px 14px 14px 4px;padding:10px 12px;background:var(--ink);color:var(--cream);font-size:13px;line-height:1.35}
-.stack{display:flex;height:12px;border-radius:999px;overflow:hidden;margin-top:9px}
-.stack i{display:block;height:100%}
-.stack i:nth-child(1){background:#ff9d00}.stack i:nth-child(2){background:#e34608}.stack i:nth-child(3){background:#ffd28a}
-.fun{display:grid;gap:6px;justify-items:center}
-.fun i{display:block;height:16px;border-radius:6px;background:rgba(49,44,33,.14)}
-.fun i{display:flex;align-items:center;height:22px;padding:0 10px;font-style:normal;font-size:12px;font-weight:500;color:var(--olive);white-space:nowrap;background:rgba(49,44,33,.08)}
-.fun i.on{background:linear-gradient(90deg,#ffcf7a,#ff9d00);color:var(--ink);font-weight:600}
-.mk-f{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
-.mk-n{font-size:12px;font-weight:500;color:var(--olive)}
-.fun-row{display:flex;align-items:center;gap:8px;width:100%;justify-content:center}
-.logo{flex:none;width:28px;height:28px;display:grid;place-items:center}
-.rival{display:flex;align-items:center;gap:10px;padding:8px 0}
-.rival+.rival{border-top:1px solid var(--line)}
-.rival .rn{flex:1;font-size:13px;font-weight:600;color:var(--ink)}
-.chk{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 0;font-size:12px;color:var(--olive)}
-.chk+.chk{border-top:1px solid var(--line)}
-.dot{width:16px;height:16px;border-radius:999px;display:grid;place-items:center;flex:none;background:#ffe2b0}
-.dot.no{background:none;border:1.5px dashed rgba(49,44,33,.35)}
-.tline{position:relative;height:54px;margin-top:12px}
-.tline::before{content:"";position:absolute;left:4px;right:4px;top:26px;height:2px;border-radius:2px;background:rgba(49,44,33,.16)}
-.tline .chip{position:absolute;top:0;transform:translateX(-50%)}
-.tline .pt{position:absolute;top:22px;width:10px;height:10px;margin-left:-5px;border-radius:999px;background:#e34608;box-shadow:0 0 0 4px rgba(227,70,8,.18)}
-
-/* together: interactive timeline. Without JS all five findings stack as a list; intel.js adds the step rail. */
-.fx-sec{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.fx-sec h2{max-width:720px}
-.fx{margin-top:clamp(24px,3vw,36px)}
-.fx-top{display:flex;align-items:flex-start;gap:clamp(12px,2vw,24px)}
-.fx-top[hidden]{display:none}
-.fx-rail{flex:1;min-width:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
-.fx-tab{display:grid;gap:12px;min-height:44px;padding:0 0 6px;border:0;background:none;font:inherit;text-align:left;color:var(--muted);cursor:pointer;border-radius:4px;transition:color .2s}
-.fx-tab:hover,.fx-tab[aria-selected="true"]{color:var(--ink)}
-.fx-tab:focus-visible{outline:2px solid var(--ember);outline-offset:4px}
-.fx-trk{display:block;height:3px;border-radius:3px;overflow:hidden;background:rgba(49,44,33,.16)}
-.fx-trk i{display:block;height:100%;background:var(--olive);transform-origin:left center;transform:scaleX(var(--f,0))}
-.fx-tab.done .fx-trk i{--f:1}
-.fx-tab[aria-selected="true"] .fx-trk i{background:var(--ember)}
-.fx-lb{font-size:14px;font-weight:600;letter-spacing:.01em}
-.fx-play{flex:none;margin-top:-10px;min-height:36px;padding:7px 14px;border-radius:999px;border:1px solid rgba(49,44,33,.28);background:#fff;font:inherit;font-size:13px;font-weight:500;color:var(--ink);cursor:pointer}
-.fx-play:hover{border-color:var(--ink)}
-.fx-play:focus-visible{outline:2px solid var(--ember);outline-offset:2px}
-.rm .fx-play{display:none}
-.fx-list{margin:0;padding:0;list-style:none;border-top:1px solid rgba(49,44,33,.16)}
-.fx-item{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center;padding:28px 0;border-bottom:1px solid rgba(49,44,33,.16)}
-.fx-k{display:block;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.fx-cap{margin:10px 0 0;max-width:560px;font-family:Archivo,sans-serif;font-weight:500;font-size:clamp(22px,2.4vw,30px);line-height:1.18;letter-spacing:-.02em;color:var(--ink)}
-.fx-vis{min-height:210px;display:grid;place-items:center;padding:28px;border-radius:20px;background:#fff;border:1px solid var(--line)}
-.fx-d{display:grid;place-items:center;width:100%}
-.fx.is-live .fx-list{display:grid;border:0}
-.fx.is-live .fx-item{grid-area:1/1;border:0;padding:clamp(24px,3vw,32px) 0 0;visibility:hidden;opacity:0}
-.fx.is-live .fx-item.on{visibility:visible;opacity:1}
-.fx.is-live .fx-cap{font-size:clamp(28px,3.4vw,44px);line-height:1.1;letter-spacing:-.025em}
-.fx.is-live .fx-vis{min-height:260px}
-@media (min-width:901px){.fx.is-live .fx-d{transform:scale(1.3)}}
-.js:not(.rm) .fx.is-live .fx-item{transform:translateY(10px);transition:opacity .45s ease,transform .45s ease,visibility 0s linear .45s}
-.js:not(.rm) .fx.is-live .fx-item.on{transform:none;transition:opacity .45s ease,transform .45s ease,visibility 0s}
-/* light diagrams */
-.lt-row{display:flex;align-items:center;gap:14px}
-.lt-row .chip{font-size:14px;padding:6px 14px;background:#fff1d6;border-color:rgba(255,157,0,.55);color:#6b3a00}
-.lt-tog{display:inline-flex;align-items:center;gap:10px;font-size:14px;color:var(--olive)}
-.lt-tog i{position:relative;width:40px;height:24px;border-radius:999px;background:#e6e1d0;border:1px solid rgba(49,44,33,.2)}
-.lt-tog i::after{content:"";position:absolute;left:3px;top:3px;width:16px;height:16px;border-radius:999px;background:#fff;box-shadow:0 1px 3px rgba(1,0,1,.25)}
-.life{position:relative;width:min(380px,100%);height:80px}
-.life::before{content:"";position:absolute;left:0;right:0;top:36px;height:1px;background:rgba(49,44,33,.35)}
-.life .sale{position:absolute;left:50%;top:27px;width:1px;height:19px;background:var(--olive)}
-.life .pt{position:absolute;top:0;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:7px}
-.life .pt b{font-weight:600;padding:2px 10px;border-radius:999px;background:var(--sun);color:#1a0f00;font-size:13px}
-.life .pt i{width:10px;height:10px;border-radius:999px;background:var(--ember);box-shadow:0 0 0 5px rgba(227,70,8,.16)}
-.life .tl{position:absolute;bottom:0;font-size:12px;color:var(--muted)}
-.dstack{width:min(360px,100%);display:grid;gap:10px}
-.dstack .stack{height:14px;margin:0}
-.dr{display:grid;gap:5px}
-.dr>span{font-size:12px;font-weight:500;color:var(--olive)}
-.dstack .legend{margin-top:2px}
-.legend{display:flex;flex-wrap:wrap;gap:14px;margin-top:6px;font-size:12px;color:var(--muted)}
-.legend span{display:inline-flex;align-items:center;gap:6px}
-.legend span::before{content:"";width:9px;height:9px;border-radius:2px;background:var(--c)}
-.rv2{display:flex;gap:16px;align-items:center}
-.lt-card{display:flex;align-items:center;gap:10px;border-radius:14px;padding:12px 14px;background:var(--bg);border:1px solid var(--line)}
-.lt-card.dim svg{opacity:.6}
-.lt-card .rn{display:grid;gap:1px;font-size:13px;font-weight:600;color:var(--ink);white-space:nowrap}
-.lt-card .rn small{font-size:12px;font-weight:400;color:var(--muted)}
-.lt-card.hot{background:#fff1d6;border-color:rgba(227,70,8,.4)}
-.cal{position:relative;width:180px;border-radius:14px;overflow:hidden;background:#fff;border:1px solid var(--line)}
-.cal-h{padding:7px 12px;background:var(--sun);color:#1a0f00;font-size:13px;font-weight:600}
-.cal-g{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;padding:12px}
-.cal-g i{height:8px;border-radius:2px;background:rgba(49,44,33,.12)}
-.cal-g i.x{background:none;outline:1.5px solid var(--ember);outline-offset:1px}
-.strike{position:absolute;left:50%;top:50%;width:200px;height:2px;margin-left:-100px;background:var(--ember);transform:rotate(-14deg)}
-
-.split{display:flex;height:14px;border-radius:999px;overflow:hidden;margin:10px 0 8px}
-.split i:first-child{background:#ff9d00}.split i:last-child{background:rgba(49,44,33,.18)}
-.split-l{display:flex;justify-content:space-between;font-size:12px;color:var(--muted)}
-.pipe{display:grid;grid-template-columns:repeat(6,1fr);gap:5px;align-items:end;height:60px;margin:10px 0}
-.pipe i{display:block;border-radius:5px;background:linear-gradient(180deg,#ffcf7a,#ff9d00)}
-.pipe i.dead{background:repeating-linear-gradient(135deg,rgba(49,44,33,.12) 0 4px,rgba(49,44,33,.04) 4px 8px)}
-
-.lead-card{width:100%;max-width:440px;justify-self:center;padding:18px}
-.lead-row{display:flex;align-items:center;gap:12px;padding-bottom:14px;border-bottom:1px solid var(--line)}
-.lead-row .who{display:grid;flex:1;font-size:14px}
-.lead-row .who span{font-size:12px;color:var(--muted)}
-.lead-sr{margin:10px 0 2px}
-.lead-f{display:grid;grid-template-columns:104px minmax(0,1fr);align-items:start;gap:12px;padding:10px 0;font-size:12px;color:var(--muted)}
-.lead-k{padding-top:2px;line-height:1.4}
-.lead-v{font-size:13px;line-height:1.45;color:var(--ink);text-align:left}
-.lead-f+.lead-f{border-top:1px dashed var(--line)}
-
-/* seven questions: cover-flow reel. Without JS the seven cards are a plain grid. intel.js adds .is-live
-   (one card at a time, prev/next, swipe) and, when the reel is wide enough, .is-wide (landscape hero + slats). */
-.qs-sec h2{max-width:760px}
-.cf{margin-top:clamp(24px,3vw,36px)}
-.cf-reel{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:20px}
-.cf-card{position:relative;border-radius:22px;background:#fff;border:1px solid var(--line);overflow:hidden}
-.cf-body{display:flex;flex-direction:column-reverse;height:100%}
-.cf-txt{flex:1;display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:18px 22px 24px}
-.cf-n{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.cf-txt h3{font-size:clamp(22px,2vw,27px);line-height:1.14;letter-spacing:-.02em}
-.cf-txt p{margin:0 0 8px;font-size:15px;line-height:1.5;color:var(--olive)}
-.cf .qart{margin:8px 8px 0;border-radius:16px;min-height:220px;display:grid;place-items:center;padding:22px}
-.qart .mk{width:100%;max-width:290px}
-.cf-slat{display:none}
-.cf-ctl{position:relative;display:flex;align-items:center;justify-content:center;gap:18px;margin-top:24px}
-.cf-ctl[hidden]{display:none}
-.cf-arw{display:grid;place-items:center;width:44px;height:44px;padding:0;border-radius:999px;border:1px solid rgba(49,44,33,.28);background:#fff;color:var(--ink);cursor:pointer;transition:border-color .2s}
-.cf-arw:hover{border-color:var(--ink)}
-.cf-arw:focus-visible,.cf-slat:focus-visible{outline:2px solid var(--ember);outline-offset:3px}
-.cf-step{min-width:56px;text-align:center;font-size:14px;font-weight:500;color:var(--olive);font-variant-numeric:tabular-nums}
-.cf-step b{font-weight:600;color:var(--ink)}
-.cf-live{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
-.cf.is-live .cf-reel{grid-template-columns:minmax(0,1fr);gap:0;touch-action:pan-y;overflow:hidden;overflow:clip;border-radius:22px}
-.cf.is-live .cf-card{grid-area:1/1;visibility:hidden;opacity:0;--sx:1}
-.cf.is-live .cf-card[data-side="l"]{--sx:-1}
-.cf.is-live .cf-card.on{visibility:visible;opacity:1}
-.cf.is-live .cf-card:focus-visible{outline:2px solid var(--ember);outline-offset:-3px}
-.js:not(.rm) .cf.is-live:not(.is-wide) .cf-card{transform:translateX(calc(var(--sx)*28px));transition:opacity .35s ease,transform .35s ease,visibility 0s linear .35s}
-.js:not(.rm) .cf.is-live:not(.is-wide) .cf-card.on{transform:none;transition:opacity .35s ease,transform .35s ease,visibility 0s}
-/* wide: absolute reel; intel.js sets each card's left/top/width/height */
-.cf.is-wide .cf-reel{display:block;position:relative;height:var(--ah,400px);overflow:hidden;overflow:clip}
-.cf.is-wide .cf-card{position:absolute;left:0;top:0;visibility:visible;opacity:1}
-.cf.is-wide .cf-body{position:absolute;left:0;top:0;width:var(--aw,600px);height:var(--ah,400px);flex-direction:row;align-items:stretch;opacity:0;visibility:hidden}
-.cf.is-wide .cf-card.on .cf-body{opacity:1;visibility:visible}
-.cf.is-wide .cf-txt{padding:30px 22px 30px 30px;gap:10px}
-.cf.is-wide .cf-txt h3{font-size:28px}
-.cf.is-wide .cf-txt .dec{margin-top:auto}
-.cf.is-wide .qart{flex:none;width:52%;margin:10px;min-height:0}
-.cf.is-wide .cf-slat{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;gap:16px;padding:22px 10px;border:0;border-radius:0;background:var(--bg2);color:var(--ink);cursor:pointer}
-.cf.is-wide .cf-slat:hover{background:#ebe7dc}
-.cf.is-wide .cf-card.on .cf-slat{opacity:0;visibility:hidden;pointer-events:none}
-.cf.is-wide .cf-slat:focus-visible{outline-offset:-4px;border-radius:20px}
-.cf.is-wide .cf-card:focus-visible{outline-offset:-3px}
-.cf-sn{display:flex;flex-direction:column;align-items:center;gap:8px;font-size:13px;font-weight:600;letter-spacing:.06em;color:var(--ink)}
-.cf-sn::before{content:"";width:6px;height:6px;border-radius:999px;background:var(--ember)}
-.cf-sl{flex:1;min-height:0;writing-mode:vertical-rl;transform:rotate(180deg);font-family:Archivo,"Arial Narrow",sans-serif;font-size:17px;font-weight:500;line-height:1.2;letter-spacing:-.01em;color:var(--olive);text-align:left;overflow:hidden}
-.cf.is-wide .cf-card:not(.on){border-color:#ddd7c4}
-.js:not(.rm) .cf.is-wide .cf-card{transition:left .55s cubic-bezier(.22,.8,.24,1),top .55s cubic-bezier(.22,.8,.24,1),width .55s cubic-bezier(.22,.8,.24,1),height .55s cubic-bezier(.22,.8,.24,1)}
-.js:not(.rm) .cf.is-wide .cf-card.nt{transition:none}
-.js:not(.rm) .cf.is-wide .cf-body,.js:not(.rm) .cf.is-wide .cf-slat{transition:opacity .25s ease,visibility 0s linear .25s}
-.js:not(.rm) .cf.is-wide .cf-card.on .cf-body{transition:opacity .35s ease .18s,visibility 0s}
-.js:not(.rm) .cf.is-wide .cf-card:not(.on) .cf-slat{transition:opacity .35s ease .18s,visibility 0s}
-
-/* decisions by team: settings-style vertical tabs, manual switching only. Without JS all six panels stack. */
-.vt{margin-top:clamp(24px,3vw,36px);background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden}
-.vt-rail[hidden]{display:none}
-.vt-panels{display:grid;min-width:0}
-.vt-panel{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,3vw,40px);align-items:center;padding:clamp(22px,2.6vw,36px);scroll-margin-top:calc(var(--head) + 24px)}
-.vt-panel+.vt-panel{border-top:1px solid var(--line)}
-.vt-panel:focus-visible{outline:2px solid var(--ember);outline-offset:-4px;border-radius:16px}
-.vt-k{display:block;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.vt-txt h3{margin-top:12px;font-size:clamp(24px,2.4vw,32px);line-height:1.12;max-width:460px}
-.vt-p{margin:14px 0 0;max-width:420px;font-size:16px;line-height:1.55;color:var(--olive)}
-/* sample readout: labelled rows inside the warm preview box */
-.vt-vis{display:grid;align-content:start;gap:12px;padding:clamp(18px,2vw,24px);border-radius:14px;background:var(--bg);border:1px solid var(--line);font-size:14px;line-height:1.4;color:var(--ink)}
-.ro-l{display:block;font-size:12px;letter-spacing:.04em;color:var(--muted)}
-.ro-h{font-size:15px;font-weight:600;color:var(--ink)}
-.rks{display:grid;gap:10px}
-.rk{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:baseline;font-size:13px;line-height:1.35;color:var(--ink)}
-.rk b{font-weight:600;font-size:12px;color:var(--olive);white-space:nowrap}
-.rk i{grid-column:1/-1;display:block;height:6px;width:var(--w);border-radius:999px;background:linear-gradient(90deg,#ff9d00,#ffcf7a)}
-.vt-vis .rk{font-size:14px}.vt-vis .rk b{font-size:13px}.vt-vis .rk i{height:8px}
-.ro-q{margin:2px 0 0;padding:2px 0 2px 12px;border-left:2px solid var(--ember);font-size:14px;line-height:1.45;font-style:italic;color:var(--olive)}
-.ro-t{margin:2px 0 0;padding:9px 12px;border-radius:10px;background:#fff1d6;border:1px solid rgba(255,157,0,.45);font-size:13px;font-weight:500;line-height:1.4;color:#6b3a00}
-.seg{display:flex;height:14px;border-radius:999px;overflow:hidden;gap:2px}
-.seg i{display:block;height:100%;background:var(--c)}
-.lg{display:grid;gap:7px}
-.lg-r{display:grid;grid-template-columns:10px minmax(0,1fr) auto;align-items:center;gap:10px;font-size:14px;color:var(--ink)}
-.lg-r i{width:10px;height:10px;border-radius:3px;background:var(--c)}
-.lg-r b{font-weight:600;font-variant-numeric:tabular-nums}
-.lg2{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px}
-.ac{display:grid}
-.ac-r{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12px;padding:10px 0}
-.ac-r+.ac-r{border-top:1px solid var(--line)}
-.ac-w{display:grid;gap:2px;font-size:14px}
-.ac-w span{font-size:13px;color:var(--olive)}
-.dec-s{background:#fff;border-color:rgba(49,44,33,.25);color:var(--olive)}
-.st{display:grid}
-.st-r{display:grid;grid-template-columns:72px minmax(0,1fr);align-items:baseline;gap:12px;padding:10px 0}
-.st-r+.st-r{border-top:1px solid var(--line)}
-.st-r b{font-family:Archivo,sans-serif;font-size:28px;font-weight:500;letter-spacing:-.02em;line-height:1;color:var(--ink)}
-.st-r span{font-size:14px;line-height:1.4;color:var(--olive)}
-.vt.is-live{display:grid;grid-template-columns:232px minmax(0,1fr)}
-.vt-rail{display:flex;flex-direction:column;gap:4px;padding:28px 0 28px 28px;border-right:1px solid var(--line);background:var(--bg)}
-.vt-tab{position:relative;display:flex;align-items:center;min-height:46px;padding:0 20px 0 22px;border:0;border-radius:0 8px 8px 0;background:none;font-size:15px;font-weight:500;color:var(--muted);text-align:left;cursor:pointer;transition:color .2s}
-.vt-tab::before{content:"";position:absolute;left:0;top:6px;bottom:6px;width:2px;border-radius:2px;background:var(--line);transition:background-color .2s}
-.vt-tab:hover{color:var(--ink)}
-.vt-tab[aria-selected="true"]{color:var(--ink);font-weight:600}
-.vt-tab[aria-selected="true"]::before{background:var(--ember)}
-.vt-tab:focus-visible{outline:2px solid var(--ember);outline-offset:-2px}
-.vt.is-live .vt-panel{grid-area:1/1;border-top:0;visibility:hidden;opacity:0}
-.vt.is-live .vt-panel.on{visibility:visible;opacity:1}
-.js:not(.rm) .vt.is-live .vt-panel{transition:opacity .25s ease,visibility 0s linear .25s}
-.js:not(.rm) .vt.is-live .vt-panel.on{transition:opacity .25s ease,visibility 0s}
-
-/* then, who is worth calling back: flat warm editorial surface, plus a link index whose links show a
-   floating preview on hover/focus (intel.js; fine pointers and wider screens only). */
-.then{border-radius:28px;background:var(--bg2);border:1px solid var(--line);padding:clamp(24px,4vw,52px)}
-.then-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
-.then .btn{margin-top:26px}
-.then .li-lede{color:var(--ink2)}
-.then .lead-card{background:#fff;border:1px solid var(--line);box-shadow:0 1px 2px rgba(49,44,33,.05)}
-.lx{margin-top:clamp(28px,4vw,44px);padding-top:clamp(22px,3vw,30px);border-top:1px solid #dcd6c3;display:grid;grid-template-columns:180px minmax(0,1fr);gap:8px 40px}
-.lx-h{padding-top:15px;font-family:inherit;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.lx-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-content:start;column-gap:40px}
-.lx-list li{border-bottom:1px solid #dcd6c3}
-.lx-a{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 0;font-family:Archivo,"Arial Narrow",sans-serif;font-size:18px;font-weight:500;line-height:1.3;letter-spacing:-.01em;color:var(--ink)}
-.lx-a span{text-decoration:underline;text-decoration-color:rgba(49,44,33,.4);text-decoration-thickness:1px;text-underline-offset:5px;transition:text-decoration-color .2s}
-.lx-a:hover span,.lx-a:focus-visible span{text-decoration-color:var(--ember)}
-.lx-a svg{flex:none;color:var(--muted);transition:transform .2s,color .2s}
-.lx-a:hover svg{color:var(--ink);transform:translate(2px,-2px)}
-.lx-a:focus-visible{outline:2px solid var(--ember);outline-offset:2px;border-radius:4px}
-/* Link preview: docked in the left column under READ MORE (desktop, fine pointer, JS only).
-   Its height is reserved (min-height set by intel.js) so showing it never shifts the page. */
-.lx-side{min-width:0}
-.lp{display:none}
-@media (min-width:901px) and (hover:hover) and (pointer:fine){
-  .lx{grid-template-columns:240px minmax(0,1fr);column-gap:32px}
-  .lx-list{column-gap:32px}
-  .lx.is-live .lp{display:block}
-}
-@media (min-width:1200px) and (hover:hover) and (pointer:fine){
-  .lx{grid-template-columns:260px minmax(0,1fr);column-gap:40px}
-  .lx-list{column-gap:40px}
-}
-.lp{position:relative;margin-top:16px;box-sizing:border-box;width:100%;border-radius:14px;overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:0 10px 26px rgba(49,44,33,.10),0 1px 3px rgba(49,44,33,.06);pointer-events:none;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .22s ease,transform .32s cubic-bezier(.2,.7,.2,1),visibility 0s linear .32s}
-.lp.show{opacity:1;visibility:visible;transform:none;transition-delay:0s}
-.lp-bar{display:flex;align-items:center;gap:5px;padding:8px 10px;border-bottom:1px solid var(--line);background:var(--bg)}
-.lp-bar i{flex:none;width:7px;height:7px;border-radius:999px;background:#ddd7c4}
-.lp-url{flex:1;min-width:0;margin-left:6px;padding:2px 9px;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.lp-body{display:grid;gap:6px;padding:12px 14px 14px}
-.lp-t{font-family:Archivo,"Arial Narrow",sans-serif;font-size:17px;font-weight:500;line-height:1.25;letter-spacing:-.01em;color:var(--ink)}
-.lp-d{margin:0;font-size:13px;line-height:1.45;color:var(--olive)}
-@media (prefers-reduced-motion:reduce){.lp,.lp.show{transition:none;transform:none}}
-
-/* what every answer includes: five-part list + empty Slack answer placeholder */
-.inc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
-.inc-eye{display:block;margin-bottom:14px;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
-.inc-sec h2{max-width:560px}
-.inc-list{margin:clamp(22px,3vw,32px) 0 0;padding:0;list-style:none;border-top:1px solid var(--line)}
-.inc-list li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;padding:16px 0;border-bottom:1px solid var(--line)}
-.inc-n{font-size:13px;font-weight:600;color:#a8380a;padding-top:3px}
-.inc-list h3{margin:0;font-family:Archivo,sans-serif;font-size:18px;font-weight:600;line-height:1.3;letter-spacing:-.01em;color:var(--ink)}
-.inc-list p{margin:4px 0 0;font-size:15px;line-height:1.5;color:var(--olive)}
-.inc-slot{aspect-ratio:auto;min-height:clamp(320px,30vw,380px)}
-.says-sec{padding-top:clamp(32px,4vw,56px)}
-.inc-sec{padding-top:clamp(24px,3vw,40px)}
-
-/* round 5: guardrails, 4-team tabs, setup, Winnable List handoff (coverflow rules above are untouched) */
-.inc-sec{padding-bottom:clamp(24px,3vw,40px)}
-.gr-sec{padding-top:clamp(24px,3vw,40px);padding-bottom:clamp(24px,3vw,40px)}
-.gr{display:grid;gap:clamp(28px,3.5vw,44px)}
-.gr-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
-.gr-txt h2{font-size:clamp(28px,3.4vw,42px);max-width:540px}
-.gr-ex{margin:0;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
-.gr-msg{display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;padding:18px clamp(16px,2vw,24px) 20px}
-.gr-av{display:grid;place-items:center;width:36px;height:36px;border-radius:9px;background:var(--ink);color:var(--sun);font:600 17px/1 Archivo,sans-serif}
-.gr-nm{display:block;font-size:15px;font-weight:600;color:var(--ink)}
-.gr-msg p{margin:4px 0 0;font-size:16px;line-height:1.5;color:var(--olive)}
-.gr-rep{padding-top:clamp(28px,3.5vw,44px);border-top:1px solid var(--line)}
-.gr-vid .slot{aspect-ratio:16/9}
-.teams-sec{padding-top:clamp(24px,3vw,40px);padding-bottom:clamp(24px,3vw,40px)}
-.teams-sec h2{font-size:clamp(28px,3.4vw,42px)}
-.teams-sec .vt{margin-top:clamp(20px,2.4vw,28px)}
-.vt-txt h3{margin-top:0}
-.vt-tab::before{background:linear-gradient(var(--line),var(--line))}
-.vt-tab[aria-selected="true"]::before{background:linear-gradient(var(--ember) calc(var(--f,1)*100%),rgba(227,70,8,.25) 0)}
-.setup-sec{padding-top:clamp(24px,3vw,40px);padding-bottom:clamp(24px,3vw,40px)}
-.su{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
-.su-txt h2{font-size:clamp(28px,3.4vw,42px);max-width:540px}
-.arr-link{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:14px;font-size:15px;font-weight:500;color:var(--ink);text-decoration:underline;text-decoration-color:rgba(227,70,8,.5);text-underline-offset:4px}
-.arr-link:hover{text-decoration-color:var(--ember)}
-.arr-link:focus-visible{outline:2px solid var(--ember);outline-offset:3px;border-radius:4px}
-.su-card{margin:0;background:#fff;border:1px solid var(--line);border-radius:16px;padding:6px clamp(16px,2vw,24px)}
-.su-r{display:grid;grid-template-columns:150px minmax(0,1fr);gap:8px 16px;align-items:center;padding:14px 0}
-.su-r+.su-r{border-top:1px solid var(--line)}
-.su-r dt{font-size:13px;font-weight:600;color:var(--muted)}
-.su-r dd{margin:0;display:flex;flex-wrap:wrap;gap:6px}
-.then-sec{padding-top:clamp(16px,2vw,24px);padding-bottom:clamp(40px,4.5vw,64px)}
-.then-top h2{font-size:clamp(28px,3.4vw,42px)}
-.then .li-lede{color:var(--olive)}
-.wl-offer{margin:14px 0 0;max-width:520px;font-size:15px;line-height:1.5;font-weight:500;color:var(--ink)}
-.wl-ctas{margin-top:22px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px}
-.then .wl-ctas .btn{margin-top:0}
-.wl-ctas .arr-link{margin-top:0}
-.wl-mini{width:100%;max-width:520px;justify-self:center;border-radius:18px;background:#fff;border:1px solid var(--line);box-shadow:0 1px 2px rgba(49,44,33,.05);overflow:hidden}
-.wl-mini .xl-bar{display:flex;align-items:flex-end;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;padding:10px 14px 0;background:#f7f4ec;border-bottom:1px solid var(--line)}
-.wl-mini .xl-tab{display:inline-flex;padding:8px 14px 9px;margin-bottom:-1px;border-radius:10px 10px 0 0;background:#fff;border:1px solid var(--line);border-bottom-color:#fff;font-size:14px;font-weight:600;color:var(--ink)}
-.wl-mini .xl-lab{padding:0 2px 9px;font-size:13px;font-weight:500;color:var(--olive)}
-.wl-rows{list-style:none;margin:0;padding:0}
-.wl-rows li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:10px;padding:14px 16px}
-.wl-rows li+li{border-top:1px solid var(--line)}
-.wl-n{display:grid;place-items:center;height:22px;border-radius:6px;background:#faf8f2;border:1px solid var(--line);font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
-.wl-acc{margin:0;font-size:14px;line-height:1.45;color:var(--olive)}
-.wl-acc b{color:var(--ink);font-weight:600}
-.wl-f{margin:8px 0 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 16px}
-.wl-f dt{font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
-.wl-f dd{margin:2px 0 0;font-size:13px;line-height:1.45;color:var(--ink)}
-@media (max-width:900px){.gr-row,.su{grid-template-columns:minmax(0,1fr)}.gr-row{gap:20px}.su{gap:20px}}
-@media (max-width:640px){.su-r{grid-template-columns:minmax(0,1fr);gap:8px}.wl-f{grid-template-columns:minmax(0,1fr)}.wl-ctas{flex-direction:column;align-items:flex-start}.gr-msg p{font-size:15px}}
-
-@media (max-width:900px){
-  .inc{grid-template-columns:minmax(0,1fr)}
-  .inc-slot{min-height:0;aspect-ratio:4/3}
-  .hero2,.says-head,.then-top{grid-template-columns:1fr}
-  .fx-item{grid-template-columns:minmax(0,1fr)}
-  .fx-item{gap:20px}
-  .vt-panel,.vt.is-live .vt-panel{grid-template-columns:minmax(0,1fr);align-items:start;gap:20px}
-  .vt-vis{justify-self:stretch}
-}
-@media (max-width:640px){.slot{border-radius:16px}.slot p{font-size:13px}}
-@media (max-width:600px){
-  .hero-art{min-height:440px;padding:20px}
-  .win{width:88%}
-  /* stack the "Real reason" card under the CRM window so it never covers the notes chip */
-  .real{width:min(230px,78%);margin:-6px 2px 0 0}
-  .fx-w{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-  .fx-rail{gap:6px}
-  .fx-play{margin-top:-8px;padding:7px 12px}
-  .fx.is-live .fx-cap{font-size:clamp(24px,7vw,30px)}
-  .fx.is-live .fx-vis,.fx-vis{min-height:200px;padding:20px}
-  .rv2{gap:8px}
-  .lt-card{padding:10px 12px;gap:8px}
-  .lt-card .rn{white-space:normal}
-  .lt-card .rn small{max-width:84px}
-}
-@media (max-width:720px){
-  /* keep the two columns side by side; compact padding so it fits at 360px */
-  .ct-tag{padding:10px 14px}
-  .ct col.c1{width:40%}.ct col.c2{width:60%}
-  .ct th,.ct td{padding:14px}
-  .ct thead th{font-size:12px;line-height:1.35}
-  .ct tbody th,.ct tbody td{font-size:15px;line-height:1.45}
-  .ct thead .ct-take::before{display:none}
-  .vt.is-live{grid-template-columns:minmax(0,1fr)}
-  .vt-rail{flex-direction:row;flex-wrap:wrap;gap:8px;padding:16px;border-right:0;border-bottom:1px solid var(--line)}
-  .vt-tab{min-height:40px;padding:0 15px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:14px}
-  .vt-tab::before{display:none}
-  .vt-tab[aria-selected="true"]{background:var(--ink);border-color:var(--ink);color:var(--cream)}
-  .vt-tab:focus-visible{outline-offset:2px}
-  .vt.is-live .vt-panel,.vt-panel{padding:22px 18px 22px;gap:18px}
-  .vt-vis{padding:16px}
-  .vt-p{font-size:15px}
-  .lg2{grid-template-columns:minmax(0,1fr)}
-  .st-r{grid-template-columns:60px minmax(0,1fr)}
-  .st-r b{font-size:24px}
-  .ac-r{grid-template-columns:auto minmax(0,1fr);row-gap:8px}
-  .ac-r .dec{grid-column:2;justify-self:start}
-  .then{border-radius:22px}
-  .lx{grid-template-columns:minmax(0,1fr)}
-  .lx-h{padding-top:0}
-  .lx-list{grid-template-columns:minmax(0,1fr)}
-  .lx-a{font-size:17px}
-}
-</style>
-
-<section class="a-hero li-hero" aria-labelledby="li-title">
-  <div class="wrap hero2">
-    <div>
-      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span>Loss intelligence</span></nav>
-      <h1 id="li-title">Ask why you lose deals and customers</h1>
-      <p class="a-lede">And get the real reason straight in Slack</p>
-      <div class="hero-cta"><a class="btn btn-dark" href="https://calendly.com/vikrant-intellible/30min">Book a call</a><a class="btn btn-line" href="#snippet-2">Watch it in Slack</a></div>
-    </div>
-    <figure class="hero-vid" id="snippet-2">
-      <div class="slot"><p>Sample B2B company · Video placeholder</p></div>
-      <figcaption class="slot-cap">Demo uses a sample B2B company</figcaption>
-    </figure>
-  </div>
-</section>
-
-<section class="li-sec says-sec" aria-labelledby="says-title">
-  <div class="wrap">
-    <div class="says-head rv" data-motion>
-      <h2 id="says-title">The lost reason in your CRM is rarely the full story</h2>
-      <p class="li-lede">Intellible compares the reason someone picked in the CRM with the notes and deal history, then shows you where they disagree.</p>
-    </div>
-    <div class="ct-card">
-      <span class="ct-tag">Sample B2B company</span>
-      <table class="ct" role="table">
-        <caption class="ct-cap">Sample B2B company: what your CRM says compared with what the evidence suggests</caption>
-        <colgroup><col class="c1"><col class="c2"></colgroup>
-        <thead role="rowgroup">
-          <tr role="row">
-            <th scope="col" role="columnheader">What your CRM says</th>
-            <th scope="col" role="columnheader" class="ct-take">What the evidence suggests</th>
-          </tr>
-        </thead>
-        <tbody role="rowgroup">
-          <tr role="row">
-            <th scope="row" role="rowheader"><span class="ct-lbl" aria-hidden="true">What your CRM says</span>Price</th>
-            <td role="cell" class="ct-take"><span class="ct-lbl" aria-hidden="true">What the evidence suggests</span>The notes point to a missing integration</td>
-          </tr>
-          <tr role="row">
-            <th scope="row" role="rowheader"><span class="ct-lbl" aria-hidden="true">What your CRM says</span>No reason given</th>
-            <td role="cell" class="ct-take"><span class="ct-lbl" aria-hidden="true">What the evidence suggests</span>Your main contact left during the deal</td>
-          </tr>
-          <tr role="row">
-            <th scope="row" role="rowheader"><span class="ct-lbl" aria-hidden="true">What your CRM says</span>No budget</th>
-            <td role="cell" class="ct-take"><span class="ct-lbl" aria-hidden="true">What the evidence suggests</span>The deal stopped moving after the proposal</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
-</section>
-
-<section class="li-sec qs-sec" style="padding-top:0" aria-labelledby="qs-title">
-  <div class="wrap">
-    <h2 id="qs-title">Seven questions, answered from your own data</h2>
-    <div class="cf" data-coverflow>
-      <ol class="cf-reel">
-        <li class="cf-card" id="q-1" data-i="0">
-          <button type="button" class="cf-slat" tabindex="-1" aria-label="Question 01: Why do we actually lose?"><span class="cf-sn" aria-hidden="true">01</span><span class="cf-sl" aria-hidden="true">Why do we actually lose?</span></button>
-          <div class="cf-body">
-            <div class="cf-txt"><span class="cf-n">Question 01</span><h3>Why do we actually lose?</h3><p>Loss reasons ranked by revenue. Your CRM's version against the notes.</p><span class="dec">Fix the pitch</span></div>
-            <div class="stage soft1 qart" aria-hidden="true"><div class="mk">
-        <div class="mk-h"><b>Ranked by revenue</b></div>
-        <div class="bars"><div class="bar">Champion left<i style="--w:92%"></i></div><div class="bar">Missing integration<i style="--w:66%"></i></div><div class="bar mute">Price<i style="--w:40%"></i></div></div>
-      </div></div>
-          </div>
-        </li>
-        <li class="cf-card" id="q-2" data-i="1">
-          <button type="button" class="cf-slat" tabindex="-1" aria-label="Question 02: Why do customers leave?"><span class="cf-sn" aria-hidden="true">02</span><span class="cf-sl" aria-hidden="true">Why do customers leave?</span></button>
-          <div class="cf-body">
-            <div class="cf-txt"><span class="cf-n">Question 02</span><h3>Why do customers leave?</h3><p>Churn you caused against churn they chose. Accounts still paying with usage gone flat.</p><span class="dec">Step in early</span></div>
-            <div class="stage soft2 qart" aria-hidden="true"><div class="mk">
-        <div class="mk-h"><b>Northfield Clinics</b><span class="chip hot">Still paying</span></div>
-        <svg class="spark" aria-hidden="true" viewBox="0 0 200 58" preserveAspectRatio="none"><path d="M0 40 C25 30 40 12 62 14 S96 30 112 44 S160 52 200 52" stroke="#e34608" stroke-width="2.2" fill="none"/><path d="M0 40 C25 30 40 12 62 14 S96 30 112 44 S160 52 200 52 L200 58 L0 58Z" fill="#ff9d00" fill-opacity=".14"/></svg>
-        <div class="mk-f"><span class="chip">Never switched on</span><span class="mk-n">Flat 42 days</span></div>
-      </div></div>
-          </div>
-        </li>
-        <li class="cf-card" id="q-3" data-i="2">
-          <button type="button" class="cf-slat" tabindex="-1" aria-label="Question 03: What should we build next?"><span class="cf-sn" aria-hidden="true">03</span><span class="cf-sl" aria-hidden="true">What should we build next?</span></button>
-          <div class="cf-body">
-            <div class="cf-txt"><span class="cf-n">Question 03</span><h3>What should we build next?</h3><p>Features you lost deals over, priced. The customer's own words for the gap.</p><span class="dec">Rank the roadmap</span></div>
-            <div class="stage soft3 qart" aria-hidden="true"><div class="mk">
-        <div class="quote">“We can’t roll out without multi-branch reporting.”</div>
-        <div class="rks" style="margin-top:12px">
-          <div class="rk"><span>No multi-branch reporting</span><b>5 lost deals</b><i style="--w:100%"></i></div>
-          <div class="rk"><span>Native ERP sync</span><b>4 lost deals</b><i style="--w:80%"></i></div>
-          <div class="rk"><span>Audit log export</span><b>2 lost deals</b><i style="--w:40%"></i></div>
-        </div>
-      </div></div>
-          </div>
-        </li>
-        <li class="cf-card" id="q-4" data-i="3">
-          <button type="button" class="cf-slat" tabindex="-1" aria-label="Question 04: Where do deals die?"><span class="cf-sn" aria-hidden="true">04</span><span class="cf-sl" aria-hidden="true">Where do deals die?</span></button>
-          <div class="cf-body">
-            <div class="cf-txt"><span class="cf-n">Question 04</span><h3>Where do deals die?</h3><p>Losses and value by stage. Deals that stalled far past normal.</p><span class="dec">Fix the stage</span></div>
-            <div class="stage soft2 qart" aria-hidden="true"><div class="mk fun">
-        <i style="width:100%">Discovery</i><i style="width:86%">Demo</i>
-        <div class="fun-row"><i class="on" style="width:64%">Proposal</i><span class="chip hot">Stalled</span></div>
-        <i style="width:52%">Negotiation</i><i style="width:38%">Closed</i>
-      </div></div>
-          </div>
-        </li>
-        <li class="cf-card" id="q-5" data-i="4">
-          <button type="button" class="cf-slat" tabindex="-1" aria-label="Question 05: Who do we lose to?"><span class="cf-sn" aria-hidden="true">05</span><span class="cf-sl" aria-hidden="true">Who do we lose to?</span></button>
-          <div class="cf-body">
-            <div class="cf-txt"><span class="cf-n">Question 05</span><h3>Who do we lose to?</h3><p>Revenue lost per rival. The stage where each one wins.</p><span class="dec">Know the rival</span></div>
-            <div class="stage soft1 qart" aria-hidden="true"><div class="mk">
-        <div class="rival"><svg class="logo" aria-hidden="true" viewBox="0 0 28 28"><circle cx="14" cy="14" r="10" fill="none" stroke="#312c21" stroke-width="4"/></svg><span class="rn">Rival A</span><span class="chip">In deals</span></div>
-        <div class="rival"><svg class="logo" aria-hidden="true" viewBox="0 0 28 28"><path d="M14 3 26 25H2Z" fill="#e34608"/></svg><span class="rn">Rival B</span><span class="chip hot">Takes customers</span></div>
-      </div></div>
-          </div>
-        </li>
-        <li class="cf-card" id="q-6" data-i="5">
-          <button type="button" class="cf-slat" tabindex="-1" aria-label="Question 06: Can we trust our data?"><span class="cf-sn" aria-hidden="true">06</span><span class="cf-sl" aria-hidden="true">Can we trust our data?</span></button>
-          <div class="cf-body">
-            <div class="cf-txt"><span class="cf-n">Question 06</span><h3>Can we trust our data?</h3><p>A CRM health scorecard. The deals we could not assess because fields were empty.</p><span class="dec">Fund the cleanup</span></div>
-            <div class="stage soft3 qart" aria-hidden="true"><div class="mk">
-        <div class="mk-h" style="margin-bottom:4px"><b>CRM health</b></div>
-        <div class="chk">Lost reason<span class="dot"><svg aria-hidden="true" width="9" height="9" viewBox="0 0 10 10" fill="none" stroke="#6b3a00" stroke-width="2"><path d="M1.5 5.5 4 8l4.5-6"/></svg></span></div>
-        <div class="chk">Notes<span class="dot"><svg aria-hidden="true" width="9" height="9" viewBox="0 0 10 10" fill="none" stroke="#6b3a00" stroke-width="2"><path d="M1.5 5.5 4 8l4.5-6"/></svg></span></div>
-        <div class="chk">Competitor<span class="dot no"></span></div>
-        <div class="chk">Stage<span class="dot no"></span></div>
-      </div></div>
-          </div>
-        </li>
-        <li class="cf-card" id="q-7" data-i="6">
-          <button type="button" class="cf-slat" tabindex="-1" aria-label="Question 07: What runs across the whole base?"><span class="cf-sn" aria-hidden="true">07</span><span class="cf-sl" aria-hidden="true">What runs across the whole base?</span></button>
-          <div class="cf-body">
-            <div class="cf-txt"><span class="cf-n">Question 07</span><h3>What runs across the whole base?</h3><p>The same reason before and after the sale. Losses clustered around seasonal dips.</p><span class="dec">Choose where to focus</span></div>
-            <div class="stage soft1 qart" aria-hidden="true"><div class="mk">
-        <div class="acct"><span class="av">BL</span><b>Bridgeport Logistics</b></div>
-        <div class="tline"><span class="chip" style="left:24%">Deal</span><span class="pt" style="left:24%"></span><span class="chip hot" style="left:76%">Customer</span><span class="pt" style="left:76%"></span></div>
-      </div></div>
-          </div>
-        </li>
-      </ol>
-      <div class="cf-ctl" hidden>
-        <button type="button" class="cf-arw" data-cf-prev aria-label="Previous question"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 3.5 5.5 9l5.5 5.5"/></svg></button>
-        <span class="cf-step" aria-hidden="true"><b data-cf-cur>1</b> / 7</span>
-        <button type="button" class="cf-arw" data-cf-next aria-label="Next question"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3.5 12.5 9 7 14.5"/></svg></button>
-        <span class="cf-live" aria-live="polite" aria-atomic="true"></span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="li-sec inc-sec" aria-labelledby="inc-title">
-  <div class="wrap inc">
-    <div class="inc-txt">
-      <span class="inc-eye">What every answer includes</span>
-      <h2 id="inc-title">Every answer comes with proof and something to try</h2>
-      <ol class="inc-list">
-          <li><span class="inc-n" aria-hidden="true">01</span><div><h3>The finding</h3><p>The main reason, explained in one line</p></div></li>
-          <li><span class="inc-n" aria-hidden="true">02</span><div><h3>How we know</h3><p>The evidence behind it in a few short sentences</p></div></li>
-          <li><span class="inc-n" aria-hidden="true">03</span><div><h3>Try this</h3><p>One specific change your team can make</p></div></li>
-          <li><span class="inc-n" aria-hidden="true">04</span><div><h3>Based on</h3><p>The source, number of deals, time period and date of the last update</p></div></li>
-          <li><span class="inc-n" aria-hidden="true">05</span><div><h3>Show the deals</h3><p>A list of the deals behind the answer</p></div></li>
-      </ol>
-    </div>
-    <div class="slot inc-slot"><p>Sample B2B company · Slack answer example</p></div>
-  </div>
-</section>
-
-<section class="li-sec gr-sec" aria-labelledby="ev-title">
-  <div class="wrap gr">
-    <div class="gr-row">
-      <div class="gr-txt">
-        <h2 id="ev-title">It tells you when there isn't enough evidence</h2>
-        <p class="li-lede">If there are fewer than 10 deals, Intellible shows you the deals and suggests a longer period instead of claiming a pattern. When it can't answer a question, it says so and suggests one it can.</p>
-      </div>
-      <figure class="gr-ex">
-        <figcaption class="ct-tag">Sample B2B company</figcaption>
-        <div class="gr-msg">
-          <span class="gr-av" aria-hidden="true">i</span>
-          <div><b class="gr-nm">Intellible</b><p>There are only 6 deals here, which is too few to call a pattern, so try looking at the last 12 months.</p></div>
-        </div>
-      </figure>
-    </div>
-    <div class="gr-row gr-rep">
-      <div class="gr-txt">
-        <h2 id="rep-title">Reps can learn from their own lost deals in private</h2>
-        <p class="li-lede">When a rep asks "Why am I losing deals?", the answer goes to their direct messages even if they asked in a channel. Intellible never ranks reps or puts them on a leaderboard.</p>
-      </div>
-      <figure class="hero-vid gr-vid" id="snippet-3">
-        <div class="slot"><p>Sample B2B company · Video placeholder</p></div>
-      </figure>
-    </div>
-  </div>
-</section>
-
-<section class="li-sec teams-sec" aria-labelledby="teams-title">
-  <div class="wrap">
-    <h2 id="teams-title" class="rv" data-motion>Give every team a clear reason to act on</h2>
-    <div class="vt" data-vtabs>
-      <div class="vt-rail" aria-label="Teams" hidden>
-        <button type="button" class="vt-tab" id="team-sales-tab" aria-controls="team-sales">Sales</button>
-        <button type="button" class="vt-tab" id="team-cs-tab" aria-controls="team-cs">Customer success</button>
-        <button type="button" class="vt-tab" id="team-product-tab" aria-controls="team-product">Product</button>
-        <button type="button" class="vt-tab" id="team-leadership-tab" aria-controls="team-leadership">Leadership</button>
-      </div>
-      <div class="vt-panels">
-        <div class="vt-panel" id="team-sales">
-          <div class="vt-txt"><h3>Sales</h3><p class="vt-p">See where deals stop moving and what to change in your sales process.</p></div>
-          <div class="vt-vis"><span class="ro-l">Sample B2B company</span>
-            <b class="ro-h">Where late-stage deals go</b>
-            <div class="rks">
-              <div class="rk"><span>Lost to Rival A on rollout speed</span><b>5 deals</b><i style="--w:100%"></i></div>
-              <div class="rk"><span>Stalled after security review</span><b>4 deals</b><i style="--w:80%"></i></div>
-            </div>
-            <p class="ro-t">Try this: lead with the rollout plan and security pack.</p>
-          </div>
-        </div>
-        <div class="vt-panel" id="team-cs">
-          <div class="vt-txt"><h3>Customer success</h3><p class="vt-p">See why customers left and who is paying but no longer using the product.</p></div>
-          <div class="vt-vis"><span class="ro-l">Sample B2B company</span>
-            <b class="ro-h">Why customers left, last 12 months</b>
-            <div class="rks">
-              <div class="rk"><span>Price went up at renewal</span><b>6 customers</b><i style="--w:100%"></i></div>
-              <div class="rk"><span>Main contact left</span><b>4 customers</b><i style="--w:67%"></i></div>
-              <div class="rk"><span>Needed reporting across branches</span><b>3 customers</b><i style="--w:50%"></i></div>
-            </div>
-            <p class="ro-t">4 accounts are still paying but no longer using the product.</p>
-          </div>
-        </div>
-        <div class="vt-panel" id="team-product">
-          <div class="vt-txt"><h3>Product</h3><p class="vt-p">See which missing features cost you deals and customers.</p></div>
-          <div class="vt-vis"><span class="ro-l">Sample B2B company</span>
-            <b class="ro-h">Top missing features by lost deals</b>
-            <div class="rks">
-              <div class="rk"><span>Native ERP sync</span><b>6 lost deals</b><i style="--w:100%"></i></div>
-              <div class="rk"><span>Role-based permissions</span><b>4 lost deals</b><i style="--w:67%"></i></div>
-              <div class="rk"><span>Audit log export</span><b>3 lost deals</b><i style="--w:50%"></i></div>
-            </div>
-            <p class="ro-t">$212,000 in lost deal value across these three features.</p>
-          </div>
-        </div>
-        <div class="vt-panel" id="team-leadership">
-          <div class="vt-txt"><h3>Leadership</h3><p class="vt-p">See the main reasons behind lost revenue, with evidence you can check.</p></div>
-          <div class="vt-vis"><span class="ro-l">Sample B2B company</span>
-            <b class="ro-h">Lost revenue by main reason, last quarter</b>
-            <div class="seg"><i style="width:38%;--c:#e34608"></i><i style="width:27%;--c:#ff9d00"></i><i style="width:19%;--c:#ffd28a"></i><i style="width:16%;--c:#cdc6b2"></i></div>
-            <div class="lg lg2">
-              <div class="lg-r"><i style="--c:#e34608"></i><span>Missing features</span><b>38%</b></div>
-              <div class="lg-r"><i style="--c:#ff9d00"></i><span>Main contact left</span><b>27%</b></div>
-              <div class="lg-r"><i style="--c:#ffd28a"></i><span>Price</span><b>19%</b></div>
-              <div class="lg-r"><i style="--c:#cdc6b2"></i><span>Timing or other</span><b>16%</b></div>
-            </div>
-            <p class="ro-t">Show the deals to check the evidence behind each reason.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="li-sec setup-sec" aria-labelledby="setup-title">
-  <div class="wrap su">
-    <div class="su-txt">
-      <h2 id="setup-title">Connect HubSpot or upload a file to get started</h2>
-      <p class="li-lede">HubSpot connects in one click with read-only access, and you can send a CSV or Excel export if you use another CRM. You can also add monthly usage totals from BigQuery, Snowflake, PostHog or Mixpanel (paid plans).</p>
-      <a class="arr-link" href="/how-it-works">See how setup works <span aria-hidden="true">→</span></a>
-    </div>
-    <dl class="su-card">
-      <div class="su-r"><dt>CRM</dt><dd><span class="chip">HubSpot</span></dd></div>
-      <div class="su-r"><dt>File upload</dt><dd><span class="chip">CSV</span><span class="chip">Excel</span></dd></div>
-      <div class="su-r"><dt>Product usage (optional)</dt><dd><span class="chip">BigQuery</span><span class="chip">Snowflake</span><span class="chip">PostHog</span><span class="chip">Mixpanel (paid plans)</span></dd></div>
-      <div class="su-r"><dt>Where you ask</dt><dd><span class="chip">Slack</span></dd></div>
-    </dl>
-  </div>
-</section>
-
-<section class="li-sec then-sec" aria-labelledby="wl-title">
-  <div class="wrap">
-    <div class="then">
-      <div class="then-top">
-      <div class="wl-mini" role="group" aria-label="Sample B2B company: Winnable List preview">
-        <div class="xl-bar"><span class="xl-tab">Winnable List</span><span class="xl-lab">Sample B2B company</span></div>
-        <ol class="wl-rows">
-          <li><span class="wl-n" aria-hidden="true">1</span><div><p class="wl-acc"><b>Bridgeport Logistics</b>, a lost deal worth $26,000 a year</p><dl class="wl-f"><div><dt>Why you lost it</dt><dd>They chose a cheaper rival.</dd></div><div><dt>What changed</dt><dd>The rival has raised its prices since then.</dd></div></dl></div></li>
-          <li><span class="wl-n" aria-hidden="true">2</span><div><p class="wl-acc"><b>Falcon Freight</b>, a past customer worth $48,000 a year</p><dl class="wl-f"><div><dt>Why you lost it</dt><dd>The price went up at renewal.</dd></div><div><dt>What changed</dt><dd>You now have a plan that fits their size.</dd></div></dl></div></li>
-          <li><span class="wl-n" aria-hidden="true">3</span><div><p class="wl-acc"><b>Northfield Clinics</b>, a past customer worth $62,000 a year</p><dl class="wl-f"><div><dt>Why you lost it</dt><dd>They needed reporting across all their branches.</dd></div><div><dt>What changed</dt><dd>You have since built that feature.</dd></div></dl></div></li>
-        </ol>
-      </div>
-      <div class="rv" data-motion>
-        <h2 id="wl-title">Once you know why you lost, see who to win back</h2>
-        <p class="li-lede">Slack explains why deals and customers were lost, while your Winnable List ranks the ones worth reaching back out to, with what changed and how to open the conversation.</p>
-        <p class="wl-offer">Both are included for 30 days in the $599 early bird offer, which is a 1-month paid pilot.</p>
-        <div class="wl-ctas"><a class="btn btn-dark" href="https://calendly.com/vikrant-intellible/30min">Book a call</a><a class="arr-link" href="/#winnable-list">See an example <span aria-hidden="true">→</span></a></div>
-      </div>
-      </div>
-      <nav class="lx" aria-labelledby="lx-title">
-        <div class="lx-side">
-          <h3 class="lx-h" id="lx-title">Read more</h3>
-          <div class="lp" aria-hidden="true"><div class="lp-bar"><i></i><i></i><i></i><span class="lp-url"></span></div><div class="lp-body"><b class="lp-t"></b><p class="lp-d"></p></div></div>
-        </div>
-        <ul class="lx-list">
-          <li><a class="lx-a" href="/how-it-works" data-pv-desc="Five steps, from your CRM to answers in Slack and a ranked Winnable List of the lost deals and past customers worth going back to."><span>How it works</span><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10 10 4M5 4h5v5"/></svg></a></li>
-          <li><a class="lx-a" href="/pricing" data-pv-desc="The $599 early bird offer is a 1-month paid pilot with everything included for 30 days, paid once and excluding VAT."><span>Pricing</span><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10 10 4M5 4h5v5"/></svg></a></li>
-          <li><a class="lx-a" href="/faq" data-pv-desc="Clear answers about what Intellible does, what it costs, which tools it works with and how it uses your data."><span>FAQ</span><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10 10 4M5 4h5v5"/></svg></a></li>
-          <li><a class="lx-a" href="/win-back-intelligence" data-pv-desc="Win-back intelligence finds which lost B2B customers and closed-lost deals are worth going back to, why they said no, what has changed and how to open the call."><span>What is win-back intelligence?</span><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10 10 4M5 4h5v5"/></svg></a></li>
-          <li><a class="lx-a" href="/how-to-win-back-lost-b2b-customers" data-pv-desc="Sort who you can contact, find the real reason they left, look for what has changed and prepare the call."><span>How to win back lost B2B customers</span><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10 10 4M5 4h5v5"/></svg></a></li>
-          <li><a class="lx-a" href="/why-lost-b2b-customers-come-back" data-pv-desc="Most B2B accounts leave for a reason that does not last. The person who pushed to drop you leaves, the feature ships, the budget resets."><span>Why do lost B2B customers come back?</span><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10 10 4M5 4h5v5"/></svg></a></li>
-        </ul>
-      </nav>
-    </div>
-  </div>
-</section>
-<style>
-.close{background:var(--bg2);justify-content:space-between;padding-bottom:40px}
-.close-box{position:relative;z-index:1;margin:auto;text-align:center;padding:28px clamp(20px,4vw,44px);border-radius:28px;display:flex;flex-direction:column;align-items:center;gap:18px}
-.close-box .disp{font-size:clamp(22px,2.4vw,30px);line-height:1.2}
-.close-box p{margin:0;max-width:520px;font-size:15px;line-height:1.5;color:var(--olive)}
-.close .foot{position:relative;z-index:1}
-/* flat warm CTA surface (replaces the frosted glass box on this page) */
-.close-box{background:#fff;border:1px solid var(--line);box-shadow:0 1px 2px rgba(49,44,33,.05)}
-.close-box .disp{color:var(--ink)}
-.btn-line{background:#fff;color:var(--ink);border:1px solid rgba(49,44,33,.3);transition:transform .2s ease,border-color .2s}
-.btn-line:hover{border-color:var(--ink)}
-</style>
-<section class="screen close short" aria-labelledby="close-title">
-  <div class="waves" aria-hidden="true">
-    <svg viewBox="0 0 1440 800" preserveAspectRatio="none">
-      <defs>
-        <linearGradient id="wA" x1="0" x2="1"><stop offset="0" stop-color="#ffb43d" stop-opacity=".9"/><stop offset=".55" stop-color="#ff9d00" stop-opacity=".75"/><stop offset="1" stop-color="#ffe2b0" stop-opacity=".5"/></linearGradient>
-        <linearGradient id="wB" x1="0" x2="1"><stop offset="0" stop-color="#ffd9a0" stop-opacity=".4"/><stop offset=".45" stop-color="#e34608" stop-opacity=".8"/><stop offset="1" stop-color="#ff7a3d" stop-opacity=".7"/></linearGradient>
-        <filter id="wblur" x="-10%" y="-40%" width="120%" height="180%"><feGaussianBlur stdDeviation="22"/></filter>
-      </defs>
-      <g filter="url(#wblur)">
-        <path d="M-40 250 C300 300 560 420 820 470 S1240 560 1480 600 L1480 700 C1220 650 980 600 760 560 S280 420 -40 360 Z" fill="url(#wA)"/>
-        <path d="M-40 640 C260 600 560 520 800 440 S1220 300 1480 250 L1480 330 C1240 380 1000 460 780 520 S260 680 -40 720 Z" fill="url(#wB)"/>
-      </g>
-    </svg>
-  </div>
-  <div class="close-box">
-    <h2 class="disp" id="close-title">Find out why you lose and who you can win back</h2>
-    <p>Book a call to see Intellible answer questions for a sample B2B company and talk through what you'd like to learn from your own data.</p>
-    <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center"><a class="btn btn-dark" href="https://calendly.com/vikrant-intellible/30min">Book a call</a><a class="btn btn-line" href="/pricing">See pricing</a></div>
-  </div>
-  <footer class="wrap foot">
-    <div><div class="mark" style="font-size:15px">INTELLIBLE</div><div style="margin-top:10px;max-width:420px;color:var(--muted)">Intellible shows B2B companies why they lose deals and customers, and which ones are worth winning back.</div></div>
-    <nav aria-label="Footer"><a href="/how-it-works">How it works</a><a href="/loss-intelligence">Loss intelligence</a><a href="/pricing">Pricing</a><a href="/faq">FAQ</a><a href="/about">About</a><a href="/glossary">Glossary</a><a href="/win-back-intelligence">Guides</a><a href="https://www.linkedin.com/company/intellible/">LinkedIn</a><a href="https://calendly.com/vikrant-intellible/30min">Book a call</a><a href="/privacy">Privacy</a><a href="/llms.txt">AI view</a><button type="button" class="ck-set" data-cookie-settings>Cookie settings</button><span class="meta">vikrant@intellible.io · © 2026 Intellible, Dubai</span></nav>
-  </footer>
-</section>
+<div style="width: 100%; background: #FFFFFF; font-family: Inter, system-ui, sans-serif; color: #000000; font-size: 16px; line-height: 24px; letter-spacing: -0.01em">
+<header id="top" style="padding: 14px 24px; position: relative; z-index: 5"><nav aria-label="Main" style="max-width: 1296px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
+<a href="/" aria-label="Intellible home" style="text-decoration: none"><span class="wordmark" style="font-size: 17px; line-height: 26px; font-weight: 600; letter-spacing: 0.32em; color: #010001">INTELLIBLE</span></a>
+<div class="head-links" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 28px; font-size: 15px"><details class="menu" style="position: relative"><summary style="display: inline-flex; align-items: center; gap: 6px; min-height: 44px; cursor: pointer"><span class="d-only">Product</span><span class="m-only">Menu</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></summary><div class="lift pop" style="position: absolute; left: -16px; top: 50px; width: 300px; background: #FFFFFF; border-radius: 24px; padding: 8px; box-sizing: border-box"><a href="/loss-intelligence" style="display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; border-radius: 16px; text-decoration: none"><span style="font-weight: 500">Loss &amp; Churn Intelligence</span><span style="font-size: 14px; line-height: 20px; color: #5C5B57">Ask why, get the real reason</span></a><a href="/winnable-list" style="display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; border-radius: 16px; text-decoration: none"><span style="font-weight: 500">Winnable List</span><span style="font-size: 14px; line-height: 20px; color: #5C5B57">Who to call first, and what to say</span></a><div style="display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; border-radius: 16px; text-decoration: none"><span style="font-weight: 500">Win-back calling</span><span style="font-size: 14px; line-height: 20px; color: #5C5B57">Coming soon</span></div><a class="m-only" href="/integrations" style="padding: 12px 14px; font-weight: 500; text-decoration: none">Integrations</a><a class="m-only" href="/security" style="padding: 12px 14px; font-weight: 500; text-decoration: none">Security</a><a class="m-only" href="/pricing" style="padding: 12px 14px; font-weight: 500; text-decoration: none">Pricing</a></div></details><a class="d-only" href="/integrations" style="text-decoration: none; min-height: 44px; display: inline-flex; align-items: center">Integrations</a><a class="d-only" href="/security" style="text-decoration: none; min-height: 44px; display: inline-flex; align-items: center">Security</a><a class="d-only" href="/pricing" style="text-decoration: none; min-height: 44px; display: inline-flex; align-items: center">Pricing</a><a class="btn" href="https://calendly.com/vikrant-intellible/30min" style="text-decoration: none; display: inline-flex; align-items: center; gap: 10px; min-height: 44px; box-sizing: border-box; padding: 0 22px; border-radius: 999px; font-size: 15px; background: #000000; color: #FFFFFF">Book a call</a></div>
+</nav></header>
+<main id="main">
+<section class="hero" style="padding: 52px 24px 40px"><div class="rise" style="max-width: 1296px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 20px"><span style="font-size: 14px; line-height: 20px; padding: 8px 16px; border-radius: 999px; background: #F2F1ED">Loss &amp; Churn Intelligence</span><h1 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 300; font-size: 60px; line-height: 1.03; letter-spacing: -0.035em; max-width: 900px">Go on, ask it something awkward</h1><p style="margin: 0; font-size: 17px; line-height: 27px; color: #5C5B57; max-width: 580px">Pick a question your team argues about. This is a sample company; imagine yours.</p></div></section>
+<section style="padding: 0 24px 20px"><div class="g-m2" style="position: relative; max-width: 1296px; margin: 0 auto; border-radius: 32px; overflow: hidden"><canvas data-flow="m2" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block"></canvas><div style="position: relative; padding: 44px 40px; display: flex; flex-wrap: wrap; gap: 28px; align-items: center"><div style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 10px"><button type="button" class="q" data-pick="0" aria-pressed="true" style="border: 0; border-radius: 20px; background: rgba(255,255,255,0.9); padding: 0 20px; min-height: 64px; text-align: left; display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 16px"><span>Why did we lose Bridgeport Logistics?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></button><button type="button" class="q" data-pick="1" aria-pressed="false" style="border: 0; border-radius: 20px; background: rgba(255,255,255,0.9); padding: 0 20px; min-height: 64px; text-align: left; display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 16px"><span>Why did Falcon Freight leave?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></button><button type="button" class="q" data-pick="2" aria-pressed="false" style="border: 0; border-radius: 20px; background: rgba(255,255,255,0.9); padding: 0 20px; min-height: 64px; text-align: left; display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 16px"><span>Which missing feature is costing us?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></button><button type="button" class="q" data-pick="3" aria-pressed="false" style="border: 0; border-radius: 20px; background: rgba(255,255,255,0.9); padding: 0 20px; min-height: 64px; text-align: left; display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 16px"><span>Who's paying but not using us?</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></button></div><div class="lift" style="flex: 1 1 480px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border-radius: 28px; padding: 26px"><div style="display: flex; align-items: center; gap: 10px; margin-bottom: 16px"><span class="orb" aria-hidden="true" style="flex: none; width: 28px; height: 28px; border-radius: 999px"></span><span style="font-weight: 600">Intellible</span><span style="color: #5C5B57">in Slack</span></div><div data-on="0"><div class="pop" style="display: flex; flex-direction: column; gap: 18px; min-height: 330px"><p style="margin: 0; padding: 10px 16px; background: #ECEAE4; border-radius: 16px; align-self: flex-end">Why did we lose Bridgeport Logistics?</p><h3 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: 30px; line-height: 1.12; letter-spacing: -0.025em">They chose a cheaper rival.</h3><div style="margin-top: auto; border-top: 1px solid #E4E1D8; padding-top: 16px; display: flex; flex-direction: column; gap: 14px"><div><span style="font-size: 13px; color: #5C5B57">The proof</span><br>Lost deal · $26,000 a year</div><div><span style="font-size: 13px; color: #5C5B57">One change to try</span><br>Call again. The rival has raised its prices since then.</div></div></div></div><div data-on="1" hidden><div class="pop" style="display: flex; flex-direction: column; gap: 18px; min-height: 330px"><p style="margin: 0; padding: 10px 16px; background: #ECEAE4; border-radius: 16px; align-self: flex-end">Why did Falcon Freight leave?</p><h3 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: 30px; line-height: 1.12; letter-spacing: -0.025em">The price went up at renewal.</h3><div style="margin-top: auto; border-top: 1px solid #E4E1D8; padding-top: 16px; display: flex; flex-direction: column; gap: 14px"><div><span style="font-size: 13px; color: #5C5B57">The proof</span><br>Past customer · $48,000 a year</div><div><span style="font-size: 13px; color: #5C5B57">One change to try</span><br>Show them the new plan that fits their size.</div></div></div></div><div data-on="2" hidden><div class="pop" style="display: flex; flex-direction: column; gap: 18px; min-height: 330px"><p style="margin: 0; padding: 10px 16px; background: #ECEAE4; border-radius: 16px; align-self: flex-end">Which missing feature is costing us?</p><h3 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: 30px; line-height: 1.12; letter-spacing: -0.025em">Reporting across all branches.</h3><div style="margin-top: auto; border-top: 1px solid #E4E1D8; padding-top: 16px; display: flex; flex-direction: column; gap: 14px"><div><span style="font-size: 13px; color: #5C5B57">The proof</span><br>Northfield Clinics · $62,000 a year</div><div><span style="font-size: 13px; color: #5C5B57">One change to try</span><br>You've built it since; go and tell them.</div></div></div></div><div data-on="3" hidden><div class="pop" style="display: flex; flex-direction: column; gap: 18px; min-height: 330px"><p style="margin: 0; padding: 10px 16px; background: #ECEAE4; border-radius: 16px; align-self: flex-end">Who's paying but not using us?</p><h3 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: 30px; line-height: 1.12; letter-spacing: -0.025em">The customers whose logins stopped while the invoices kept clearing.</h3><div style="margin-top: auto; border-top: 1px solid #E4E1D8; padding-top: 16px; display: flex; flex-direction: column; gap: 14px"><div><span style="font-size: 13px; color: #5C5B57">The proof</span><br>Monthly usage totals, account by account</div><div><span style="font-size: 13px; color: #5C5B57">One change to try</span><br>Call them before the renewal does it for you.</div></div></div></div></div></div></div></section>
+<section style="padding: 32px 24px 40px"><div style="max-width: 1296px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 14px"><div class="card" style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; border-radius: 28px; padding: 24px 24px 30px; display: flex; flex-direction: column; gap: 14px; background: #F2F1ED"><span style="flex: none; width: 44px; height: 44px; border-radius: 999px; background: #E4E1D8; display: inline-flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-4 4v-4H4z"></path></svg></span><h3 style="margin: 8px 0 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: 22px; line-height: 1.12; letter-spacing: -0.02em">No new dashboard</h3><p style="margin: 0; color: #5C5B57; font-size: 15px">Mention @intellible in a channel or send it a direct message.</p></div><div class="card" style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; border-radius: 28px; padding: 24px 24px 30px; display: flex; flex-direction: column; gap: 14px; background: #F2F1ED"><span style="flex: none; width: 44px; height: 44px; border-radius: 999px; background: #E4E1D8; display: inline-flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"></path></svg></span><h3 style="margin: 8px 0 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: 22px; line-height: 1.12; letter-spacing: -0.02em">Every answer shows its working</h3><p style="margin: 0; color: #5C5B57; font-size: 15px">You see the deals behind it; and it says so when the evidence is thin.</p></div><div class="card" style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; border-radius: 28px; padding: 24px 24px 30px; display: flex; flex-direction: column; gap: 14px; background: #F2F1ED"><span style="flex: none; width: 44px; height: 44px; border-radius: 999px; background: #E4E1D8; display: inline-flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-7"></path></svg></span><h3 style="margin: 8px 0 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: 22px; line-height: 1.12; letter-spacing: -0.02em">It tells you what to change</h3><p style="margin: 0; color: #5C5B57; font-size: 15px">One thing your team can try, not a 40-page report.</p></div></div></section>
+<section style="padding: 20px 24px 40px"><div style="max-width: 1296px; margin: 0 auto"><div class="g-video tile" style="position: relative; border-radius: 32px; overflow: hidden; min-height: 440px; display: flex; align-items: center; justify-content: center"><canvas data-flow="video" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block"></canvas><div class="glass" style="position: relative; margin: 24px 20px; border-radius: 999px; padding: 12px 28px 12px 12px; display: flex; align-items: center; gap: 16px"><span style="flex: none; width: 60px; height: 60px; border-radius: 999px; background: #FFFFFF; display: inline-flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5l11 7-11 7z" fill="#000"></path></svg></span><span><span style="font-weight: 500">Watch it answer in Slack</span><br><span style="font-size: 14px; color: #45443F">Demo video coming soon</span></span></div></div></div></section>
+<section id="book" style="padding: 20px 24px 0"><div style="max-width: 1296px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 14px"><a class="peek card" href="/winnable-list" style="flex: 1 1 440px; min-width: 0; box-sizing: border-box; min-height: 210px; text-decoration: none; background: #F2F1ED; border-radius: 32px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 28px"><span style="display: flex; justify-content: space-between; align-items: center; font-size: 14px; color: #5C5B57">Keep going<span class="arrow" aria-hidden="true" style="flex: none; width: 40px; height: 40px; border-radius: 999px; background: #FFFFFF; display: inline-flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span><span style="display: flex; flex-direction: column; gap: 8px"><span style="font-family: Fraunces, Georgia, serif; font-size: 30px; line-height: 1.1; letter-spacing: -0.025em">Now see who to call</span><span style="color: #5C5B57; font-size: 15px">The Winnable List ranks the ones worth going back to.</span></span></a>
+<div style="flex: 1 1 440px; min-width: 0; box-sizing: border-box; min-height: 210px; background: #000000; color: #FFFFFF; border-radius: 32px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 28px"><h2 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 300; font-size: 30px; line-height: 1.12; letter-spacing: -0.025em; max-width: 420px">See it answer questions on a sample company</h2><div style="display: flex; flex-wrap: wrap; gap: 10px"><a class="btn" href="https://calendly.com/vikrant-intellible/30min" style="text-decoration: none; display: inline-flex; align-items: center; gap: 10px; min-height: 44px; box-sizing: border-box; padding: 0 22px; border-radius: 999px; font-size: 15px; background: #FFFFFF; color: #000000; border: 1px solid #DBD7CD">Book a call</a></div></div></div></section>
 </main>
-<script src="/assets/site.js"></script>
-<script defer src="/assets/intel.js"></script>
+<footer class="foot" style="padding: 48px 24px 28px"><div style="max-width: 1296px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px"><div style="display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between"><div style="max-width: 340px; display: flex; flex-direction: column; gap: 14px"><span class="wordmark" style="font-size: 17px; line-height: 26px; font-weight: 600; letter-spacing: 0.32em; color: #010001">INTELLIBLE</span><p style="margin: 0; color: #5C5B57; font-size: 15px">Intellible shows B2B companies why they lose deals and customers, and which ones are worth winning back.</p></div><div style="display: flex; flex-wrap: wrap; gap: 40px 56px; font-size: 15px"><div style="display: flex; flex-direction: column; gap: 12px"><p style="margin: 0; color: #5C5B57">Product</p><a href="/loss-intelligence" style="text-decoration: none">Loss &amp; Churn Intelligence</a><a href="/winnable-list" style="text-decoration: none">Winnable List</a><a href="/integrations" style="text-decoration: none">Integrations</a><a href="/pricing" style="text-decoration: none">Pricing</a></div><div style="display: flex; flex-direction: column; gap: 12px"><p style="margin: 0; color: #5C5B57">Learn</p><a href="/win-back-intelligence" style="text-decoration: none">Guides</a><a href="/glossary" style="text-decoration: none">Glossary</a><a href="/llms.txt" style="text-decoration: none">AI view</a></div><div style="display: flex; flex-direction: column; gap: 12px"><p style="margin: 0; color: #5C5B57">Company</p><a href="/about" style="text-decoration: none">About</a><a href="https://www.linkedin.com/company/intellible/" style="text-decoration: none">LinkedIn</a><a href="/security" style="text-decoration: none">Security</a></div><div style="display: flex; flex-direction: column; gap: 12px"><p style="margin: 0; color: #5C5B57">Legal</p><a href="/privacy" style="text-decoration: none">Privacy</a><button type="button" data-cookie-settings style="border: 0; background: none; padding: 0; text-align: left">Cookie settings</button></div></div></div><div style="border-top: 1px solid #E4E1D8; padding-top: 24px; font-size: 14px; color: #5C5B57">vikrant@intellible.io · © 2026 Intellible, Dubai</div></div></footer>
+</div>
 </body>
 </html>

@@ -47,6 +47,9 @@ Your team makes the call today. Win-back calling is coming soon: Intellible will
 ## Key pages
 - [Home](https://www.intellible.io/): why you lose deals and customers, answers in Slack and the Winnable List
 - [Loss intelligence](https://www.intellible.io/loss-intelligence): what you can ask @intellible in Slack and what every answer includes
+- [Winnable List](https://www.intellible.io/winnable-list): sample accounts with why each one left, what changed since and how to open the conversation
+- [Integrations](https://www.intellible.io/integrations): how each tool connects and the four setup steps
+- [Security](https://www.intellible.io/security): what Intellible can and can't access
 - [How it works](https://www.intellible.io/how-it-works): from your CRM data to answers in Slack and a ranked list of accounts worth winning back
 - [Pricing](https://www.intellible.io/pricing): the $599 early bird offer, a 1-month paid pilot with everything included for 30 days
 - [Questions about Intellible](https://www.intellible.io/faq): what Intellible does, what it costs, which tools it works with and how it uses your data

@@ -10,8 +10,8 @@
 <title>Intellible: know why you lose deals and customers</title>
 <meta name="description" content="See why you lose deals and customers, get answers straight in Slack, and find out which ones are worth winning back.">
 <link rel="canonical" href="https://www.intellible.io/">
-<link rel="preload" href="/Archivo-Variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/InterTight-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/v3/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/v3/inter.woff2" as="font" type="font/woff2" crossorigin>
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.intellible.io/">
 <meta property="og:site_name" content="Intellible">
@@ -133,188 +133,71 @@
 }
 </script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23010001'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23ff9d00'/%3E%3C/svg%3E">
-<meta name="theme-color" content="#fbfaf6">
-<!-- Inlined copy of /assets/site.css (removes a render-blocking request on the home page). If you edit assets/site.css, copy it here too. -->
+<meta name="theme-color" content="#ffffff">
 <style>
-/* VOICE: analyst calm, short lines, no hype.
-   IDEA: a research brief laid on warm glass; Handhold's screen rhythm.
-   PICTURE: real product fragments (lists, decisions, rehearsals) on grainy sun/ember fields.
-   COLOUR and TYPE: warm off-white, near-black ink, sun #ff9d00 and ember #e34608 as light. Archivo headlines, Inter Tight body.
-   LAYOUT: one idea per screen, free-scrolling everywhere (no scroll-snap); product fragments stack on phones. */
-@font-face{font-family:Archivo;src:url(/Archivo-Variable.woff2) format("woff2");font-weight:100 900;font-display:swap}
-@font-face{font-family:"Inter Tight";src:url(/InterTight-Variable.woff2) format("woff2");font-weight:100 900;font-display:swap}
-:root{--bg:#fbfaf6;--bg2:#f1eee6;--ink:#010001;--ink2:#161210;--olive:#312c21;--muted:#5e594a;--faint:#6b6858;--line:#e6e1d0;--sun:#ff9d00;--ember:#e34608;--cream:#eeeadc;--head:64px;--pad:clamp(20px,4.4vw,56px)}
-*{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:var(--head);-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink2);font:16px/1.55 "Inter Tight","Helvetica Neue",Arial,sans-serif;overflow-x:clip}
-a{color:inherit;text-decoration:none}
-img,video,svg{display:block;max-width:100%}
-button{font:inherit;color:inherit}
-:focus-visible{outline:2px solid var(--sun);outline-offset:3px;border-radius:8px}
-/* skip link: first focusable element, hidden until focused */
-.skip{position:fixed;left:12px;top:-80px;z-index:60;padding:10px 18px;border-radius:999px;background:var(--ink);color:var(--cream);font-size:14px;font-weight:500;transition:top .15s ease}
-.skip:focus,.skip:focus-visible{top:12px;outline:2px solid var(--sun);outline-offset:2px}
-main:focus{outline:none}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-
-/* No scroll-snap: sections size to their content and the page scrolls freely. */
-.screen{position:relative;padding:calc(var(--head) + 24px) var(--pad) 40px;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
-.wrap{width:100%;max-width:1168px;margin:0 auto}
-
-/* glass */
-.g{background:linear-gradient(135deg,rgba(255,255,255,.52),rgba(255,255,255,.17));-webkit-backdrop-filter:blur(22px) saturate(160%);backdrop-filter:blur(22px) saturate(160%);border:1px solid rgba(255,255,255,.72);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 16px 44px rgba(140,70,0,.13)}
-.gl{background:linear-gradient(135deg,rgba(255,255,255,.78),rgba(250,246,236,.48));-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border:1px solid rgba(205,201,181,.55);box-shadow:inset 0 1px 0 #fff,0 10px 30px rgba(49,44,33,.06)}
-.warm1{background:radial-gradient(110% 90% at 15% 20%,#ffd28a 0,rgba(255,210,138,0) 55%),radial-gradient(90% 80% at 85% 35%,#ff9d00 0,rgba(255,157,0,0) 60%),radial-gradient(80% 70% at 70% 95%,#e34608 0,rgba(227,70,8,0) 60%),#f6d9a8}
-.warm2{background:radial-gradient(100% 90% at 80% 15%,#ffe2b0 0,rgba(255,226,176,0) 55%),radial-gradient(90% 80% at 15% 60%,#e34608 0,rgba(227,70,8,0) 58%),radial-gradient(80% 70% at 80% 95%,#ff9d00 0,rgba(255,157,0,0) 60%),#f1c48f}
-.warm3{background:radial-gradient(100% 80% at 50% 10%,#fff1d6 0,rgba(255,241,214,0) 60%),radial-gradient(90% 80% at 10% 90%,#ffb43d 0,rgba(255,180,61,0) 60%),radial-gradient(90% 80% at 95% 70%,#c54616 0,rgba(197,70,22,0) 55%),#f3cf9c}
-.stage{position:relative;border-radius:24px;overflow:hidden;isolation:isolate}
-.stage::after{content:"";position:absolute;inset:0;z-index:-1;opacity:.35;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .2 0 0 0 0 .1 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
-
-/* type */
-h1,h2,h3,.disp{font-family:Archivo,"Arial Narrow",sans-serif;font-weight:500;letter-spacing:-.025em;color:var(--ink);margin:0;text-wrap:balance}
-h1{font-size:clamp(40px,5.6vw,68px);line-height:1.04}
-h2{font-size:clamp(30px,3.4vw,40px);line-height:1.1}
-h3{font-size:clamp(26px,2.6vw,32px);line-height:1.12}
-.lead{margin:12px 0 0;font-size:15px;line-height:1.5;color:var(--muted);max-width:540px}
-.rule{border-top:1px solid var(--line)}
-.pill{display:inline-flex;align-items:center;font-size:13px;font-weight:500;color:var(--olive);padding:7px 14px;border-radius:999px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 20px;border-radius:999px;font-size:14px;font-weight:500;white-space:nowrap;cursor:pointer;border:0;transition:transform .2s ease}
-.btn:hover{transform:translateY(-1px)}
-.btn-dark{background:var(--ink);color:var(--cream)}
-.lbl{font-size:12px;letter-spacing:.06em;color:var(--muted)}
-/* small text on the warm product mock-ups: the glass is translucent over sun/ember, so muted text is darkened there to stay above 4.5:1 */
-.stage,.warm1,.warm2,.warm3{--muted:#3a3428}
-
-/* header */
-.site-head{position:fixed;inset:0 0 auto;height:var(--head);z-index:20;display:flex;align-items:center;justify-content:space-between;padding:0 var(--pad);background:rgba(251,250,246,.72);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid rgba(230,225,208,.6)}
-.mark{font-family:Archivo,sans-serif;font-weight:600;font-size:17px;letter-spacing:.32em;color:var(--ink)}
-.nav{display:flex;align-items:center;gap:32px;font-size:14px}
-.nav a[aria-current=page]{font-weight:600}
-.nav .btn{height:40px;padding:0 18px}
-@media (max-width:720px){.nav a:not(.btn){display:none}.mark{font-size:15px;letter-spacing:.26em}}
-/* mobile menu (button and panel are added by site.js) */
-.nav-toggle{display:none}
-.nav-panel[hidden]{display:none}
-@media (max-width:720px){
-  .nav{gap:8px}
-  .nav-toggle{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:999px;border:1px solid rgba(205,201,181,.8);background:rgba(255,255,255,.6);color:var(--ink);font-size:14px;font-weight:500;cursor:pointer}
-  .nav-toggle:hover{background:rgba(255,255,255,.9)}
-  .nav-toggle i{position:relative;width:16px;height:10px;flex:none}
-  .nav-toggle i::before,.nav-toggle i::after{content:"";position:absolute;left:0;right:0;height:1.6px;border-radius:2px;background:currentColor;transition:transform .2s ease,top .2s ease}
-  .nav-toggle i::before{top:1px}.nav-toggle i::after{top:7.4px}
-  .nav-toggle[aria-expanded=true] i::before{top:4.2px;transform:rotate(45deg)}
-  .nav-toggle[aria-expanded=true] i::after{top:4.2px;transform:rotate(-45deg)}
-  .nav-panel{position:absolute;top:calc(100% + 8px);left:12px;right:12px;display:grid;padding:6px 18px;border-radius:20px;background:var(--bg);border:1px solid rgba(205,201,181,.7);box-shadow:0 18px 44px rgba(140,70,0,.16)}
-  .nav-panel a{display:flex;align-items:center;justify-content:space-between;min-height:52px;font-size:17px;font-weight:500;color:var(--ink);border-bottom:1px solid var(--line)}
-  .nav-panel a:last-child{border-bottom:0}
-  .nav-panel a::after{content:"";width:7px;height:7px;flex:none;border-radius:999px;background:var(--sun);opacity:0}
-  .nav-panel a[aria-current=page]{font-weight:600}
-  .nav-panel a[aria-current=page]::after{opacity:1}
-  .nav-panel a:focus-visible{outline-offset:-2px}
-}
-@media (max-width:380px){.nav-toggle{padding:0 12px}.nav-toggle span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}
-
-/* accordion */
-.acc{border-top:1px solid var(--line)}
-.acc:last-child{border-bottom:1px solid var(--line)}
-.acc>button{all:unset;box-sizing:border-box;display:flex;width:100%;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;font-size:15px;font-weight:500;color:var(--olive);cursor:pointer;position:relative}
-.acc>button:focus-visible{outline:2px solid var(--sun)}
-.acc.open>button{color:var(--ink)}
-.acc.open>button::before{content:"";position:absolute;left:0;top:-1px;height:1px;background:var(--ink);animation:prog 4.5s linear forwards}
-@keyframes prog{from{width:0}to{width:100%}}
-.acc .body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s ease}
-.acc.open .body{grid-template-rows:1fr}
-.acc .body>div{overflow:hidden}
-.acc .body p{margin:0 0 20px;font-size:14px;line-height:1.5;color:var(--muted);max-width:420px}
-
-/* waves (closing screens) */
-.waves{position:absolute;inset:0;z-index:0;pointer-events:none}
-.waves svg{width:100%;height:100%}
-
-/* footer */
-.foot{border-top:1px solid #e0dbc9;padding-top:32px;display:flex;flex-wrap:wrap;gap:24px 48px;justify-content:space-between;font-size:14px}
-.foot nav{display:flex;flex-wrap:wrap;gap:12px 28px}
-.foot .meta{color:var(--muted)}
-/* closing screens: the footer sits on a solid strip so the orange waves never run behind its text */
-/* the strip starts at the footer top and runs down and sideways; a soft fade above it replaces the hard edge against the waves */
-.close .foot{position:relative;background:var(--bg2);box-shadow:0 100vmax 0 100vmax var(--bg2);clip-path:inset(-72px -100vmax -100vmax)}
-.close .foot::before{content:"";position:absolute;left:-100vmax;right:-100vmax;bottom:100%;height:72px;background:linear-gradient(180deg,rgba(241,238,230,0),var(--bg2));pointer-events:none}
-
-/* video dialog */
-.vd{border:0;padding:0;background:transparent;width:min(1100px,94vw);max-height:92svh}
-.vd::backdrop{background:rgba(1,0,1,.72);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
-.vd video{width:100%;border-radius:18px;background:#000}
-.vd .x{position:absolute;top:-52px;right:0;width:44px;height:44px;border-radius:999px;border:1px solid rgba(255,255,255,.4);background:rgba(1,0,1,.5);color:#eeeadc;font-size:22px;cursor:pointer}
-
-/* phones: product fragments stack instead of floating */
-@media (max-width:900px){
-  .vis,.setup,.svis{height:auto!important;min-height:0!important;display:flex;flex-direction:column;gap:12px;padding:20px 14px}
-  .vis>*,.setup>*,.svis>*{position:relative!important;inset:auto!important;top:auto!important;left:auto!important;right:auto!important;bottom:auto!important;width:auto!important;transform:none!important}
-  .vis>div[style*="grid-template-columns:repeat(4"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}
-  .svis div[style*="grid-template-columns:repeat(5"]{grid-template-columns:repeat(3,minmax(0,1fr))!important}
-}
-
-/* ---------- article pages (about, faq, glossary, guides) ---------- */
-html.article{scroll-snap-type:none!important}
-.a-hero{position:relative;padding:calc(var(--head) + clamp(40px,7vw,88px)) var(--pad) clamp(36px,5vw,56px);overflow:hidden}
-.a-hero::before{content:"";position:absolute;right:-12%;top:-30%;width:62%;height:150%;background:radial-gradient(closest-side,rgba(255,157,0,.22),rgba(227,70,8,.08),rgba(251,250,246,0));filter:blur(10px);pointer-events:none}
-.a-hero .wrap{position:relative}
-.crumbs{display:flex;flex-wrap:wrap;gap:6px;font-size:13px;color:var(--faint);margin-bottom:22px}
-.crumbs a:hover{color:var(--ink)}
-.a-hero h1{font-size:clamp(34px,4.6vw,56px);max-width:900px}
-.a-lede{margin:20px 0 0;max-width:680px;font-size:clamp(16px,1.4vw,18px);line-height:1.55;color:var(--olive)}
-.a-lede+.a-lede{margin-top:12px;font-size:16px;color:var(--muted)}
-.byline{margin-top:20px;font-size:13px;color:var(--faint)}
-.byline a{text-decoration:underline;text-underline-offset:3px}
-.a-body{display:grid;grid-template-columns:220px minmax(0,1fr);gap:clamp(32px,5vw,72px);padding:0 var(--pad) clamp(56px,7vw,96px);max-width:calc(1168px + 2 * var(--pad));margin:0 auto}
-.a-body.solo{grid-template-columns:minmax(0,1fr)}
-.toc{position:sticky;top:calc(var(--head) + 28px);align-self:start;border-top:1px solid var(--line)}
-.toc a{display:block;padding:10px 0;border-bottom:1px solid var(--line);font-size:13px;line-height:1.35;color:var(--muted)}
-.toc a:hover{color:var(--ink)}
-.prose{max-width:720px;min-width:0}
-.prose h2{font-size:clamp(24px,2.4vw,30px);margin:52px 0 14px;scroll-margin-top:calc(var(--head) + 20px)}
-.prose h2:first-child{margin-top:0}
-.prose h3{font-size:20px;margin:28px 0 8px}
-.prose p,.prose li{font-size:16px;line-height:1.65;color:#2a2620}
-.prose p{margin:0 0 14px}
-.prose ul{margin:0 0 18px;padding-left:20px;display:grid;gap:8px}
-.prose a{text-decoration:underline;text-decoration-color:rgba(227,70,8,.45);text-underline-offset:3px}
-.prose a:hover{text-decoration-color:var(--ember)}
-.tbl{margin:8px 0 22px;border-radius:20px;overflow-x:auto}
-.tbl table{width:100%;border-collapse:collapse;font-size:14px;min-width:560px}
-.tbl th,.tbl td{text-align:left;vertical-align:top;padding:12px 16px;border-top:1px solid rgba(205,201,181,.5)}
-.tbl tr:first-child th{border-top:0;font-size:12px;color:var(--muted);font-weight:500}
-.tbl td,.tbl th{line-height:1.45}
-.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:8px 0 22px}
-.fact{border-radius:18px;padding:16px 18px}
-.fact dt{font-size:12px;color:var(--muted)}
-.fact dd{margin:4px 0 0;font-size:15px;line-height:1.45;color:var(--ink)}
-.terms{display:grid;gap:10px;margin:0}
-.term{border-radius:20px;padding:20px 22px}
-.term dt{font-family:Archivo,sans-serif;font-size:20px;font-weight:500;color:var(--ink);scroll-margin-top:calc(var(--head) + 20px)}
-.term dd{margin:8px 0 0;font-size:15px;line-height:1.6;color:#2a2620}
-.term dd a{display:inline-block;margin-top:6px}
-.faqbox{border-radius:22px;padding:4px 22px;margin:8px 0 22px}
-.faqbox .acc:first-child{border-top:0}.faqbox .acc:last-child{border-bottom:0}
-.faqbox .acc>button{font-size:16px;color:var(--ink);padding:18px 0}
-.faqbox .acc>button::after{content:"+";flex:none;width:30px;height:30px;border-radius:999px;display:grid;place-items:center;font-size:17px;border:1px solid rgba(205,201,181,.7);transition:transform .25s}
-.faqbox .acc.open>button::after{transform:rotate(45deg)}
-.faqbox .acc.open>button::before{display:none}
-.faqbox .acc .body p,.faqbox .acc .body li{max-width:none;font-size:15px;line-height:1.6;color:#2a2620}
-.faqbox .acc .body ul{margin:0 0 16px;padding-left:20px}
-.checks{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin:0 0 28px}
-.check{border-radius:22px;padding:22px;min-height:190px;display:flex;flex-direction:column;gap:10px}
-.check .n{font-family:Archivo,sans-serif;font-size:28px;color:#c54616}
-.check .q{font-family:Archivo,sans-serif;font-size:20px;line-height:1.2;color:var(--ink)}
-.check p{margin:0;font-size:14px;line-height:1.55;color:var(--muted)}
-.related{margin-top:48px}
-.related h2{font-size:16px!important;color:var(--muted);letter-spacing:0;margin:0 0 12px!important}
-.rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
-.rel a{border-radius:18px;padding:16px 18px;font-size:15px;line-height:1.35;text-decoration:none;color:var(--ink);transition:transform .2s}
-.rel a:hover{transform:translateY(-2px)}
-.close{min-height:640px}
-@media (max-width:900px){.a-body{grid-template-columns:1fr}.toc{display:none}.facts{grid-template-columns:1fr}}
+@font-face{font-family:Fraunces;src:url(/assets/v3/fraunces.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Inter;src:url(/assets/v3/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+body{margin:0}
+@font-face{font-family:"Archivo Intellible";src:url(/Archivo-Variable.woff2) format("woff2");font-weight:100 900}
+.wordmark{font-family:"Archivo Intellible",Archivo,sans-serif}
+a{color:#000000}a:hover{color:#5C5B57}
+h1,h2,h3,summary{font-optical-sizing:none;font-variation-settings:"opsz" 30}
+.wl,.cl{width:100%;border-collapse:separate;border-spacing:0}
+.cl tbody tr:last-child td,.cl tbody tr:last-child th{border-bottom:0 !important}
+summary{list-style:none}summary::-webkit-details-marker{display:none}
+.plus svg{transition:transform .25s}details[open] .plus svg{transform:rotate(45deg)}
+.glass{background:rgba(255,255,255,.74);-webkit-backdrop-filter:blur(16px) saturate(1.2);backdrop-filter:blur(16px) saturate(1.2);box-shadow:inset 0 0 0 1px rgba(255,255,255,.75),0 10px 30px rgba(110,50,20,.10)}
+.lift{box-shadow:0 1px 2px rgba(80,40,10,.06),0 14px 36px rgba(110,50,20,.16)}
+.gl{box-shadow:0 6px 18px rgba(110,50,20,.16)}
+.card,.btn{transition:transform .25s ease,box-shadow .25s ease}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(110,60,20,.12)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(110,60,20,.22)}
+.fade{background:linear-gradient(#FFFFFF 0,#E3E0D8 58%,#FFFFFF 100%)}
+.orb{background:url(/assets/v3/t3.webp) center/cover;box-shadow:inset -.3em -.4em 1em rgba(140,50,20,.35),inset .2em .3em .7em rgba(255,255,255,.75),0 8px 22px rgba(110,50,20,.18)}
+.dead{background:radial-gradient(circle at 35% 30%,#F6F5F1,#CFCBC0 75%);box-shadow:0 8px 18px rgba(80,70,50,.10)}
+.planet{box-shadow:0 30px 80px rgba(190,90,40,.28)}
+.shade{box-shadow:inset -26px -34px 70px rgba(150,55,20,.38),inset 18px 22px 50px rgba(255,255,255,.8)}
+.tl{color:#5C5B57;transition:color .2s}.tl[data-on="1"]{color:#000000;border-bottom-color:#000000 !important}.tl[data-on="1"]::before{content:"";width:7px;height:7px;border-radius:9px;background:#E2714C;margin-right:10px}
+@keyframes flt{0%,100%{transform:none}50%{transform:translateY(-8px)}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+@keyframes blink{50%{opacity:0}}
+.float{animation:flt 7s ease-in-out infinite}.float2{animation:flt 9s ease-in-out -3s infinite}.rise{animation:rise .5s ease-out}.caret{animation:blink 1s step-end infinite}
+@media (prefers-reduced-motion:reduce){.float,.float2,.rise,.caret{animation:none}.card,.btn,.plus svg{transition:none}}
+.g-hero{background:url(/assets/v3/hero.webp) center/cover #EFE9D6}
+.g-t1{background:url(/assets/v3/t1.webp) center/cover #EFE9D6}
+.g-t2{background:url(/assets/v3/t2.webp) center/cover #EFE9D6}
+.g-t3{background:url(/assets/v3/t3.webp) center/cover #EFE9D6}
+.g-video{background:url(/assets/v3/video.webp) center/cover #EFE9D6}
+button{font:inherit;letter-spacing:inherit;color:inherit;cursor:pointer}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #C94A2C;outline-offset:3px}
+.cl tbody tr:has(button[aria-pressed="true"]) td,.cl tbody tr:has(button[aria-pressed="true"]) th{background:#FFF7E6}
+.cl button:hover{text-decoration:underline}
+.q{transition:background .2s,transform .2s}.q:hover{transform:translateX(4px)}
+.q[aria-pressed="true"]{background:#000000 !important;color:#FFFFFF !important}
+.q[aria-pressed="true"] span{color:#FFFFFF !important}
+.tab .go{opacity:0;transform:translateX(-8px);transition:.25s}.tab:hover .go,.tab[aria-pressed="true"] .go{opacity:1;transform:none}
+.tab{color:#6B6963 !important;transition:color .2s}.tab:hover,.tab[aria-pressed="true"]{color:#000000 !important}
+.tool{transition:.2s}.tool:hover{transform:translateY(-3px)}.tool[aria-pressed="true"]{background:#FFFFFF !important;box-shadow:inset 0 0 0 2px #000000}
+.pop{animation:rise .35s ease-out}
+.peek .arrow{transition:.25s}.peek:hover .arrow{background:#000000 !important;color:#FFFFFF}
+.peek:hover{color:#000000}.peek .tile{transition:transform .35s}.peek:hover .tile{transform:scale(.985)}
+.menu>summary{font-variation-settings:normal}.menu[open]>summary svg{transform:rotate(180deg)}
+@media (prefers-reduced-motion:reduce){.pop{animation:none}.q,.tool,.tab .go,.peek .tile{transition:none}}
+.fade2{background:linear-gradient(#FFFFFF 0,#E3E0D8 50%,#FFFFFF 100%)}
+*{-webkit-tap-highlight-color:transparent}
+[hidden]{display:none !important}
+html{scroll-behavior:smooth}
+.skip{position:absolute;left:-999px;top:8px;z-index:50;background:#000000;color:#FFFFFF;padding:12px 18px;border-radius:999px}.skip:focus{left:16px}
+.m-only{display:none !important}
+.ck{font-family:Inter,sans-serif !important}
+@media (max-width:760px){h1{font-size:42px !important}h2{font-size:33px !important}.m-only{display:flex !important}span.m-only{display:inline !important}.d-only{display:none !important}
+header nav{flex-wrap:nowrap !important}.head-links{gap:14px !important;flex-wrap:nowrap !important;flex:none}.head-links>.btn{padding:0 15px !important;font-size:14px !important}header .wordmark{font-size:14px !important;letter-spacing:.24em !important}
+.menu{position:static !important}.menu .lift{left:16px !important;right:16px;top:68px !important;width:auto !important}
+.cl{min-width:0 !important}.cl th:nth-child(1),.cl td:nth-child(3),.cl th:nth-child(3){display:none}.cl th,.cl td{width:auto !important}
+#book>div>[aria-hidden=true]:first-child{display:none}.planet{width:230px !important;height:230px !important}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
+<script defer src="/assets/v3/site.js"></script>
 <!-- Apollo website visitor tracking: starts only after the window load event -->
 <script>(function(){function initApollo(){var n=Math.random().toString(36).substring(7),o=document.createElement("script");o.src="https://assets.apollo.io/micro/website-tracker/tracker.iife.js?nocache="+n,o.async=!0,o.defer=!0,o.onload=function(){window.trackingFunctions.onLoad({appId:"6acde4494623fb001013aed3"})},document.head.appendChild(o)}function startApollo(){try{if(localStorage.getItem("intellible-consent")==="denied")return}catch(e){}if(window.requestIdleCallback){requestIdleCallback(initApollo,{timeout:3000})}else{setTimeout(initApollo,1)}}if(document.readyState==="complete"){startApollo()}else{window.addEventListener("load",startApollo,{once:true})}})();</script>
 <!-- Microsoft Clarity: starts only after the window load event -->
@@ -322,550 +205,56 @@ html.article{scroll-snap-type:none!important}
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-
-<header class="site-head">
-  <a class="mark" href="/" aria-label="Intellible home">INTELLIBLE</a>
-  <nav class="nav" aria-label="Main">
-    <a href="/how-it-works">How it works</a>
-    <a href="/loss-intelligence">Loss intelligence</a>
-    <a href="/pricing">Pricing</a>
-    <a href="#faq">FAQ</a>
-    <a class="btn btn-dark" href="https://calendly.com/vikrant-intellible/30min">Book a call</a>
-  </nav>
-</header>
-
-<main id="main" tabindex="-1">
-<!-- 1 HERO -->
-<style>
-.hero{justify-content:flex-start;padding-top:calc(var(--head) + clamp(16px,3.2svh,40px));padding-bottom:clamp(24px,4svh,48px)}
-.hero-copy{position:relative;z-index:3;text-align:center;display:flex;flex-direction:column;align-items:center}
-.hero-copy h1{max-width:900px;font-size:clamp(34px,min(5.2vw,7svh),66px);line-height:1.04}
-.hero-sub{margin:clamp(10px,1.6svh,16px) 0 0;font-size:clamp(17px,1.45vw,21px);font-weight:600;letter-spacing:-.01em;line-height:1.38;color:var(--olive);max-width:880px;text-wrap:balance}
-.hero-sub .hl{color:var(--ink);padding:0 .14em;margin:0 -.04em;border-radius:3px;background:linear-gradient(transparent 56%,#ffd9a0 56%,#ffd9a0 94%,transparent 94%);-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.hero-ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:clamp(14px,2.3svh,22px)}
-.hero-price{margin:10px 0 0;font-size:13px;line-height:1.4;color:var(--muted);text-wrap:balance}
-.hero-stage{position:relative;margin-top:clamp(18px,3svh,34px)}
-.ribbon{position:absolute;left:50%;width:100vw;transform:translateX(-50%);top:-84px;height:260px;max-width:none;z-index:1;pointer-events:none}
-.hero-frame{position:relative;z-index:2;margin:0 auto;width:min(880px,100%);padding:8px;border-radius:26px}
-.hero-frame .in{position:relative;border-radius:19px;background:rgba(251,250,246,.95);padding:clamp(12px,2svh,20px) clamp(16px,2.4vw,28px) 4px;text-align:left}
-.cl-head{display:flex;align-items:center;justify-content:space-between;gap:10px 16px;padding-bottom:clamp(8px,1.4svh,14px)}
-.cl-head .disp{font-size:clamp(18px,1.6vw,21px);line-height:1.15}
-.cl-head small{display:block;margin-top:3px;font-size:12px;color:var(--muted)}
-.demo-btn{display:inline-flex;align-items:center;gap:8px;flex:none;height:36px;padding:0 14px 0 5px;border-radius:999px;border:1px solid rgba(205,201,181,.85);background:#fff;color:var(--ink);font-size:13px;font-weight:500;white-space:nowrap;cursor:pointer;transition:background .2s ease}
-.demo-btn:hover{background:var(--bg2)}
-.demo-btn i{width:26px;height:26px;border-radius:999px;background:var(--sun);display:grid;place-items:center}
-.demo-btn .s{display:none}
-.cl-row{display:grid;grid-template-columns:22px 26px minmax(0,1.15fr) minmax(0,1.4fr) 44px 92px;align-items:center;column-gap:12px;padding:clamp(8px,1.35svh,12px) 0;border-top:1px solid var(--line);font-size:14px;color:var(--olive)}
-.cl-row.cols{padding:0 0 6px;border-top:0}
-.cl-row.cols span{font-size:12px;letter-spacing:.06em;color:var(--muted)}
-.cl-row .rk{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
-.cl-nm b{display:block;font-weight:500;color:var(--ink);line-height:1.3}
-.cl-nm small{display:block;font-size:12px;line-height:1.3;color:var(--muted)}
-.cl-why{font-size:13px;line-height:1.35}
-.cl-row .score{justify-self:start;font-variant-numeric:tabular-nums;background:#fff1d6;border-color:#f2d9a8}
-.dec{justify-self:start;font-size:12px;font-weight:500;line-height:1;padding:6px 10px;border-radius:999px;white-space:nowrap;border:1px solid rgba(205,201,181,.9);color:var(--olive);background:#fff}
-.dec.now{background:var(--ink);border-color:var(--ink);color:var(--cream)}
-.dec.now::before{content:"";display:inline-block;width:6px;height:6px;margin-right:6px;border-radius:999px;background:var(--sun);vertical-align:1px}
-.hero-facts{position:relative;z-index:2;list-style:none;margin:clamp(16px,2.6svh,24px) auto 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px;max-width:1100px;font-size:13px;line-height:1.4;color:var(--muted)}
-.hero-facts li{display:flex;align-items:center;gap:9px}
-.hero-facts li::before{content:"";width:4px;height:4px;flex:none;border-radius:999px;background:var(--ember);opacity:.75}
-.askbar{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:15;display:flex;gap:8px;width:max-content;max-width:calc(100vw - 24px)}
-.askbar a:first-child{width:min(340px,58vw);height:44px;display:flex;align-items:center;gap:10px;padding:0 6px 0 16px;border-radius:999px;font-size:14px;color:var(--muted)}
-.askbar a:first-child span{flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;transition:opacity .25s}
-/* hidden until the cookie choice is made or the visitor scrolls past the hero (site.js); hidden = not focusable or clickable */
-.askbar{transition:opacity .3s ease,transform .3s ease,visibility 0s linear 0s}
-.askbar.is-hidden{opacity:0;visibility:hidden;pointer-events:none;transform:translate(-50%,12px);transition:opacity .3s ease,transform .3s ease,visibility 0s linear .3s}
-body:has(.askbar.is-hidden) .ck{bottom:16px}
-@media (max-width:640px){body:has(.askbar.is-hidden) .ck{bottom:12px}}
-.askbar b{width:32px;height:32px;flex:none;border-radius:999px;background:var(--ink);display:grid;place-items:center}
-@media (max-width:420px){
-  .cl-head{flex-wrap:wrap}
-  .cl-head>div:first-child{flex:1 1 auto;min-width:0}
-}
-@media (max-width:700px){
-  .hero-copy h1{font-size:clamp(30px,8.6vw,36px)}
-  .hero-sub{font-size:17px;line-height:1.36;max-width:420px}
-  .hero-price{font-size:12.5px;max-width:300px}
-  .hero-frame{padding:6px;border-radius:22px}
-  .hero-frame .in{border-radius:17px;padding:12px 14px 2px}
-  .demo-btn{height:34px;padding-right:12px}
-  .demo-btn .l{display:none}.demo-btn .s{display:inline}
-  .cl-row.cols{display:none}
-  .cl-row{grid-template-columns:16px 26px minmax(0,1fr) auto;grid-template-areas:"rk av nm sc" "rk av why dec";column-gap:10px;row-gap:3px;padding:10px 0;align-items:start}
-  .cl-row .rk{grid-area:rk;padding-top:4px}.cl-row .av{grid-area:av}.cl-nm{grid-area:nm}.cl-nm small{display:none}
-  .cl-why{grid-area:why;font-size:12px;line-height:1.35;color:var(--muted)}
-  .cl-row .score{grid-area:sc;justify-self:end}.cl-row .dec{grid-area:dec;justify-self:end;align-self:start}
-  .hero-facts{gap:4px 16px;font-size:12.5px;max-width:340px}
-}
-</style>
-<section class="screen hero" aria-labelledby="hero-title">
-  <div class="hero-copy">
-    <h1 id="hero-title">Know why you lose deals and customers.</h1>
-    <p class="hero-sub">And get a <span class="hl">ranked list</span> of the lost deals and churned accounts still worth winning back.</p>
-    <div class="hero-ctas">
-      <a class="btn btn-dark" href="https://calendly.com/vikrant-intellible/30min"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="#ff9d00" stroke-width="1.6"><circle cx="7" cy="7" r="5.5" stroke-dasharray="2 2.6"/><circle cx="7" cy="7" r="2"/></svg>Book a call</a>
-      <a class="btn gl" href="#what-you-get">See what you get</a>
-    </div>
-    <p class="hero-price">Win-back audit: US$599 early access pricing, one-off, excl. VAT.</p>
-  </div>
-  <div class="hero-stage">
-    <svg class="ribbon" aria-hidden="true" viewBox="0 0 1280 260" preserveAspectRatio="none">
-      <defs>
-        <linearGradient id="gSol" x1="0" x2="1"><stop offset="0" stop-color="#ffcf7a"/><stop offset=".45" stop-color="#ff9d00"/><stop offset=".75" stop-color="#ffd9a0"/><stop offset="1" stop-color="#ffb43d"/></linearGradient>
-        <linearGradient id="gEmber" x1="0" x2="1"><stop offset="0" stop-color="#e34608" stop-opacity=".9"/><stop offset=".5" stop-color="#ff7a3d" stop-opacity=".15"/><stop offset="1" stop-color="#e34608" stop-opacity=".85"/></linearGradient>
-        <linearGradient id="gCream" x1="0" x2="1"><stop offset="0" stop-color="#eeeadc"/><stop offset=".5" stop-color="#fff4dc"/><stop offset="1" stop-color="#e8dcc0"/></linearGradient>
-        <filter id="soft" x="-5%" y="-30%" width="110%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
-      </defs>
-      <g filter="url(#soft)">
-        <path d="M0 150 C160 70 300 60 470 120 S800 200 980 110 S1200 50 1280 80 L1280 120 C1200 100 1110 110 980 150 S640 230 470 160 S150 110 0 190 Z" fill="url(#gCream)"/>
-        <path d="M0 110 C180 170 330 190 520 130 S860 60 1040 140 S1220 190 1280 160 L1280 190 C1210 220 1120 190 1040 170 S800 100 520 165 S170 200 0 140 Z" fill="url(#gSol)" opacity=".9"/>
-        <path d="M0 175 C120 140 260 110 380 150 S620 220 760 150 S1020 70 1150 130 S1260 160 1280 150 L1280 165 C1240 175 1180 165 1150 150 S960 110 760 175 S520 200 380 175 S140 165 0 195 Z" fill="url(#gEmber)"/>
-      </g>
-    </svg>
-    <div class="hero-frame g">
-      <div class="in" role="group" aria-label="Sample ranked call list">
-        <div class="cl-head">
-          <div><div class="disp">Who to win back</div><small>Meridian Pay · Ranked call list</small></div>
-          <button type="button" class="demo-btn" data-play aria-label="Watch the demo, 2 minutes, full Intellible demo with sound"><i><svg aria-hidden="true" width="11" height="11" viewBox="0 0 16 16"><path d="M5 3.2v9.6L13 8z" fill="#010001"/></svg></i><span class="l">Watch the demo · 2 min</span><span class="s">Demo · 2 min</span></button>
-        </div>
-        <div class="cl-row cols" aria-hidden="true"><span>#</span><span></span><span>ACCOUNT</span><span>REASON</span><span>SCORE</span><span>DECISION</span></div>
-        <div class="cl-row"><span class="rk">01</span><span class="av">FF</span><span class="cl-nm"><b>Falcon Freight</b><small>Churned</small></span><span class="cl-why">Renewal pricing has changed</span><span class="score">92</span><span class="dec now">Call now</span></div>
-        <div class="cl-row"><span class="rk">02</span><span class="av">BL</span><span class="cl-nm"><b>Bridgeport Logistics</b><small>Lost deal · AED 96,000</small></span><span class="cl-why">A new head of sales joined</span><span class="score">91</span><span class="dec now">Call now</span></div>
-        <div class="cl-row"><span class="rk">03</span><span class="av">NC</span><span class="cl-nm"><b>Northfield Clinics</b><small>Churned</small></span><span class="cl-why">Still in contract with a rival</span><span class="score">88</span><span class="dec">Wait</span></div>
-        <div class="cl-row"><span class="rk">04</span><span class="av">HR</span><span class="cl-nm"><b>Harbour Retail</b><small>Churned</small></span><span class="cl-why">Champion left</span><span class="score">84</span><span class="dec now">Call now</span></div>
-      </div>
-    </div>
-  </div>
-  <ul class="hero-facts">
-    <li>Churned customers and closed-lost deals</li>
-    <li>Connect your CRM or upload a file</li>
-    <li>Ranked call list with the reasons behind every score</li>
-    <li>Delivered into your CRM or as a file</li>
-  </ul>
-</section>
-
-<!-- 2 WHAT YOU GET (v2) -->
-<style>
-.v2s{position:relative;padding:72px var(--pad)}
-.v2s h2{text-align:center;max-width:860px;margin:0 auto}
-.parts{margin:36px auto 0;max-width:1040px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:stretch}
-.part{display:flex;flex-direction:column;border-radius:22px;padding:clamp(24px,2.6vw,34px);background:var(--bg2);border:1px solid var(--line)}
-.part-ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:#fff;border:1px solid var(--line);margin-bottom:22px}
-.part p{margin:12px 0 0;font-size:16px;line-height:1.55;color:var(--olive);max-width:440px;flex:1}
-.part a{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;margin-top:22px;font-size:15px;font-weight:500;color:var(--ink);text-decoration:underline;text-decoration-color:rgba(227,70,8,.5);text-underline-offset:4px}
-.part a:hover{text-decoration-color:var(--ember)}
-.slot{margin:32px auto 0;max-width:1000px;aspect-ratio:16/9;border-radius:22px;border:1px solid var(--line);background:linear-gradient(180deg,#f4f1e9,var(--bg2));display:grid;place-items:center;padding:16px}
-.slot p{margin:0;font-size:14px;letter-spacing:.02em;color:var(--muted);text-align:center}
-.slot-line{margin:20px auto 0;max-width:640px;text-align:center;font-size:16px;line-height:1.55;color:var(--olive);text-wrap:balance}
-#ask-slack{padding-top:24px}
-#what-you-get{scroll-margin-top:24px}
-@media (max-width:900px){.parts{grid-template-columns:1fr;margin-top:28px}.part-ic{margin-bottom:16px}}
-@media (max-width:640px){.v2s{padding:48px var(--pad)}#ask-slack{padding-top:8px}.slot{margin-top:24px;border-radius:16px}.slot p{font-size:13px}.slot-line{font-size:15px}}
-</style>
-<section class="v2s" id="parts" aria-labelledby="parts-title">
-  <div class="wrap" id="what-you-get">
-    <h2 id="parts-title">Understand why you lose, then win back the accounts worth going back to</h2>
-    <div class="parts">
-      <div class="part">
-        <span class="part-ic" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#010001" stroke-width="1.5"><circle cx="9" cy="9" r="3"/><path d="M12 9v1.4a2.1 2.1 0 0 0 4.2 0V9A7.2 7.2 0 1 0 13 15"/></svg></span>
-        <h3>Loss &amp; Churn Intelligence</h3>
-        <p>Ask @intellible in Slack why deals were lost or customers churned and get backed answers in seconds, with no new dashboard to learn.</p>
-        <a href="/loss-intelligence">See what you can ask <span aria-hidden="true">→</span></a>
-      </div>
-      <div class="part">
-        <span class="part-ic" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#010001" stroke-width="1.5"><rect x="2" y="2" width="14" height="14" rx="2.5"/><path d="M2 6.5h14M2 11h14M7 6.5V16"/></svg></span>
-        <h3>Winnable List</h3>
-        <p>Get a ranked list of the lost deals and past customers worth reaching back out to now, along with what changed and how to open the conversation.</p>
-        <a href="#winnable-list">See an example <span aria-hidden="true">→</span></a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 3 ASK IN SLACK (v2): empty slot for the Ask in Slack video, which comes next -->
-<section class="v2s" id="ask-slack" aria-labelledby="ask-title">
-  <div class="wrap">
-    <h2 id="ask-title">Ask in Slack and get the real reason plus a next step</h2>
-    <div class="slot"><p>Sample B2B company · Video placeholder</p></div>
-    <p class="slot-line">Every answer comes with the proof, the deals behind it and one change your team can try.</p>
-  </div>
-</section>
-
-<!-- shared bits the hero still uses (.av avatars, .score badges), plus a visually hidden helper -->
-<style>
-.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
-.av{width:26px;height:26px;flex:none;border-radius:999px;background:rgba(22,18,16,.82);color:var(--cream);font-size:12px;font-weight:600;display:grid;place-items:center}
-.score{font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.45);border:1px solid rgba(255,255,255,.75);color:#6b3a00}
-</style>
-
-<!-- 4 SETUP (v2): auto-advancing step timeline + empty slot for Snippet 1 (Setup). Timeline logic lives in site.js ([data-stl]). -->
-<style>
-.v2s .v2-sub{margin:14px auto 0;max-width:640px;text-align:center;font-size:16px;line-height:1.55;color:var(--olive);text-wrap:balance}
-.setup2{margin:32px auto 0;max-width:1100px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(28px,4vw,56px);align-items:center}
-.stl{list-style:none;margin:0;padding:0;display:grid;gap:2px}
-.stl-i{position:relative}
-.stl-b{position:relative;z-index:1;display:grid;grid-template-columns:32px minmax(0,1fr);column-gap:16px;width:100%;padding:10px 14px 12px 10px;border:1px solid transparent;border-radius:16px;background:none;font:inherit;text-align:left;color:var(--muted);cursor:pointer;transition:background .25s ease,border-color .25s ease,color .25s ease}
-.stl-b:hover{background:rgba(241,238,230,.6)}
-.stl-b[aria-current="step"]{background:var(--bg2);border-color:var(--line);color:var(--olive)}
-.stl-b:focus-visible{outline:2px solid var(--ember);outline-offset:2px}
-.stl-n{grid-row:1/3;width:32px;height:32px;border-radius:999px;display:grid;place-items:center;font-size:13px;font-weight:600;font-variant-numeric:tabular-nums;background:#fff;border:1px solid rgba(49,44,33,.28);color:var(--olive);transition:background .25s ease,color .25s ease,border-color .25s ease}
-.stl-b[aria-current="step"] .stl-n{background:var(--ink);border-color:var(--ink);color:var(--cream)}
-/* the rail between the numbered dots */
-.stl-i:not(:last-child)::before{content:"";position:absolute;left:26px;top:48px;bottom:-12px;width:1px;background:rgba(49,44,33,.22);z-index:0;pointer-events:none}
-.stl-t{display:block;padding-top:5px;font-family:Archivo,sans-serif;font-weight:500;font-size:clamp(18px,1.5vw,20px);line-height:1.25;letter-spacing:-.01em;color:var(--ink)}
-.stl-d{display:block;margin-top:4px;font-size:15px;line-height:1.45}
-/* progress cue on the active step: a thin line that fills over the auto-advance interval (site.js sets --p) */
-.stl-p{display:none;grid-column:2;margin-top:10px;height:2px;border-radius:2px;background:rgba(49,44,33,.12);overflow:hidden}
-.stl-p i{display:block;height:100%;background:var(--ember);transform-origin:left center;transform:scaleX(var(--p,0))}
-.stl.is-auto .stl-b[aria-current="step"] .stl-p{display:block}
-.setup2 .slot{margin:0;max-width:none;width:100%}
-.v2-ctas{margin:28px auto 0;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px 20px}
-.mail-alt{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;font-size:14px;color:var(--muted)}
-.mail-alt a{color:var(--ink);font-weight:500;text-decoration:underline;text-decoration-color:rgba(227,70,8,.5);text-underline-offset:4px}
-.mail-alt a:hover{text-decoration-color:var(--ember)}
-.copy-btn{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 14px;border-radius:999px;border:1px solid rgba(49,44,33,.28);background:#fff;font:inherit;font-size:13px;font-weight:500;color:var(--ink);cursor:pointer}
-.copy-btn:hover{border-color:var(--ink)}
-.copy-btn:focus-visible,.mail-alt a:focus-visible{outline:2px solid var(--ember);outline-offset:3px}
-.copy-ok{min-width:52px;font-size:13px;font-weight:500;color:var(--olive)}
-@media (max-width:900px){.setup2{grid-template-columns:1fr;gap:24px;margin-top:28px}}
-@media (max-width:640px){.v2s .v2-sub{font-size:15px}.stl-b{column-gap:12px;padding:10px 10px 12px 6px}.stl-i:not(:last-child)::before{left:22px;top:44px}.stl-d{font-size:14px}.v2-ctas{margin-top:24px;flex-direction:column;gap:12px}.mail-alt{justify-content:center;text-align:center}}
-@media (prefers-reduced-motion:reduce){.stl-b,.stl-n{transition:none}}
-</style>
-<section class="v2s" id="setup" aria-labelledby="setup-title">
-  <div class="wrap">
-    <h2 id="setup-title">Connect your stack in minutes or upload a spreadsheet</h2>
-    <p class="v2-sub">HubSpot connects with one sign-in and Intellible finds the right fields for you, so there's nothing to export or map.</p>
-    <div class="setup2">
-      <ol class="stl" data-stl aria-label="Setup steps">
-        <li class="stl-i"><button type="button" class="stl-b" aria-current="step"><span class="stl-n" aria-hidden="true">1</span><span class="stl-t">Connect HubSpot or upload a file</span><span class="stl-d">Sign in to HubSpot and approve read-only access in one click, or send a CSV or Excel export if you use another CRM.</span><span class="stl-p" aria-hidden="true"><i></i></span></button></li>
-        <li class="stl-i"><button type="button" class="stl-b"><span class="stl-n" aria-hidden="true">2</span><span class="stl-t">Confirm your fields</span><span class="stl-d">Intellible finds details like lost reasons and churn dates on its own, and only asks you when something isn't clear.</span><span class="stl-p" aria-hidden="true"><i></i></span></button></li>
-        <li class="stl-i"><button type="button" class="stl-b"><span class="stl-n" aria-hidden="true">3</span><span class="stl-t">Add product usage if you have it</span><span class="stl-d">Connect BigQuery, Snowflake, PostHog or Mixpanel to bring in monthly totals that show which customers were really using your product.</span><span class="stl-p" aria-hidden="true"><i></i></span></button></li>
-        <li class="stl-i"><button type="button" class="stl-b"><span class="stl-n" aria-hidden="true">4</span><span class="stl-t">Start asking in Slack</span><span class="stl-d">Mention @intellible in a channel or send it a direct message whenever you want an answer.</span><span class="stl-p" aria-hidden="true"><i></i></span></button></li>
-      </ol>
-      <div class="slot"><p>Sample B2B company · Video placeholder</p></div>
-    </div>
-    <div class="v2-ctas">
-      <a class="btn btn-dark" href="https://calendly.com/vikrant-intellible/30min">Book a call</a>
-      <div class="mail-alt">
-        <a href="mailto:vikrant@intellible.io?subject=Intellible%201-month%20paid%20pilot%20inquiry&amp;body=Hi%20Vikrant%2C%0A%0AI%27d%20like%20to%20learn%20more%20about%20Intellible%27s%20%24599%201-month%20paid%20pilot%20for%20our%20team.%0A%0A-%20Company%3A%0A-%20CRM%20we%20use%20%28HubSpot%20%2F%20CSV%20or%20Excel%20export%20%2F%20other%29%3A%0A-%20Team%20size%3A%0A-%20What%20we%27d%20like%20to%20learn%20from%20our%20lost%20deals%20or%20customers%3A%0A%0ABest%2C%0A" data-mail>Email vikrant@intellible.io</a>
-        <button type="button" class="copy-btn" data-copy-mail><svg aria-hidden="true" width="13" height="13" viewBox="0 0 14 14" fill="none" stroke="#010001" stroke-width="1.4"><rect x="4.5" y="4.5" width="8" height="8" rx="1.6"/><path d="M9.5 4.5V2.8A1.3 1.3 0 0 0 8.2 1.5H2.8a1.3 1.3 0 0 0-1.3 1.3v5.4a1.3 1.3 0 0 0 1.3 1.3h1.7"/></svg>Copy email template</button>
-        <span class="copy-ok" role="status" aria-live="polite"></span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 5 WORKS WITH (v2) -->
-<style>
-#works{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.ww{margin:36px auto 0;max-width:1040px;border-radius:22px;background:var(--bg);border:1px solid var(--line);padding:4px clamp(18px,2.6vw,32px)}
-.ww-row{display:grid;grid-template-columns:170px minmax(0,1fr);gap:12px 24px;align-items:start;padding:20px 0;border-top:1px solid var(--line)}
-.ww-row:first-child{border-top:0}
-.ww-k{padding-top:9px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
-.ww-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 24px}
-.ww-pair>div{display:grid;grid-template-columns:170px minmax(0,1fr);gap:12px 24px;align-items:start}
-.ww-chips{display:flex;flex-wrap:wrap;gap:8px}
-.ww-c{display:inline-flex;align-items:center;gap:9px;min-height:40px;padding:6px 14px;border-radius:12px;background:#fff;border:1px solid var(--line);font-size:14px;font-weight:500;color:var(--ink);line-height:1.2}
-.ww-c img,.ww-c svg{height:20px;width:auto;max-width:56px;flex:none}
-.ww-c.ww-wm{padding:6px 16px}.ww-c.ww-wm img{height:24px;max-width:84px}
-.ww-c.soon{background:transparent;border-style:dashed;border-color:rgba(49,44,33,.24);color:var(--olive)}
-.ww-c.soon img{filter:grayscale(.35);opacity:.85}
-.ww-c.ww-wm.soon{padding:6px 14px 6px 16px;gap:12px}.ww-c.ww-wm.soon img{height:20px;max-width:88px}.ww-c.ww-wm.soon img.wm-odoo{height:22px;width:58px;object-fit:cover;object-position:center}
-.ww-c .tag{font-size:12px;font-weight:500;padding:2px 8px;border-radius:999px;background:#fff1d6;border:1px solid #f2d9a8;color:#6b3a00;white-space:nowrap}
-.ww-note{margin:12px 0 0;font-size:14px;line-height:1.5;color:var(--olive)}
-.ww-use{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
-.ww-u{padding:12px 14px 14px;border-radius:14px;background:#fff;border:1px solid var(--line)}
-.ww-u b{display:block;font-size:15px;font-weight:600;color:var(--ink);line-height:1.25}
-.ww-u b small{font-size:13px;font-weight:500;color:var(--muted)}
-.ww-u p{margin:6px 0 0;font-size:13px;line-height:1.45;color:var(--olive)}
-@media (max-width:980px){.ww-pair{grid-template-columns:1fr}.ww-use{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:700px){.ww-row,.ww-pair>div{grid-template-columns:1fr;gap:10px}.ww-k{padding-top:0}.ww-row{padding:18px 0}.ww-use{grid-template-columns:1fr}}
-</style>
-<section class="v2s" id="works" aria-labelledby="works-title">
-  <div class="wrap">
-    <h2 id="works-title">Works with the tools you already use</h2>
-    <div class="ww">
-      <div class="ww-row">
-        <div class="ww-k">CRM</div>
-        <div>
-          <ul class="ww-chips" role="list" style="list-style:none;margin:0;padding:0">
-            <li class="ww-c ww-wm"><img src="/assets/logos/hubspot.svg" alt="HubSpot" width="512" height="149" loading="lazy" decoding="async"></li>
-            <li class="ww-c soon"><img src="/assets/logos/salesforce.svg" alt="" width="256" height="180" loading="lazy" decoding="async">Salesforce <span class="tag">Coming soon</span></li>
-            <li class="ww-c ww-wm soon"><img src="/assets/logos/pipedrive.svg" alt="Pipedrive" width="512" height="117" loading="lazy" decoding="async"><span class="tag">Coming soon</span></li>
-            <li class="ww-c soon"><img src="/assets/logos/zoho.svg" alt="" width="512" height="220" loading="lazy" decoding="async">Zoho <span class="tag">Coming soon</span></li>
-            <li class="ww-c soon"><img src="/assets/logos/monday.svg" alt="" width="256" height="156" loading="lazy" decoding="async">monday.com <span class="tag">Coming soon</span></li>
-            <li class="ww-c ww-wm soon"><img class="wm-odoo" src="/assets/logos/odoo.svg" alt="Odoo" width="24" height="24" loading="lazy" decoding="async"><span class="tag">Coming soon</span></li>
-          </ul>
-          <p class="ww-note">If your CRM is coming soon, you can start today with a CSV or Excel export.</p>
-        </div>
-      </div>
-      <div class="ww-row" style="display:block">
-        <div class="ww-pair">
-          <div>
-            <div class="ww-k">File upload</div>
-            <ul class="ww-chips" role="list" style="list-style:none;margin:0;padding:0">
-              <li class="ww-c"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 30 30" fill="none" stroke="#312c21" stroke-width="1.8"><path d="M8 3h10l6 6v18H8z"/><path d="M18 3v6h6M11 17h10M11 21h10M11 13h4"/></svg>CSV</li>
-              <li class="ww-c"><img src="/assets/logos/excel.svg" alt="" width="32" height="32" loading="lazy" decoding="async">Excel</li>
-            </ul>
-          </div>
-          <div>
-            <div class="ww-k">Where you ask</div>
-            <ul class="ww-chips" role="list" style="list-style:none;margin:0;padding:0">
-              <li class="ww-c">Slack</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-      <div class="ww-row">
-        <div class="ww-k">Product usage (optional)</div>
-        <ul class="ww-use" role="list" style="list-style:none;margin:0;padding:0">
-          <li class="ww-u"><b>BigQuery</b><p>Share one dataset in about 2 minutes and remove access in one click.</p></li>
-          <li class="ww-u"><b>Snowflake</b><p>Your admin runs a short read-only script that we prepare for you.</p></li>
-          <li class="ww-u"><b>PostHog</b><p>Sign in with one click to give read-only access.</p></li>
-          <li class="ww-u"><b>Mixpanel <small>(paid plans)</small></b><p>Your admin adds a read-only service account, which needs a paid Mixpanel plan.</p></li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 6 WINNABLE LIST (v2): preview of the ready-to-use Excel file. Section 2's "See an example" jumps here. -->
-<style>
-#winnable-list{scroll-margin-top:0}
-/* warm glass outline around the sheet: a translucent frame with a thin sun-to-ember ring and a soft warm glow */
-.xl-frame{position:relative;isolation:isolate;margin:36px auto 0;max-width:1116px;padding:8px;border-radius:26px;background:linear-gradient(135deg,rgba(255,255,255,.62),rgba(255,241,214,.34) 55%,rgba(255,226,176,.28));-webkit-backdrop-filter:blur(22px) saturate(160%);backdrop-filter:blur(22px) saturate(160%);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 18px 48px rgba(140,70,0,.14),0 2px 10px rgba(227,70,8,.06)}
-.xl-frame::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;padding:1px;background:linear-gradient(135deg,rgba(255,207,122,.95),rgba(255,157,0,.55) 45%,rgba(227,70,8,.45));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);pointer-events:none}
-.xl-frame::after{content:"";position:absolute;inset:-28px -6% -36px;z-index:-2;border-radius:48px;background:radial-gradient(60% 70% at 12% 20%,rgba(255,207,122,.32),rgba(255,207,122,0) 70%),radial-gradient(55% 70% at 90% 90%,rgba(227,70,8,.14),rgba(227,70,8,0) 70%);filter:blur(18px);pointer-events:none}
-.xl{border-radius:19px;background:#fff;border:1px solid rgba(242,217,168,.9);box-shadow:0 1px 2px rgba(140,70,0,.06);overflow:hidden}
-.xl-bar{display:flex;align-items:flex-end;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;padding:10px 14px 0;background:var(--bg2);border-bottom:1px solid var(--line)}
-.xl-tab{display:inline-flex;align-items:center;gap:8px;padding:9px 16px 10px;margin-bottom:-1px;border-radius:10px 10px 0 0;background:#fff;border:1px solid var(--line);border-bottom-color:#fff;font-size:14px;font-weight:600;color:var(--ink)}
-.xl-lab{padding:0 2px 10px;font-size:13px;font-weight:500;color:var(--olive)}
-.xl-t{width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;line-height:1.5;color:var(--olive)}
-.xl-t th,.xl-t td{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 16px;text-align:left;vertical-align:top}
-.xl-t tr>*:last-child{border-right:0}
-.xl-t tbody tr:last-child>*{border-bottom:0}
-.xl-t thead th{padding:10px 16px;background:#faf8f2;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
-.xl-t .rn{width:44px;padding:14px 0;text-align:center;font-size:12px;font-variant-numeric:tabular-nums;color:var(--muted);background:#faf8f2}
-.xl-t thead .rn{padding:10px 0}
-.xl-t col.c-acc{width:24%}.xl-t col.c-why{width:20%}.xl-t col.c-chg{width:21%}
-.xl-t td b{font-weight:600;color:var(--ink)}
-.xl-t .open{color:var(--ink)}
-.xl-k{display:none}
-@media (max-width:760px){
-  .xl-frame{padding:6px;border-radius:22px;margin-top:28px}
-  .xl-frame::after{inset:-16px -4% -20px}
-  .xl{border-radius:16px}
-  .xl-t,.xl-t tbody,.xl-t tr,.xl-t td{display:block;width:auto}
-  .xl-t thead,.xl-t colgroup{display:none}
-  .xl-t tr{padding:14px 16px 16px;border-bottom:1px solid var(--line)}
-  .xl-t tbody tr:last-child{border-bottom:0}
-  .xl-t td{border:0!important;padding:0;margin-top:10px}
-  .xl-t td.rn{display:inline-block;margin:0 0 2px;padding:2px 8px;border-radius:6px;width:auto}
-  .xl-t td.acc{margin-top:6px;font-size:15px}
-  .xl-k{display:block;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
-}
-</style>
-<section class="v2s" id="winnable-list" aria-labelledby="wl-title">
-  <div class="wrap">
-    <h2 id="wl-title">See which lost deals and customers to win back first</h2>
-    <p class="v2-sub">Each account on your Winnable List shows why you lost it, what has changed since and how to open the conversation, all in a ready-to-use Excel file.</p>
-    <div class="xl-frame">
-    <div class="xl" role="group" aria-label="Sample B2B company: Winnable List preview">
-      <div class="xl-bar">
-        <span class="xl-tab">Winnable List</span>
-        <span class="xl-lab">Sample B2B company</span>
-      </div>
-      <table class="xl-t">
-        <colgroup><col class="c-rn" style="width:44px"><col class="c-acc"><col class="c-why"><col class="c-chg"><col class="c-open"></colgroup>
-        <thead><tr><th class="rn" scope="col"><span class="sr">Row</span></th><th scope="col">Account</th><th scope="col">Why you lost it</th><th scope="col">What changed</th><th scope="col">How to open</th></tr></thead>
-        <tbody>
-          <tr><td class="rn">1</td><td class="acc"><b>Bridgeport Logistics</b>, a lost deal worth $26,000 a year</td><td><span class="xl-k">Why you lost it</span>They chose a cheaper rival.</td><td><span class="xl-k">What changed</span>The rival has raised its prices since then.</td><td class="open"><span class="xl-k">How to open</span>"You went with another supplier on price, so I wanted to check if it's still the better deal for you."</td></tr>
-          <tr><td class="rn">2</td><td class="acc"><b>Falcon Freight</b>, a past customer worth $48,000 a year</td><td><span class="xl-k">Why you lost it</span>The price went up at renewal.</td><td><span class="xl-k">What changed</span>You now have a plan that fits their size.</td><td class="open"><span class="xl-k">How to open</span>"You left when the renewal price went up, and we now have a plan that fits your size better."</td></tr>
-          <tr><td class="rn">3</td><td class="acc"><b>Northfield Clinics</b>, a past customer worth $62,000 a year</td><td><span class="xl-k">Why you lost it</span>They needed reporting across all their branches.</td><td><span class="xl-k">What changed</span>You have since built that feature.</td><td class="open"><span class="xl-k">How to open</span>"You needed reporting across all your branches, and that's now ready for you to see."</td></tr>
-        </tbody>
-      </table>
-    </div>
-    </div>
-  </div>
-</section>
-
-<!-- 7 ACCESS AND DATA (v2) -->
-<style>
-#access{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.acx{margin:32px auto 0;max-width:1100px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.acx-i{display:grid;grid-template-columns:34px minmax(0,1fr);column-gap:14px;align-content:start;padding:20px 22px 22px 18px;border-radius:18px;background:var(--bg);border:1px solid var(--line)}
-.acx-ic{grid-row:1/3;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:#fff1d6;border:1px solid #f2d9a8}
-.acx-i h3{padding-top:6px;font-size:17px;line-height:1.25;letter-spacing:-.01em}
-.acx-i p{margin:6px 0 0;font-size:15px;line-height:1.5;color:var(--olive)}
-.acx-more{margin:22px 0 0;text-align:center;font-size:15px}
-.acx-more a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 4px;font-weight:500;color:var(--ink);text-decoration:underline;text-decoration-color:rgba(227,70,8,.5);text-underline-offset:4px}
-.acx-more a:hover{text-decoration-color:var(--ember)}
-.acx-more a:focus-visible{outline:2px solid var(--ember);outline-offset:3px}
-@media (max-width:980px){.acx{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:640px){.acx{grid-template-columns:1fr;gap:10px;margin-top:24px}.acx-i{padding:16px 16px 18px 14px;column-gap:12px}.acx-i p{font-size:14px}}
-</style>
-<section class="v2s" id="access" aria-labelledby="access-title">
-  <div class="wrap">
-    <h2 id="access-title">What Intellible can and can't access</h2>
-    <ul class="acx" role="list" style="list-style:none;padding:0">
-      <li class="acx-i"><span class="acx-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#6b3a00" stroke-width="1.5"><path d="M1.5 8s2.4-4.5 6.5-4.5S14.5 8 14.5 8 12.1 12.5 8 12.5 1.5 8 1.5 8z"/><circle cx="8" cy="8" r="2"/></svg></span><h3>Connected tools</h3><p>Access is read-only, so we never create, change or delete anything in your connected tools.</p></li>
-      <li class="acx-i"><span class="acx-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#6b3a00" stroke-width="1.5"><rect x="1.5" y="3" width="13" height="10" rx="2"/><path d="m2 4 6 5 6-5"/></svg></span><h3>Emails</h3><p>We never access Gmail or anyone's inbox, and only read emails already logged in your CRM if you allow it.</p></li>
-      <li class="acx-i"><span class="acx-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#6b3a00" stroke-width="1.5"><path d="M2.5 3.5h11v7h-6l-3 2.5v-2.5h-2z"/></svg></span><h3>Slack</h3><p>Intellible only reads messages sent to it and never reads your channel history.</p></li>
-      <li class="acx-i"><span class="acx-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#6b3a00" stroke-width="1.5"><path d="M2 14h12M4 11V8M8 11V4M12 11V6"/></svg></span><h3>Product usage</h3><p>We only bring in monthly totals for each account, never raw events.</p></li>
-      <li class="acx-i"><span class="acx-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#6b3a00" stroke-width="1.5"><rect x="3" y="7" width="10" height="7" rx="1.6"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2"/></svg></span><h3>Sign-in details</h3><p>No passwords or key files leave your company when you connect BigQuery, Snowflake or PostHog.</p></li>
-      <li class="acx-i"><span class="acx-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#6b3a00" stroke-width="1.5"><path d="M6.5 9.5 4 12a2.1 2.1 0 0 1-3-3l2.5-2.5M9.5 6.5 12 4a2.1 2.1 0 0 1 3 3l-2.5 2.5M6 3.5V1.5M3.5 6H1.5M10 12.5v2M12.5 10h2"/></svg></span><h3>Disconnecting</h3><p>You can disconnect a tool at any time, and we delete everything that came from it 30 days later or sooner if you ask.</p></li>
-    </ul>
-    <p class="acx-more"><a href="/privacy">Read our privacy page <span aria-hidden="true">→</span></a></p>
-  </div>
-</section>
-
-<!-- 8 PRICING (v2): one early bird card + Win-back calling coming-soon strip. The email option reuses Setup's mailto and copy template (site.js [data-copy-mail]). -->
-<style>
-#pricing{overflow:hidden}
-#pricing::before{content:"";position:absolute;left:50%;top:46%;width:min(1100px,96vw);height:70%;transform:translate(-50%,-50%);background:radial-gradient(50% 60% at 30% 40%,rgba(255,207,122,.34),rgba(255,207,122,0) 70%),radial-gradient(45% 55% at 75% 65%,rgba(227,70,8,.12),rgba(227,70,8,0) 70%);filter:blur(24px);pointer-events:none}
-#pricing .wrap{position:relative}
-.pr{position:relative;isolation:isolate;margin:32px auto 0;max-width:980px;padding:8px;border-radius:28px;background:linear-gradient(135deg,rgba(255,255,255,.66),rgba(255,241,214,.36) 55%,rgba(255,226,176,.3));-webkit-backdrop-filter:blur(22px) saturate(160%);backdrop-filter:blur(22px) saturate(160%);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 18px 48px rgba(140,70,0,.14)}
-.pr::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;padding:1px;background:linear-gradient(135deg,rgba(255,207,122,.95),rgba(255,157,0,.55) 45%,rgba(227,70,8,.45));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);pointer-events:none}
-.plan{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:0;border-radius:21px;background:#fff;border:1px solid rgba(242,217,168,.9);overflow:hidden}
-.plan-main{padding:clamp(24px,2.8vw,34px)}
-.plan-lab{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:5px 12px;border-radius:999px;background:#fff1d6;border:1px solid #f2d9a8;color:#6b3a00}
-.plan-lab::before{content:"";width:7px;height:7px;border-radius:999px;background:var(--ember)}
-.plan-price{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 14px;margin-top:16px}
-.plan-price b{font-family:Archivo,sans-serif;font-weight:500;font-size:clamp(48px,5vw,60px);line-height:1;letter-spacing:-.03em;color:var(--ink)}
-.plan-price span{font-size:14px;line-height:1.4;color:var(--muted)}
-.plan .desc{margin:16px 0 0;font-size:16px;line-height:1.55;color:var(--olive)}
-.plan-ctas{margin-top:22px;display:flex;flex-direction:column;align-items:flex-start;gap:12px}
-.plan-side{padding:clamp(24px,2.8vw,34px);background:linear-gradient(180deg,#fffaf0,#fdf5e6);border-left:1px solid rgba(242,217,168,.8)}
-.plan-side h3{font-size:15px;font-family:"Inter Tight",sans-serif;font-weight:600;letter-spacing:0;color:var(--ink)}
-.plan ul{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:10px}
-.plan li{position:relative;padding-left:26px;font-size:14px;line-height:1.45;color:var(--olive)}
-.plan li::before{content:"";position:absolute;left:0;top:2px;width:16px;height:16px;border-radius:999px;background:#fff1d6 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='m4.5 8.2 2.3 2.3 4.7-4.9' fill='none' stroke='%236b3a00' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat;border:1px solid #f2d9a8}
-.soon-strip{margin:12px auto 0;max-width:980px;display:flex;align-items:center;gap:10px 16px;flex-wrap:wrap;padding:14px 20px;border-radius:18px;border:1px dashed rgba(49,44,33,.28);background:rgba(255,255,255,.5)}
-.soon-strip b{font-size:15px;font-weight:600;color:var(--ink)}
-.soon-strip .tag{font-size:12px;font-weight:500;padding:2px 8px;border-radius:999px;background:#fff1d6;border:1px solid #f2d9a8;color:#6b3a00;white-space:nowrap}
-.soon-strip p{margin:0;flex:1 1 380px;font-size:14px;line-height:1.5;color:var(--olive)}
-@media (max-width:820px){.plan{grid-template-columns:1fr}.plan-side{border-left:0;border-top:1px solid rgba(242,217,168,.8)}}
-@media (max-width:640px){.pr{padding:6px;border-radius:24px;margin-top:24px}.plan{border-radius:18px}.plan-main,.plan-side{padding:22px 18px}.plan .desc{font-size:15px}.plan-ctas{align-items:stretch}.plan-ctas .btn{width:100%}.plan-ctas .mail-alt{justify-content:flex-start}.soon-strip{padding:14px 16px}.soon-strip p{flex-basis:100%}}
-</style>
-<section class="v2s" id="pricing" aria-labelledby="pricing-title">
-  <div class="wrap">
-    <h2 id="pricing-title">One early bird price for everything Intellible offers</h2>
-    <div class="pr">
-      <div class="plan">
-        <div class="plan-main">
-          <span class="plan-lab">Early bird offer</span>
-          <div class="plan-price"><b>$599</b><span>1-month paid pilot, paid once and excluding VAT</span></div>
-          <p class="desc">This is a 1-month paid pilot that gives you full access to everything Intellible offers for 30 days, including Loss &amp; Churn Intelligence in Slack and your Winnable List.</p>
-          <div class="plan-ctas">
-            <a class="btn btn-dark" href="https://calendly.com/vikrant-intellible/30min">Book a call</a>
-            <div class="mail-alt">
-              <a href="mailto:vikrant@intellible.io?subject=Intellible%201-month%20paid%20pilot%20inquiry&amp;body=Hi%20Vikrant%2C%0A%0AI%27d%20like%20to%20learn%20more%20about%20Intellible%27s%20%24599%201-month%20paid%20pilot%20for%20our%20team.%0A%0A-%20Company%3A%0A-%20CRM%20we%20use%20%28HubSpot%20%2F%20CSV%20or%20Excel%20export%20%2F%20other%29%3A%0A-%20Team%20size%3A%0A-%20What%20we%27d%20like%20to%20learn%20from%20our%20lost%20deals%20or%20customers%3A%0A%0ABest%2C%0A" data-mail>Email vikrant@intellible.io</a>
-              <button type="button" class="copy-btn" data-copy-mail><svg aria-hidden="true" width="13" height="13" viewBox="0 0 14 14" fill="none" stroke="#010001" stroke-width="1.4"><rect x="4.5" y="4.5" width="8" height="8" rx="1.6"/><path d="M9.5 4.5V2.8A1.3 1.3 0 0 0 8.2 1.5H2.8a1.3 1.3 0 0 0-1.3 1.3v5.4a1.3 1.3 0 0 0 1.3 1.3h1.7"/></svg>Copy email template</button>
-              <span class="copy-ok" role="status" aria-live="polite"></span>
-            </div>
-          </div>
-        </div>
-        <div class="plan-side">
-          <h3>What's included</h3>
-          <ul>
-            <li>Loss &amp; Churn Intelligence in Slack, with the proof behind every answer</li>
-            <li>A Winnable List that ranks the lost deals and past customers to go back to</li>
-            <li>The main reasons you lose deals and customers</li>
-            <li>The missing features that cost you deals and customers, with the value at stake</li>
-            <li>HubSpot connection or CSV and Excel upload</li>
-            <li>Optional usage data from BigQuery, Snowflake, PostHog or Mixpanel (paid plans)</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-    <div class="soon-strip"><b>Win-back calling</b><span class="tag">Coming soon</span><p>We'll soon be able to call these accounts in your company's name, with your approval, and book meetings with your team.</p></div>
-  </div>
-</section>
-
-<!-- 9 QUESTIONS (v2) -->
-<style>
-#faq{background:linear-gradient(180deg,var(--bg),var(--bg2));padding-top:64px;padding-bottom:48px}
-#faq .acc>button{font-family:Archivo,sans-serif;font-size:clamp(19px,2vw,24px);color:var(--ink);padding:18px 0}
-#faq .acc>button::after{content:"+";flex:none;width:34px;height:34px;border-radius:999px;display:grid;place-items:center;font:400 18px "Inter Tight";background:linear-gradient(135deg,rgba(255,255,255,.8),rgba(250,246,236,.5));border:1px solid rgba(205,201,181,.6);transition:transform .25s}
-#faq .acc.open>button::after{transform:rotate(45deg)}
-#faq .acc.open>button::before{display:none}
-#faq .acc .body p{max-width:680px;font-size:15px;color:var(--olive)}
-#faq-title{font-size:clamp(26px,2.8vw,34px);color:var(--ink)}
-#faq .wrap{max-width:900px}
-@media (max-width:640px){#faq{padding-top:40px;padding-bottom:40px}#faq .acc>button{font-size:18px;padding:16px 0}}
-</style>
-<section class="screen" id="faq" aria-labelledby="faq-title">
-  <div class="wrap">
-    <h2 id="faq-title">Questions</h2>
-    <div data-acc data-i="0" style="margin-top:16px">
-      <div class="acc open"><button type="button" aria-expanded="true" aria-controls="faq-a1" id="faq-q1">What does Intellible do?</button><div class="body" id="faq-a1" role="region" aria-labelledby="faq-q1"><div><p>Intellible shows you why you lose deals and customers, and which ones are worth winning back. Your team can ask questions in Slack and work from a ranked Winnable List.</p></div></div></div>
-      <div class="acc"><button type="button" aria-expanded="false" aria-controls="faq-a2" id="faq-q2">What does it cost?</button><div class="body" id="faq-a2" role="region" aria-labelledby="faq-q2"><div><p>The early bird offer is a 1-month paid pilot for $599, paid once and excluding VAT. You get full access to everything for 30 days, including the answers in Slack and your Winnable List.</p></div></div></div>
-      <div class="acc"><button type="button" aria-expanded="false" aria-controls="faq-a3" id="faq-q3">Do we need to clean up our CRM first?</button><div class="body" id="faq-a3" role="region" aria-labelledby="faq-q3"><div><p>No, Intellible works with the data you already have and tells you when there isn't enough evidence to give a clear answer.</p></div></div></div>
-      <div class="acc"><button type="button" aria-expanded="false" aria-controls="faq-a4" id="faq-q4">Can we use Intellible if we're not on HubSpot?</button><div class="body" id="faq-a4" role="region" aria-labelledby="faq-q4"><div><p>Yes, you can upload a CSV or Excel export of your lost deals and past customers. Direct connections for Salesforce, Pipedrive, Zoho, monday.com and Odoo are coming soon.</p></div></div></div>
-      <div class="acc"><button type="button" aria-expanded="false" aria-controls="faq-a5" id="faq-q5">Do we need to share product usage data?</button><div class="body" id="faq-a5" role="region" aria-labelledby="faq-q5"><div><p>It's optional, but it helps show which customers are paying for your product and no longer using it.</p></div></div></div>
-      <div class="acc"><button type="button" aria-expanded="false" aria-controls="faq-a6" id="faq-q6">How long does setup take?</button><div class="body" id="faq-a6" role="region" aria-labelledby="faq-q6"><div><p>Connecting your tools takes minutes, and we'll agree on a date for your first answers when we speak.</p></div></div></div>
-      <div class="acc"><button type="button" aria-expanded="false" aria-controls="faq-a7" id="faq-q7">Do you predict churn?</button><div class="body" id="faq-a7" role="region" aria-labelledby="faq-q7"><div><p>No, we explain why you lost deals and customers, and show you who is still paying but has stopped using your product.</p></div></div></div>
-      <div class="acc"><button type="button" aria-expanded="false" aria-controls="faq-a8" id="faq-q8">Do you contact our customers?</button><div class="body" id="faq-a8" role="region" aria-labelledby="faq-q8"><div><p>Your team makes the call today. We'll soon be able to call for you too, in your company's name and only with your approval.</p></div></div></div>
-    </div>
-  </div>
-</section>
-
-<!-- 10 END OF PAGE + FOOTER (v2) -->
-<style>
-.close{background:var(--bg2);justify-content:space-between;padding-top:56px;padding-bottom:40px;min-height:600px}
-.close-box{position:relative;z-index:2;margin:auto auto 104px;max-width:720px;text-align:center;padding:32px clamp(20px,4vw,48px);border-radius:28px;display:flex;flex-direction:column;align-items:center;gap:16px;--muted:#3a3428}
-.close-box .disp{font-size:clamp(24px,2.6vw,34px);line-height:1.15}
-.close-box p{margin:0;max-width:560px;font-size:16px;line-height:1.55;color:var(--olive);text-wrap:balance}
-.close-box .v2-ctas{margin-top:6px}
-.close-box .mail-alt{justify-content:center;padding:4px 6px 4px 14px;border-radius:999px;background:rgba(255,255,255,.82);color:#3a3428}
-.close-box .copy-ok{color:#312c21}
-.close-box .copy-ok:empty{position:absolute}
-.close .foot{position:relative;z-index:1}
-@media (max-width:640px){.close{padding-top:40px}.close-box{padding:26px 18px;border-radius:24px;margin-bottom:96px}.close-box p{font-size:15px}.close-box .mail-alt{border-radius:18px;padding:10px 12px}}
-</style>
-<section class="screen close" aria-labelledby="close-title">
-  <div class="waves" aria-hidden="true">
-    <svg viewBox="0 0 1440 800" preserveAspectRatio="none">
-      <defs>
-        <linearGradient id="wA" x1="0" x2="1"><stop offset="0" stop-color="#ffb43d" stop-opacity=".9"/><stop offset=".55" stop-color="#ff9d00" stop-opacity=".75"/><stop offset="1" stop-color="#ffe2b0" stop-opacity=".5"/></linearGradient>
-        <linearGradient id="wB" x1="0" x2="1"><stop offset="0" stop-color="#ffd9a0" stop-opacity=".4"/><stop offset=".45" stop-color="#e34608" stop-opacity=".8"/><stop offset="1" stop-color="#ff7a3d" stop-opacity=".7"/></linearGradient>
-        <filter id="wblur" x="-10%" y="-40%" width="120%" height="180%"><feGaussianBlur stdDeviation="22"/></filter>
-      </defs>
-      <g filter="url(#wblur)">
-        <path d="M-40 250 C300 300 560 420 820 470 S1240 560 1480 600 L1480 700 C1220 650 980 600 760 560 S280 420 -40 360 Z" fill="url(#wA)"/>
-        <path d="M-40 640 C260 600 560 520 800 440 S1220 300 1480 250 L1480 330 C1240 380 1000 460 780 520 S260 680 -40 720 Z" fill="url(#wB)"/>
-      </g>
-    </svg>
-  </div>
-  <div class="close-box g">
-    <h2 class="disp" id="close-title">Find out why you lose and who you can win back</h2>
-    <p>Book a call to see Intellible answer questions for a sample B2B company and talk through what you'd like to learn from your own data.</p>
-    <div class="v2-ctas">
-      <a class="btn btn-dark" href="https://calendly.com/vikrant-intellible/30min">Book a call</a>
-      <div class="mail-alt">
-        <a href="mailto:vikrant@intellible.io?subject=Intellible%201-month%20paid%20pilot%20inquiry&amp;body=Hi%20Vikrant%2C%0A%0AI%27d%20like%20to%20learn%20more%20about%20Intellible%27s%20%24599%201-month%20paid%20pilot%20for%20our%20team.%0A%0A-%20Company%3A%0A-%20CRM%20we%20use%20%28HubSpot%20%2F%20CSV%20or%20Excel%20export%20%2F%20other%29%3A%0A-%20Team%20size%3A%0A-%20What%20we%27d%20like%20to%20learn%20from%20our%20lost%20deals%20or%20customers%3A%0A%0ABest%2C%0A" data-mail>Email vikrant@intellible.io</a>
-        <button type="button" class="copy-btn" data-copy-mail><svg aria-hidden="true" width="13" height="13" viewBox="0 0 14 14" fill="none" stroke="#010001" stroke-width="1.4"><rect x="4.5" y="4.5" width="8" height="8" rx="1.6"/><path d="M9.5 4.5V2.8A1.3 1.3 0 0 0 8.2 1.5H2.8a1.3 1.3 0 0 0-1.3 1.3v5.4a1.3 1.3 0 0 0 1.3 1.3h1.7"/></svg>Copy email template</button>
-        <span class="copy-ok" role="status" aria-live="polite"></span>
-      </div>
-    </div>
-  </div>
-  <footer class="wrap foot">
-    <div><div class="mark" style="font-size:15px">INTELLIBLE</div><div style="margin-top:10px;max-width:420px;color:var(--muted)">Intellible shows B2B companies why they lose deals and customers, and which ones are worth winning back.</div></div>
-    <nav aria-label="Footer"><a href="/how-it-works">How it works</a><a href="/loss-intelligence">Loss intelligence</a><a href="/pricing">Pricing</a><a href="/faq">FAQ</a><a href="/about">About</a><a href="/glossary">Glossary</a><a href="/win-back-intelligence">Guides</a><a href="https://www.linkedin.com/company/intellible/">LinkedIn</a><a href="https://calendly.com/vikrant-intellible/30min">Book a call</a><a href="/privacy">Privacy</a><a href="/llms.txt">AI view</a><button type="button" class="ck-set" data-cookie-settings>Cookie settings</button><span class="meta">vikrant@intellible.io · © 2026 Intellible, Dubai</span></nav>
-  </footer>
-</section>
-</main>
-
-<div class="askbar is-hidden" inert>
-  <a href="#faq" class="g" data-ask><span>What does Intellible do?</span><b><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="#eeeadc" stroke-width="1.6"><path d="M6 10V2M2.5 5.5 6 2l3.5 3.5"/></svg></b></a>
-  <a class="btn btn-dark" href="https://calendly.com/vikrant-intellible/30min">Book a call</a>
+<div style="width: 100%; background: #FFFFFF; font-family: Inter, system-ui, sans-serif; color: #000000; font-size: 16px; line-height: 24px; letter-spacing: -0.01em">
+<header id="top" style="padding: 14px 24px; position: relative; z-index: 5"><nav aria-label="Main" style="max-width: 1296px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
+<a href="/" aria-label="Intellible home" style="text-decoration: none"><span class="wordmark" style="font-size: 17px; line-height: 26px; font-weight: 600; letter-spacing: 0.32em; color: #010001">INTELLIBLE</span></a>
+<div class="head-links" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 28px; font-size: 15px"><details class="menu" style="position: relative"><summary style="display: inline-flex; align-items: center; gap: 6px; min-height: 44px; cursor: pointer"><span class="d-only">Product</span><span class="m-only">Menu</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></summary><div class="lift pop" style="position: absolute; left: -16px; top: 50px; width: 300px; background: #FFFFFF; border-radius: 24px; padding: 8px; box-sizing: border-box"><a href="/loss-intelligence" style="display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; border-radius: 16px; text-decoration: none"><span style="font-weight: 500">Loss &amp; Churn Intelligence</span><span style="font-size: 14px; line-height: 20px; color: #5C5B57">Ask why, get the real reason</span></a><a href="/winnable-list" style="display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; border-radius: 16px; text-decoration: none"><span style="font-weight: 500">Winnable List</span><span style="font-size: 14px; line-height: 20px; color: #5C5B57">Who to call first, and what to say</span></a><div style="display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; border-radius: 16px; text-decoration: none"><span style="font-weight: 500">Win-back calling</span><span style="font-size: 14px; line-height: 20px; color: #5C5B57">Coming soon</span></div><a class="m-only" href="/integrations" style="padding: 12px 14px; font-weight: 500; text-decoration: none">Integrations</a><a class="m-only" href="/security" style="padding: 12px 14px; font-weight: 500; text-decoration: none">Security</a><a class="m-only" href="/pricing" style="padding: 12px 14px; font-weight: 500; text-decoration: none">Pricing</a></div></details><a class="d-only" href="/integrations" style="text-decoration: none; min-height: 44px; display: inline-flex; align-items: center">Integrations</a><a class="d-only" href="/security" style="text-decoration: none; min-height: 44px; display: inline-flex; align-items: center">Security</a><a class="d-only" href="/pricing" style="text-decoration: none; min-height: 44px; display: inline-flex; align-items: center">Pricing</a><a class="btn" href="https://calendly.com/vikrant-intellible/30min" style="text-decoration: none; display: inline-flex; align-items: center; gap: 10px; min-height: 44px; box-sizing: border-box; padding: 0 22px; border-radius: 999px; font-size: 15px; background: #000000; color: #FFFFFF">Book a call</a></div>
+</nav></header>
+<main id="main">
+<section class="hero" style="padding: 28px 24px 52px"><div style="max-width: 1296px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
+<div class="rise" style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 26px">
+<h1 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 300; font-size: 64px; line-height: 1.02; letter-spacing: -0.035em">Find out why you really lose deals and customers</h1>
+<p style="margin: 0; font-size: 17px; line-height: 27px; color: #5C5B57; max-width: 480px"><b>Intellible goes through your CRM like a detective at a crime scene; then it hands you the accounts still worth a phone call.</b></p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px"><a class="btn" href="https://calendly.com/vikrant-intellible/30min" style="text-decoration: none; display: inline-flex; align-items: center; gap: 10px; min-height: 44px; box-sizing: border-box; padding: 0 22px; border-radius: 999px; font-size: 15px; background: #000000; color: #FFFFFF"><span style="width: 8px; height: 8px; border-radius: 999px; background: #F6A93B"></span>Book a call</a><a class="btn" href="/loss-intelligence" style="text-decoration: none; display: inline-flex; align-items: center; gap: 10px; min-height: 44px; box-sizing: border-box; padding: 0 22px; border-radius: 999px; font-size: 15px; background: #FFFFFF; color: #000000; border: 1px solid #DBD7CD">Ask it something</a></div>
 </div>
-
-<dialog class="vd" aria-label="Intellible demo video">
-  <button type="button" class="x" aria-label="Close video">×</button>
-  <video controls playsinline preload="none"></video>
-</dialog>
-
-<script defer src="/assets/site.js"></script>
+<div class="g-hero" style="position: relative; flex: 1 1 600px; min-width: 0; border-radius: 32px; overflow: hidden"><canvas data-flow="hero" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block"></canvas>
+<div style="position: relative; padding: 32px 28px; display: flex; flex-direction: column">
+<div class="lift" style="background: #FFFFFF; border-radius: 24px; padding: 20px 20px 34px"><div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px"><div style="font-size: 16px; font-weight: 600">Who to win back</div><div style="font-size: 13px; color: #5C5B57">Pick an account to see why it left</div></div>
+<div style="overflow-x: auto"><table class="cl" style="font-size: 13px; line-height: 18px; min-width: 460px"><thead><tr><th scope="col" style="width: 7%; text-align: left; font-weight: 400; color: #5C5B57; padding: 8px 6px; border-bottom: 1px solid #ECEAE4">#</th><th scope="col" style="width: 32%; text-align: left; font-weight: 400; color: #5C5B57; padding: 8px 6px; border-bottom: 1px solid #ECEAE4">Account</th><th scope="col" style="width: 30%; text-align: left; font-weight: 400; color: #5C5B57; padding: 8px 6px; border-bottom: 1px solid #ECEAE4">Reason</th><th scope="col" style="width: 11%; text-align: left; font-weight: 400; color: #5C5B57; padding: 8px 6px; border-bottom: 1px solid #ECEAE4">Score</th><th scope="col" style="width: 20%; text-align: left; font-weight: 400; color: #5C5B57; padding: 8px 6px; border-bottom: 1px solid #ECEAE4">Decision</th></tr></thead><tbody>
+<tr><th scope="row" style="text-align: left; font-weight: 400; color: #5C5B57; padding: 8px 6px; border-bottom: 1px solid #ECEAE4">01</th><td style="padding: 8px 6px; border-bottom: 1px solid #ECEAE4"><button type="button" data-pick="0" aria-pressed="true" style="border: 0; background: none; padding: 4px 0; text-align: left; line-height: 18px"><span style="font-weight: 500">Falcon Freight</span><br><span style="color: #5C5B57">Churned</span></button></td><td style="padding: 8px 6px; border-bottom: 1px solid #ECEAE4">Renewal pricing has changed</td><td style="padding: 8px 6px; border-bottom: 1px solid #ECEAE4"><span style="display: inline-block; padding: 4px 9px; border-radius: 999px; background: #FDF0D3; color: #6E4300; font-weight: 600">92</span></td><td style="padding: 8px 6px; border-bottom: 1px solid #ECEAE4"><span style="display: inline-flex; align-items: center; gap: 6px; padding: 5px 11px; border-radius: 999px; background: #000000; color: #FFFFFF; white-space: nowrap"><span style="width: 6px; height: 6px; border-radius: 999px; background: #F6A93B"></span>Call now</span></td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 400; color: #5C5B57; padding: 8px 6px; border-bottom: 1px solid #ECEAE4">02</th><td style="padding: 8px 6px; border-bottom: 1px solid #ECEAE4"><button type="button" data-pick="1" aria-pressed="false" style="border: 0; background: none; padding: 4px 0; text-align: left; line-height: 18px"><span style="font-weight: 500">Bridgeport Logistics</span><br><span style="color: #5C5B57">Lost deal</span></button></td><td style="padding: 8px 6px; border-bottom: 1px solid #ECEAE4">A new head of sales joined</td><td style="padding: 8px 6px; border-bottom: 1px solid #ECEAE4"><span style="display: inline-block; padding: 4px 9px; border-radius: 999px; background: #FDF0D3; color: #6E4300; font-weight: 600">91</span></td><td style="padding: 8px 6px; border-bottom: 1px solid #ECEAE4"><span style="display: inline-flex; align-items: center; gap: 6px; padding: 5px 11px; border-radius: 999px; background: #000000; color: #FFFFFF; white-space: nowrap"><span style="width: 6px; height: 6px; border-radius: 999px; background: #F6A93B"></span>Call now</span></td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 400; color: #5C5B57; padding: 8px 6px; border-bottom: 1px solid #ECEAE4">03</th><td style="padding: 8px 6px; border-bottom: 1px solid #ECEAE4"><button type="button" data-pick="2" aria-pressed="false" style="border: 0; background: none; padding: 4px 0; text-align: left; line-height: 18px"><span style="font-weight: 500">Northfield Clinics</span><br><span style="color: #5C5B57">Churned</span></button></td><td style="padding: 8px 6px; border-bottom: 1px solid #ECEAE4">Still in contract with a rival</td><td style="padding: 8px 6px; border-bottom: 1px solid #ECEAE4"><span style="display: inline-block; padding: 4px 9px; border-radius: 999px; background: #FDF0D3; color: #6E4300; font-weight: 600">88</span></td><td style="padding: 8px 6px; border-bottom: 1px solid #ECEAE4"><span style="display: inline-block; padding: 4px 11px; border-radius: 999px; border: 1px solid #DBD7CD">Wait</span></td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 400; color: #5C5B57; padding: 8px 6px; border-bottom: 1px solid #ECEAE4">04</th><td style="padding: 8px 6px; border-bottom: 1px solid #ECEAE4"><button type="button" data-pick="3" aria-pressed="false" style="border: 0; background: none; padding: 4px 0; text-align: left; line-height: 18px"><span style="font-weight: 500">Harbour Retail</span><br><span style="color: #5C5B57">Churned</span></button></td><td style="padding: 8px 6px; border-bottom: 1px solid #ECEAE4">Champion left</td><td style="padding: 8px 6px; border-bottom: 1px solid #ECEAE4"><span style="display: inline-block; padding: 4px 9px; border-radius: 999px; background: #FDF0D3; color: #6E4300; font-weight: 600">84</span></td><td style="padding: 8px 6px; border-bottom: 1px solid #ECEAE4"><span style="display: inline-flex; align-items: center; gap: 6px; padding: 5px 11px; border-radius: 999px; background: #000000; color: #FFFFFF; white-space: nowrap"><span style="width: 6px; height: 6px; border-radius: 999px; background: #F6A93B"></span>Call now</span></td></tr>
+</tbody></table></div></div>
+<div class="lift" style="align-self: flex-end; width: 82%; max-width: 430px; margin-top: -18px; background: #FFFFFF; border-radius: 24px; padding: 18px; display: flex; flex-direction: column; gap: 12px; font-size: 14px; line-height: 20px">
+<div style="display: flex; align-items: center; gap: 10px"><span class="orb" aria-hidden="true" style="flex: none; width: 28px; height: 28px; border-radius: 999px"></span><span style="font-weight: 600">Intellible</span><span style="color: #5C5B57">in Slack</span></div><div data-on="0"><div class="pop" style="display: flex; flex-direction: column; gap: 12px; min-height: 92px"><p style="margin: 0; padding: 8px 14px; background: #ECEAE4; border-radius: 14px; align-self: flex-end">Why did Falcon Freight leave?</p><p style="margin: 0">The price went up at renewal. You now have a plan that fits their size.</p></div></div><div data-on="1" hidden><div class="pop" style="display: flex; flex-direction: column; gap: 12px; min-height: 92px"><p style="margin: 0; padding: 8px 14px; background: #ECEAE4; border-radius: 14px; align-self: flex-end">Why did we lose Bridgeport Logistics?</p><p style="margin: 0">They chose a cheaper rival. That rival has raised its prices since then.</p></div></div><div data-on="2" hidden><div class="pop" style="display: flex; flex-direction: column; gap: 12px; min-height: 92px"><p style="margin: 0; padding: 8px 14px; background: #ECEAE4; border-radius: 14px; align-self: flex-end">Why did Northfield Clinics leave?</p><p style="margin: 0">They needed reporting across all their branches. You've built it since; wait for their rival contract to end.</p></div></div><div data-on="3" hidden><div class="pop" style="display: flex; flex-direction: column; gap: 12px; min-height: 92px"><p style="margin: 0; padding: 8px 14px; background: #ECEAE4; border-radius: 14px; align-self: flex-end">Why did Harbour Retail leave?</p><p style="margin: 0">Their champion left the company, and the account went with them.</p></div></div>
+<div aria-hidden="true" style="display: flex; align-items: center; justify-content: space-between; gap: 8px; border: 1px solid #E4E1D8; border-radius: 999px; padding: 5px 5px 5px 16px; color: #5C5B57"><span><span data-typed>Why do we lose to cheaper rivals?</span><span class="caret" style="display: inline-block; width: 1px; height: 14px; background: #000000; vertical-align: -2px; margin-left: 1px"></span></span><span style="flex: none; width: 40px; height: 30px; border-radius: 999px; background: #000000; display: inline-flex; align-items: center; justify-content: center"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#FFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"></path></svg></span></div>
+</div></div></div>
+</div></section>
+<section style="padding: 0 24px"><div style="max-width: 1296px; margin: 0 auto; border-top: 1px solid #E4E1D8; padding: 48px 0; display: flex; flex-direction: column; gap: 30px">
+<h2 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 300; font-size: 42px; line-height: 1.05; letter-spacing: -0.03em; max-width: 900px">Your CRM knows you lost. It has no idea why.</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 14px"><div class="card" style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; border-radius: 28px; padding: 24px 24px 30px; display: flex; flex-direction: column; gap: 14px; background: #F2F1ED"><span style="flex: none; width: 44px; height: 44px; border-radius: 999px; background: #E4E1D8; display: inline-flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h8l8 8-8 8-8-8z"></path><circle cx="8.5" cy="8.5" r="1"></circle></svg></span><h3 style="margin: 8px 0 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: 22px; line-height: 1.12; letter-spacing: -0.02em">“Price” is doing a lot of heavy lifting</h3><p style="margin: 0; color: #5C5B57; font-size: 15px">Reps pick a lost reason from a dropdown at 6pm on a Friday; nobody in the room believes it.</p></div><div class="card" style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; border-radius: 28px; padding: 24px 24px 30px; display: flex; flex-direction: column; gap: 14px; background: #F2F1ED"><span style="flex: none; width: 44px; height: 44px; border-radius: 999px; background: #E4E1D8; display: inline-flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"></rect><path d="M4 7l8 6 8-6"></path></svg></span><h3 style="margin: 8px 0 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: 22px; line-height: 1.12; letter-spacing: -0.02em">Churn arrives like a surprise party nobody asked for</h3><p style="margin: 0; color: #5C5B57; font-size: 15px">The warning signs have been sitting in your data for months, quietly waving.</p></div><div class="card" style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; border-radius: 28px; padding: 24px 24px 30px; display: flex; flex-direction: column; gap: 14px; background: #F2F1ED"><span style="flex: none; width: 44px; height: 44px; border-radius: 999px; background: #E4E1D8; display: inline-flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A15 15 0 0 1 4 5a1 1 0 0 1 1-1z"></path></svg></span><h3 style="margin: 8px 0 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: 22px; line-height: 1.12; letter-spacing: -0.02em">Nobody goes back for the ones that got away</h3><p style="margin: 0; color: #5C5B57; font-size: 15px">Some of them would say yes today; nobody has picked up the phone to find out.</p></div></div>
+</div></section>
+<section style="padding: 0 24px"><div style="max-width: 1296px; margin: 0 auto; border-top: 1px solid #E4E1D8; padding: 48px 0; display: flex; flex-direction: column; gap: 30px">
+<div style="display: flex; flex-wrap: wrap; gap: 24px"><div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 20px"><span style="align-self: flex-start; font-size: 14px; line-height: 20px; padding: 8px 16px; border-radius: 999px; background: #F2F1ED">How it works</span><h2 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 300; font-size: 42px; line-height: 1.05; letter-spacing: -0.03em; max-width: 360px">Two answers your team has been guessing at</h2><p style="margin: 0; max-width: 300px; color: #5C5B57">Why you lose, and who's worth going back to. Everything else is noise.</p></div>
+<div style="flex: 3 1 800px; min-width: 0; display: flex; flex-wrap: wrap; gap: 20px"><a class="peek" href="/loss-intelligence" style="flex: 1 1 260px; min-width: 0; text-decoration: none; display: flex; flex-direction: column; gap: 18px"><span class="g-t1 tile" style="display: block; position: relative; height: 392px; border-radius: 28px; overflow: hidden"><canvas data-flow="t1" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block"></canvas><span style="position: absolute; inset: 0; padding: 20px; display: flex; flex-direction: column; justify-content: center; gap: 10px; font-size: 14px; line-height: 20px"><span class="glass float2" style="border-radius: 24px; padding: 18px; display: flex; flex-direction: column; gap: 14px"><span class="orb" aria-hidden="true" style="flex: none; width: 28px; height: 28px; border-radius: 999px"></span><span style="align-self: flex-end; background: #FFFFFF; border-radius: 16px; padding: 8px 14px">Why did Falcon Freight leave?</span><span>The price went up at renewal.</span></span><span style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: -20px; justify-content: flex-end; position: relative"><span class="gl" style="padding: 8px 14px; border-radius: 999px; background: rgba(255,255,255,0.92); color: #000000">See the proof</span><span class="gl" style="padding: 8px 14px; border-radius: 999px; background: #000000; color: #FFFFFF">Next step</span></span></span></span><span style="display: flex; justify-content: space-between; align-items: flex-start; gap: 16px"><span><span style="font-size: 17px; line-height: 24px; font-weight: 500">Ask why</span><br><span style="color: #5C5B57; font-size: 15px">Interrogate it yourself</span></span><span class="arrow" aria-hidden="true" style="flex: none; width: 40px; height: 40px; border-radius: 999px; background: #F2F1ED; display: inline-flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></a><a class="peek" href="/winnable-list" style="flex: 1 1 260px; min-width: 0; text-decoration: none; display: flex; flex-direction: column; gap: 18px"><span class="g-t2 tile" style="display: block; position: relative; height: 392px; border-radius: 28px; overflow: hidden"><canvas data-flow="t2" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block"></canvas><span style="position: absolute; inset: 0; padding: 20px; display: flex; flex-direction: column; justify-content: center; gap: 10px; font-size: 14px; line-height: 20px"><span class="float" style="display: flex; flex-direction: column; gap: 10px"><span class="glass" style="border-radius: 18px; padding: 13px 14px; display: flex; justify-content: space-between; align-items: center; gap: 8px; width: 100%; align-self: center; box-sizing: border-box"><span style="font-weight: 500">Falcon Freight</span><span style="padding: 3px 10px; border-radius: 999px; background: #F6C667; font-weight: 600; color: #000000">92</span></span><span class="glass" style="border-radius: 18px; padding: 13px 14px; display: flex; justify-content: space-between; align-items: center; gap: 8px; width: 94%; align-self: center; box-sizing: border-box"><span style="font-weight: 500">Bridgeport Logistics</span><span style="padding: 3px 10px; border-radius: 999px; background: #F8D48A; font-weight: 600; color: #000000">91</span></span><span class="glass" style="border-radius: 18px; padding: 13px 14px; display: flex; justify-content: space-between; align-items: center; gap: 8px; width: 88%; align-self: center; box-sizing: border-box"><span style="font-weight: 500">Harbour Retail</span><span style="padding: 3px 10px; border-radius: 999px; background: #FBE5B8; font-weight: 600; color: #000000">84</span></span></span><span class="gl" style="align-self: flex-end; padding: 9px 16px; border-radius: 999px; background: #000000; color: #FFFFFF; display: inline-flex; gap: 8px; align-items: center"><span style="width: 8px; height: 8px; border-radius: 999px; background: #F6A93B"></span>Call now</span></span></span><span style="display: flex; justify-content: space-between; align-items: flex-start; gap: 16px"><span><span style="font-size: 17px; line-height: 24px; font-weight: 500">See who to call</span><br><span style="color: #5C5B57; font-size: 15px">Open a sample list</span></span><span class="arrow" aria-hidden="true" style="flex: none; width: 40px; height: 40px; border-radius: 999px; background: #F2F1ED; display: inline-flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></a><a class="peek" href="/winnable-list" style="flex: 1 1 260px; min-width: 0; text-decoration: none; display: flex; flex-direction: column; gap: 18px"><span class="g-t3 tile" style="display: block; position: relative; height: 392px; border-radius: 28px; overflow: hidden"><canvas data-flow="t3" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block"></canvas><span style="position: absolute; inset: 0; padding: 20px; display: flex; flex-direction: column; justify-content: center; gap: 10px; font-size: 14px; line-height: 20px"><span class="glass" style="align-self: flex-end; padding: 8px 14px; border-radius: 999px">Left over the renewal price</span><span class="glass" style="align-self: center; padding: 6px 14px; border-radius: 999px">What changed since</span><span class="glass float2" style="border-radius: 24px; padding: 18px; display: flex; flex-direction: column; gap: 12px"><span class="orb" aria-hidden="true" style="flex: none; width: 28px; height: 28px; border-radius: 999px"></span><span>You now have a plan that fits their size. Open with:</span><span style="background: #FFFFFF; border-radius: 16px; padding: 10px 14px">“We now have a plan that fits your size better.”</span></span></span></span><span style="display: flex; justify-content: space-between; align-items: flex-start; gap: 16px"><span><span style="font-size: 17px; line-height: 24px; font-weight: 500">Know what to say</span><br><span style="color: #5C5B57; font-size: 15px">Read the opening lines</span></span><span class="arrow" aria-hidden="true" style="flex: none; width: 40px; height: 40px; border-radius: 999px; background: #F2F1ED; display: inline-flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></a></div></div>
+</div></section>
+<section style="padding: 0 24px"><div style="max-width: 1296px; margin: 0 auto; border-top: 1px solid #E4E1D8; padding: 48px 0; display: flex; flex-direction: column; gap: 30px">
+<h2 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 300; font-size: 42px; line-height: 1.05; letter-spacing: -0.03em; max-width: 760px">Who's asking?</h2><div style="display: flex; flex-wrap: wrap; gap: 40px"><div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column"><button type="button" class="tab" data-team="0" aria-pressed="true" style="border: 0; border-bottom: 1px solid #E4E1D8; background: none; padding: 0; min-height: 76px; display: flex; align-items: center; justify-content: space-between; text-align: left; font-family: Fraunces, Georgia, serif; font-weight: 300; font-size: 30px; line-height: 1.1; letter-spacing: -0.025em"><span>Sales</span><span class="go"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></button><button type="button" class="tab" data-team="1" aria-pressed="false" style="border: 0; border-bottom: 1px solid #E4E1D8; background: none; padding: 0; min-height: 76px; display: flex; align-items: center; justify-content: space-between; text-align: left; font-family: Fraunces, Georgia, serif; font-weight: 300; font-size: 30px; line-height: 1.1; letter-spacing: -0.025em"><span>Leadership</span><span class="go"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></button><button type="button" class="tab" data-team="2" aria-pressed="false" style="border: 0; border-bottom: 1px solid #E4E1D8; background: none; padding: 0; min-height: 76px; display: flex; align-items: center; justify-content: space-between; text-align: left; font-family: Fraunces, Georgia, serif; font-weight: 300; font-size: 30px; line-height: 1.1; letter-spacing: -0.025em"><span>Customer success</span><span class="go"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></button><button type="button" class="tab" data-team="3" aria-pressed="false" style="border: 0; border-bottom: 1px solid #E4E1D8; background: none; padding: 0; min-height: 76px; display: flex; align-items: center; justify-content: space-between; text-align: left; font-family: Fraunces, Georgia, serif; font-weight: 300; font-size: 30px; line-height: 1.1; letter-spacing: -0.025em"><span>Product</span><span class="go"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></button></div><div style="flex: 2 1 620px; min-width: 0"><div data-tm="0"><div class="pop" style="min-height: 306px; box-sizing: border-box; background: #F2F1ED; border-radius: 32px; padding: 32px; display: flex; flex-wrap: wrap; gap: 28px; align-items: stretch"><div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 24px"><div style="display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: 30px; line-height: 1.12; letter-spacing: -0.025em">Walk into every win-back call with a reason</h3><p style="margin: 0; color: #5C5B57">Every account comes with why you lost it and the line to open with.</p></div><a class="peek" href="/winnable-list" style="align-self: flex-start; text-decoration: none; display: inline-flex; align-items: center; gap: 12px; min-height: 44px; font-size: 16px; font-weight: 500">See the opening lines<span class="arrow" aria-hidden="true" style="flex: none; width: 36px; height: 36px; border-radius: 999px; background: #FFFFFF; display: inline-flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a></div><div style="flex: 1 1 240px; min-width: 0; display: flex; align-items: center; justify-content: center"><div style="background: #FFFFFF; border-radius: 22px; padding: 22px; width: 100%; max-width: 270px; box-sizing: border-box; display: flex; flex-direction: column; gap: 10px; font-size: 15px; line-height: 22px"><span style="font-weight: 600">Falcon Freight</span><span>Open with the new plan that fits their size</span></div></div></div></div><div data-tm="1" hidden><div class="pop" style="min-height: 306px; box-sizing: border-box; background: #F2F1ED; border-radius: 32px; padding: 32px; display: flex; flex-wrap: wrap; gap: 28px; align-items: stretch"><div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 24px"><div style="display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: 30px; line-height: 1.12; letter-spacing: -0.025em">Stop arguing about why the quarter slipped</h3><p style="margin: 0; color: #5C5B57">The pattern behind the losses, with the deals to prove it.</p></div><a class="peek" href="/loss-intelligence" style="align-self: flex-start; text-decoration: none; display: inline-flex; align-items: center; gap: 12px; min-height: 44px; font-size: 16px; font-weight: 500">Ask it a question<span class="arrow" aria-hidden="true" style="flex: none; width: 36px; height: 36px; border-radius: 999px; background: #FFFFFF; display: inline-flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a></div><div style="flex: 1 1 240px; min-width: 0; display: flex; align-items: center; justify-content: center"><div style="background: #FFFFFF; border-radius: 22px; padding: 22px; width: 100%; max-width: 270px; box-sizing: border-box; display: flex; flex-direction: column; gap: 10px; font-size: 15px; line-height: 22px"><span style="font-weight: 600">Why we lose</span><span style="display: flex; align-items: center; gap: 8px"><span style="width: 84px; height: 8px; border-radius: 999px; background: #000000"></span>Price</span><span style="display: flex; align-items: center; gap: 8px"><span style="width: 56px; height: 8px; border-radius: 999px; background: #D9623F"></span>Missing feature</span><span style="display: flex; align-items: center; gap: 8px"><span style="width: 34px; height: 8px; border-radius: 999px; background: #F0A030"></span>Champion left</span></div></div></div></div><div data-tm="2" hidden><div class="pop" style="min-height: 306px; box-sizing: border-box; background: #F2F1ED; border-radius: 32px; padding: 32px; display: flex; flex-wrap: wrap; gap: 28px; align-items: stretch"><div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 24px"><div style="display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: 30px; line-height: 1.12; letter-spacing: -0.025em">Spot the customers who left without telling you</h3><p style="margin: 0; color: #5C5B57">They're paying; they're just not there.</p></div><a class="peek" href="/integrations" style="align-self: flex-start; text-decoration: none; display: inline-flex; align-items: center; gap: 12px; min-height: 44px; font-size: 16px; font-weight: 500">Connect product usage<span class="arrow" aria-hidden="true" style="flex: none; width: 36px; height: 36px; border-radius: 999px; background: #FFFFFF; display: inline-flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a></div><div style="flex: 1 1 240px; min-width: 0; display: flex; align-items: center; justify-content: center"><div style="background: #FFFFFF; border-radius: 22px; padding: 22px; width: 100%; max-width: 270px; box-sizing: border-box; display: flex; flex-direction: column; gap: 10px; font-size: 15px; line-height: 22px"><span style="display: flex; justify-content: space-between; gap: 10px"><span>Invoices</span><span style="font-weight: 600">Still paid</span></span><span style="display: flex; justify-content: space-between; gap: 10px"><span>Logins</span><span style="font-weight: 600; color: #A23416">Stopped</span></span></div></div></div></div><div data-tm="3" hidden><div class="pop" style="min-height: 306px; box-sizing: border-box; background: #F2F1ED; border-radius: 32px; padding: 32px; display: flex; flex-wrap: wrap; gap: 28px; align-items: stretch"><div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 24px"><div style="display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: 30px; line-height: 1.12; letter-spacing: -0.025em">Put a price tag on missing features</h3><p style="margin: 0; color: #5C5B57">See the money riding on every feature you never built.</p></div><a class="peek" href="/loss-intelligence" style="align-self: flex-start; text-decoration: none; display: inline-flex; align-items: center; gap: 12px; min-height: 44px; font-size: 16px; font-weight: 500">Ask what it costs you<span class="arrow" aria-hidden="true" style="flex: none; width: 36px; height: 36px; border-radius: 999px; background: #FFFFFF; display: inline-flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a></div><div style="flex: 1 1 240px; min-width: 0; display: flex; align-items: center; justify-content: center"><div style="background: #FFFFFF; border-radius: 22px; padding: 22px; width: 100%; max-width: 270px; box-sizing: border-box; display: flex; flex-direction: column; gap: 10px; font-size: 15px; line-height: 22px"><span>Reporting across branches</span><span style="font-family: Fraunces, Georgia, serif; font-size: 26px; line-height: 30px">$62,000 a year</span></div></div></div></div></div></div>
+</div></section>
+<section style="padding: 20px 24px 40px"><div style="max-width: 1296px; margin: 0 auto"><div class="g-video tile" style="position: relative; border-radius: 32px; overflow: hidden; min-height: 440px; display: flex; align-items: center; justify-content: center"><canvas data-flow="video" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block"></canvas><div class="glass" style="position: relative; margin: 24px 20px; border-radius: 999px; padding: 12px 28px 12px 12px; display: flex; align-items: center; gap: 16px"><span style="flex: none; width: 60px; height: 60px; border-radius: 999px; background: #FFFFFF; display: inline-flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5l11 7-11 7z" fill="#000"></path></svg></span><span><span style="font-weight: 500">See it in two minutes</span><br><span style="font-size: 14px; color: #45443F">Demo video coming soon</span></span></div></div></div></section>
+<section style="padding: 0 24px"><div style="max-width: 1296px; margin: 0 auto; border-top: 1px solid #E4E1D8; padding: 48px 0; display: flex; flex-direction: column; gap: 30px">
+<div style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: space-between; align-items: flex-end"><h2 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 300; font-size: 42px; line-height: 1.05; letter-spacing: -0.03em; max-width: 760px">Works with the tools you already use</h2><a class="peek" href="/integrations" style="align-self: flex-start; text-decoration: none; display: inline-flex; align-items: center; gap: 12px; min-height: 44px; font-size: 16px; font-weight: 500">See how setup works<span class="arrow" aria-hidden="true" style="flex: none; width: 36px; height: 36px; border-radius: 999px; background: #F2F1ED; display: inline-flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a></div>
+<div style="display: flex; flex-direction: column; gap: 14px"><div style="display: flex; flex-wrap: wrap; gap: 14px"><div class="card" style="flex: 1 1 130px; min-width: 0; min-height: 142px; box-sizing: border-box; border-radius: 28px; background: #F2F1ED; padding: 20px 10px 16px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; font-size: 14px; line-height: 18px; text-align: center"><img decoding="async" src="/assets/v3/hubspot.svg" alt="" style="width: 48px; height: 48px; object-fit: contain"><span>HubSpot</span></div><div class="card" style="flex: 1 1 130px; min-width: 0; min-height: 142px; box-sizing: border-box; border-radius: 28px; background: #F2F1ED; padding: 20px 10px 16px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; font-size: 14px; line-height: 18px; text-align: center"><img decoding="async" src="/assets/v3/slack.svg" alt="" style="width: 48px; height: 48px; object-fit: contain"><span>Slack</span></div><div class="card" style="flex: 1 1 130px; min-width: 0; min-height: 142px; box-sizing: border-box; border-radius: 28px; background: #F2F1ED; padding: 20px 10px 16px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; font-size: 14px; line-height: 18px; text-align: center"><img decoding="async" src="/assets/v3/bigquery.svg" alt="" style="width: 48px; height: 48px; object-fit: contain"><span>BigQuery</span></div><div class="card" style="flex: 1 1 130px; min-width: 0; min-height: 142px; box-sizing: border-box; border-radius: 28px; background: #F2F1ED; padding: 20px 10px 16px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; font-size: 14px; line-height: 18px; text-align: center"><img decoding="async" src="/assets/v3/snowflake.svg" alt="" style="width: 48px; height: 48px; object-fit: contain"><span>Snowflake</span></div><div class="card" style="flex: 1 1 130px; min-width: 0; min-height: 142px; box-sizing: border-box; border-radius: 28px; background: #F2F1ED; padding: 20px 10px 16px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; font-size: 14px; line-height: 18px; text-align: center"><img decoding="async" src="/assets/v3/posthog.svg" alt="" style="width: 48px; height: 48px; object-fit: contain"><span>PostHog</span></div><div class="card" style="flex: 1 1 130px; min-width: 0; min-height: 142px; box-sizing: border-box; border-radius: 28px; background: #F2F1ED; padding: 20px 10px 16px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; font-size: 14px; line-height: 18px; text-align: center"><img decoding="async" src="/assets/v3/mixpanel.svg" alt="" style="width: 48px; height: 48px; object-fit: contain"><span>Mixpanel</span></div><div class="card" style="flex: 1 1 130px; min-width: 0; min-height: 142px; box-sizing: border-box; border-radius: 28px; background: #F2F1ED; padding: 20px 10px 16px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; font-size: 14px; line-height: 18px; text-align: center"><img decoding="async" src="/assets/v3/excel.svg" alt="" style="width: 48px; height: 48px; object-fit: contain"><span>Excel</span></div><div class="card" style="flex: 1 1 130px; min-width: 0; min-height: 142px; box-sizing: border-box; border-radius: 28px; background: #F2F1ED; padding: 20px 10px 16px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; font-size: 14px; line-height: 18px; text-align: center"><svg width="44" height="48" viewBox="0 0 44 48" fill="none" aria-hidden="true"><path d="M8 3h19l11 11v28a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3z" fill="#FFFFFF" stroke="#000000" stroke-width="2"></path><path d="M27 3v11h11M12 24h20M12 31h20M12 38h20M20 20v22" stroke="#000000" stroke-width="2"></path></svg><span>CSV</span></div></div><div style="display: flex; flex-wrap: wrap; gap: 14px"><div style="flex: 1 1 200px; min-width: 0; box-sizing: border-box; border: 1px solid #E4E1D8; border-radius: 22px; min-height: 76px; padding: 12px 18px; display: flex; align-items: center; gap: 14px; font-size: 14px; line-height: 19px"><img decoding="async" src="/assets/v3/salesforce.svg" alt="" style="width: 52px; height: 34px; object-fit: contain"><span>Salesforce<br><span style="font-size: 12px; color: #5C5B57">Coming soon</span></span></div><div style="flex: 1 1 200px; min-width: 0; box-sizing: border-box; border: 1px solid #E4E1D8; border-radius: 22px; min-height: 76px; padding: 12px 18px; display: flex; align-items: center; gap: 14px; font-size: 14px; line-height: 19px"><img decoding="async" src="/assets/v3/pipedrive.svg" alt="" style="width: 72px; height: 34px; object-fit: contain"><span>Pipedrive<br><span style="font-size: 12px; color: #5C5B57">Coming soon</span></span></div><div style="flex: 1 1 200px; min-width: 0; box-sizing: border-box; border: 1px solid #E4E1D8; border-radius: 22px; min-height: 76px; padding: 12px 18px; display: flex; align-items: center; gap: 14px; font-size: 14px; line-height: 19px"><img decoding="async" src="/assets/v3/zoho.svg" alt="" style="width: 56px; height: 34px; object-fit: contain"><span>Zoho<br><span style="font-size: 12px; color: #5C5B57">Coming soon</span></span></div><div style="flex: 1 1 200px; min-width: 0; box-sizing: border-box; border: 1px solid #E4E1D8; border-radius: 22px; min-height: 76px; padding: 12px 18px; display: flex; align-items: center; gap: 14px; font-size: 14px; line-height: 19px"><img decoding="async" src="/assets/v3/monday.svg" alt="" style="width: 40px; height: 34px; object-fit: contain"><span>monday.com<br><span style="font-size: 12px; color: #5C5B57">Coming soon</span></span></div><div style="flex: 1 1 200px; min-width: 0; box-sizing: border-box; border: 1px solid #E4E1D8; border-radius: 22px; min-height: 76px; padding: 12px 18px; display: flex; align-items: center; gap: 14px; font-size: 14px; line-height: 19px"><img decoding="async" src="/assets/v3/odoo.svg" alt="" style="width: 46px; height: 34px; object-fit: contain"><span>Odoo<br><span style="font-size: 12px; color: #5C5B57">Coming soon</span></span></div></div></div>
+</div></section>
+<section style="padding: 0 24px"><div style="max-width: 1296px; margin: 0 auto; border-top: 1px solid #E4E1D8; padding: 48px 0; display: flex; flex-direction: column; gap: 30px">
+<div style="display: flex; flex-wrap: wrap; gap: 14px"><a class="peek card" href="/pricing" style="flex: 1 1 440px; min-width: 0; box-sizing: border-box; min-height: 270px; text-decoration: none; background: #F2F1ED; border-radius: 32px; padding: 30px; display: flex; flex-direction: column; justify-content: space-between; gap: 30px"><span style="display: flex; justify-content: space-between; align-items: center; color: #5C5B57; font-size: 14px">Pricing<span class="arrow" aria-hidden="true" style="flex: none; width: 40px; height: 40px; border-radius: 999px; background: #FFFFFF; display: inline-flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span><span style="display: flex; flex-direction: column; gap: 10px"><span style="font-family: Fraunces, Georgia, serif; font-weight: 300; font-size: 84px; line-height: 1.02; letter-spacing: -0.035em">$599</span><span style="color: #5C5B57">One month, paid once, excl. VAT. See what that buys you.</span></span></a><a class="peek card" href="/security" style="flex: 1 1 440px; min-width: 0; box-sizing: border-box; min-height: 270px; text-decoration: none; background: #F2F1ED; border-radius: 32px; padding: 30px; display: flex; flex-direction: column; justify-content: space-between; gap: 30px"><span style="display: flex; justify-content: space-between; align-items: center; color: #5C5B57; font-size: 14px">Security<span class="arrow" aria-hidden="true" style="flex: none; width: 40px; height: 40px; border-radius: 999px; background: #FFFFFF; display: inline-flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span><span style="display: flex; flex-direction: column; gap: 10px"><span style="font-family: Fraunces, Georgia, serif; font-weight: 300; font-size: 46px; line-height: 1.02; letter-spacing: -0.035em">What can it actually touch?</span><span style="color: #5C5B57">Less than you think. Read the six promises.</span></span></a></div>
+</div></section>
+<div class="fade2"><section id="book" style="padding: 0 24px; overflow: clip"><div style="position: relative; max-width: 1296px; margin: 0 auto; padding: 56px 0 70px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px"><div aria-hidden="true" style="position: absolute; inset: 0"><div class="float" style="position: absolute; left: 9%; top: 70px; width: 46px; height: 46px"><div class="dead" style="width: 100%; height: 100%; border-radius: 999px"></div></div><div class="float2" style="position: absolute; left: 14%; top: 190px; width: 64px; height: 64px"><div class="orb" style="width: 100%; height: 100%; border-radius: 999px"></div><span class="glass" style="position: absolute; left: 50%; top: calc(100% + 8px); transform: translateX(-50%); white-space: nowrap; font-size: 13px; line-height: 18px; padding: 5px 12px; border-radius: 999px">Falcon Freight · 92</span></div><div class="float2" style="position: absolute; left: 5%; top: 330px; width: 30px; height: 30px"><div class="dead" style="width: 100%; height: 100%; border-radius: 999px"></div></div><div class="float" style="position: absolute; left: 29%; top: 60px; width: 26px; height: 26px"><div class="dead" style="width: 100%; height: 100%; border-radius: 999px"></div></div><div class="float2" style="position: absolute; left: 68%; top: 50px; width: 34px; height: 34px"><div class="dead" style="width: 100%; height: 100%; border-radius: 999px"></div></div><div class="float" style="position: absolute; left: 77%; top: 190px; width: 72px; height: 72px"><div class="orb" style="width: 100%; height: 100%; border-radius: 999px"></div><span class="glass" style="position: absolute; left: 50%; top: calc(100% + 8px); transform: translateX(-50%); white-space: nowrap; font-size: 13px; line-height: 18px; padding: 5px 12px; border-radius: 999px">Bridgeport · 91</span></div><div class="float2" style="position: absolute; left: 90%; top: 90px; width: 40px; height: 40px"><div class="dead" style="width: 100%; height: 100%; border-radius: 999px"></div></div><div class="float" style="position: absolute; left: 91%; top: 320px; width: 52px; height: 52px"><div class="orb" style="width: 100%; height: 100%; border-radius: 999px"></div><span class="glass" style="position: absolute; left: 50%; top: calc(100% + 8px); transform: translateX(-50%); white-space: nowrap; font-size: 13px; line-height: 18px; padding: 5px 12px; border-radius: 999px">Harbour · 84</span></div><div class="float" style="position: absolute; left: 66%; top: 300px; width: 22px; height: 22px"><div class="dead" style="width: 100%; height: 100%; border-radius: 999px"></div></div></div>
+<div class="planet g-hero" aria-hidden="true" style="position: relative; width: 290px; height: 290px; border-radius: 999px; overflow: hidden"><canvas data-flow="hero" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block"></canvas><div class="shade" style="position: absolute; inset: 0; border-radius: 999px"></div></div>
+<div class="glass" style="position: relative; margin-top: -110px; border-radius: 32px; padding: 36px 40px; max-width: 640px; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; gap: 16px"><h2 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 300; font-size: 42px; line-height: 1.05; letter-spacing: -0.03em; max-width: 560px">Most of them are gone. A few are still glowing.</h2><p style="margin: 0; color: #45443F; max-width: 460px">Book a call and we'll show you which ones, using a sample B2B company.</p><div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center"><a class="btn" href="https://calendly.com/vikrant-intellible/30min" style="text-decoration: none; display: inline-flex; align-items: center; gap: 10px; min-height: 44px; box-sizing: border-box; padding: 0 22px; border-radius: 999px; font-size: 15px; background: #000000; color: #FFFFFF"><span style="width: 8px; height: 8px; border-radius: 999px; background: #F6A93B"></span>Book a call</a><a class="btn" href="/pricing#faq" style="text-decoration: none; display: inline-flex; align-items: center; gap: 10px; min-height: 44px; box-sizing: border-box; padding: 0 22px; border-radius: 999px; font-size: 15px; background: #FFFFFF; color: #000000; border: 1px solid #DBD7CD">Read the FAQ</a></div></div></div></section></div>
+</main>
+<footer class="foot" style="padding: 48px 24px 28px"><div style="max-width: 1296px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px"><div style="display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between"><div style="max-width: 340px; display: flex; flex-direction: column; gap: 14px"><span class="wordmark" style="font-size: 17px; line-height: 26px; font-weight: 600; letter-spacing: 0.32em; color: #010001">INTELLIBLE</span><p style="margin: 0; color: #5C5B57; font-size: 15px">Intellible shows B2B companies why they lose deals and customers, and which ones are worth winning back.</p></div><div style="display: flex; flex-wrap: wrap; gap: 40px 56px; font-size: 15px"><div style="display: flex; flex-direction: column; gap: 12px"><p style="margin: 0; color: #5C5B57">Product</p><a href="/loss-intelligence" style="text-decoration: none">Loss &amp; Churn Intelligence</a><a href="/winnable-list" style="text-decoration: none">Winnable List</a><a href="/integrations" style="text-decoration: none">Integrations</a><a href="/pricing" style="text-decoration: none">Pricing</a></div><div style="display: flex; flex-direction: column; gap: 12px"><p style="margin: 0; color: #5C5B57">Learn</p><a href="/win-back-intelligence" style="text-decoration: none">Guides</a><a href="/glossary" style="text-decoration: none">Glossary</a><a href="/llms.txt" style="text-decoration: none">AI view</a></div><div style="display: flex; flex-direction: column; gap: 12px"><p style="margin: 0; color: #5C5B57">Company</p><a href="/about" style="text-decoration: none">About</a><a href="https://www.linkedin.com/company/intellible/" style="text-decoration: none">LinkedIn</a><a href="/security" style="text-decoration: none">Security</a></div><div style="display: flex; flex-direction: column; gap: 12px"><p style="margin: 0; color: #5C5B57">Legal</p><a href="/privacy" style="text-decoration: none">Privacy</a><button type="button" data-cookie-settings style="border: 0; background: none; padding: 0; text-align: left">Cookie settings</button></div></div></div><div style="border-top: 1px solid #E4E1D8; padding-top: 24px; font-size: 14px; color: #5C5B57">vikrant@intellible.io · © 2026 Intellible, Dubai</div></div></footer>
+</div>
 </body>
 </html>
