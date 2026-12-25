@@ -123,21 +123,31 @@
 <h2 id="client-data">Client data and connected tools</h2>
 <p>Clients share data with us in one of two ways: by sending us files, or by signing in to their own tools through our connector. Either way, it is handled under each client's agreement and as described here.</p>
 <h3 id="what-the-connector-reads">What the connector reads</h3>
-<p>Before anything is read, the client sees the list of fields we will read and why, and approves it. Access is read only: we never create, change or delete anything in a connected tool.</p>
+<p>Access is read only: we never create, change or delete anything in a connected tool. What the client approves depends on the tool:</p>
 <ul>
-<li><strong>CRM</strong> (HubSpot today; direct connections for other CRMs such as Salesforce and Pipedrive are coming soon): deals, the companies on them, how deals moved through the pipeline, notes, logged emails and support tickets, and a few details about the contacts on those deals: name, job title, email address, phone number and whether they asked not to be contacted.</li>
+<li><strong>CRM:</strong> we first read the names of the fields and a sample of records, to find the right fields. The client then sees the list of fields we will use and why, and approves it before we read the rest.</li>
+<li><strong>Jira:</strong> the client chooses the Jira site and approves view-only access on Atlassian's own screen. Reading starts then.</li>
+<li><strong>Data warehouse and product analytics:</strong> the client confirms which action we count before we use it.</li>
+</ul>
+<p>What we read:</p>
+<ul>
+<li><strong>CRM</strong> (HubSpot today; direct connections for other CRMs such as Salesforce and Pipedrive are coming soon): deals, companies, how deals moved through the pipeline, notes, logged emails and support tickets. For the contacts in the CRM: name, job title, email address, the company they belong to and whether they asked not to be contacted. For the client's own team: the names and work emails of the people who own those records.</li>
+<li><strong>Jira</strong>: issues that are about one of the client's customers, with their title, description, priority, status and dates, and which customer they concern. Issues that don't point to a customer are not saved. If a customer raised the issue, we keep only the company part of their email address (the part after the @), never the address itself.</li>
 <li><strong>Data warehouse and product analytics</strong> (Google BigQuery, Snowflake, PostHog, Mixpanel): a monthly count per account of one action that shows the product is in use, for example payroll runs. We receive totals only, never individual events or the people behind them.</li>
 <li><strong>Slack</strong>: only the messages people send to Intellible. We never read channel history.</li>
 </ul>
-<p>We never access Gmail or anyone's inbox. Emails are read only if they are already logged in the CRM and the client allows it. Emails and support tickets are read only for deals and accounts that were lost or ended, and only from a set period before that happened.</p>
+<p>We never access Gmail or anyone's inbox. Emails are read only if they are already logged in the CRM and the client allows it. Unless we agree otherwise with the client, we read notes, emails and Jira issues from the last two years, and all support tickets in the CRM.</p>
+<p>This covers current customers and open deals as well as lost ones, because we compare them. If customers who stayed had the same problem just as often, it probably isn't why others left.</p>
 <h3 id="how-we-use-it">How we use it</h3>
 <p>Only to provide Intellible's service to that client: working out why deals and accounts were lost, what has changed since, and which are worth approaching again. We do not sell client data, use it for advertising, or share it with other clients.</p>
 <ul>
-<li><strong>Reading notes and emails:</strong> to work out why a deal or account was lost, an AI model reads the relevant notes, emails and tickets. They are sent to AI model providers through OpenRouter for that purpose only.</li>
-<li><strong>Checking what has changed:</strong> we search public news and websites for each company using its name and website, through Tavily. No other client data is included in those searches.</li>
+<li><strong>Reading notes, emails and tickets:</strong> to work out why deals and accounts were lost, and to prepare suggestions for approaching them again, AI models read the relevant notes, emails, support tickets and Jira issues, and facts about the account. They are sent to AI model providers through OpenRouter, for that purpose only.</li>
+<li><strong>Answering questions in Slack:</strong> a question typed to Intellible, with earlier questions from the same conversation, is sent to Anthropic, whose AI works out what is being asked. The client's CRM data is not sent with it.</li>
+<li><strong>Checking what has changed:</strong> we search public news and websites for each company using its name and website, and the name of the provider it moved to where we know it, through Tavily. No other client data is included in those searches.</li>
 </ul>
 <h3 id="where-it-is-stored">Where it is stored</h3>
-<p>Client data is stored in our database, hosted by Supabase. While data moves from a connected tool to our database, our integration provider Nango holds an encrypted temporary copy, hosted in the United States, which it removes within 30 days of its last update.</p>
+<p>Client data is stored in our database, hosted by Supabase in Germany. While data moves from a connected tool to our database, our integration provider Nango holds an encrypted temporary copy, hosted in the United States, which it removes within 30 days of its last update. The AI and search providers named above may process data in other countries, including the United States.</p>
+<p>Once data has reached us, Intellible is responsible for it, not HubSpot, Atlassian or any other tool it came from.</p>
 <h3 id="disconnecting">Disconnecting</h3>
 <p>A client can disconnect a tool at any time. We stop reading from it straight away and delete everything that came from it 30 days later, or sooner on request. We keep a record of what the client agreed to share, and of when the data was deleted.</p>
 <h3 id="google-user-data">Google user data</h3>
@@ -148,7 +158,7 @@
 <h2 id="your-rights">Your rights</h2>
 <p>To ask what data we hold about you, or to have it deleted, email <a href="mailto:vikrant@intellible.io">vikrant@intellible.io</a>. If your details reached us through one of our clients' tools, you can also ask that client directly.</p>
 <h2 id="updates">Updates</h2>
-<p>Last updated 24 December 2026.</p>
+<p>Last updated 25 December 2026.</p>
   </article>
 </div>
   <footer class="wrap foot">
