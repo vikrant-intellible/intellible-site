@@ -101,3 +101,44 @@ void main(){
   const go = () => (window.requestIdleCallback ? requestIdleCallback(run, { timeout: 1500 }) : setTimeout(run, 200));
   if (document.readyState === 'complete') go(); else addEventListener('load', go, { once: true });
 })();
+
+/* Demo videos: covers load first; a video file is only fetched when someone presses play (or, for the silent loop, scrolls to it). */
+(() => {
+  'use strict';
+  const base = '/assets/v3/video/', small = () => Math.min(innerWidth, screen.width) < 700 ? '-sm' : '';
+  const ga = (n, v, p) => { if (window.gtag) gtag('event', n, { video_title: v, video_url: location.pathname, video_percent: p }); };
+  document.querySelectorAll('[data-vid]').forEach((box) => {
+    const name = box.dataset.vid, link = box.querySelector('.vplay'); let v, end, marks = {};
+    const play = () => {
+      if (!v) {
+        v = document.createElement('video'); v.controls = true; v.playsInline = true; v.preload = 'auto'; v.src = base + name + small() + '.mp4';
+        v.setAttribute('aria-label', link.querySelector('b').textContent);
+        v.addEventListener('timeupdate', () => [25, 50, 75].forEach((m) => { if (v.duration && v.currentTime / v.duration * 100 >= m && !marks[m]) { marks[m] = 1; ga('video_progress', name, m); } }));
+        v.addEventListener('ended', () => {
+          if (!marks.end) { marks.end = 1; ga('video_complete', name, 100); }
+          if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
+          end = document.createElement('div'); end.className = 'vend';
+          end.innerHTML = '<a href="https://calendly.com/vikrant-intellible/30min">Book a call</a><button type="button">Watch again</button>';
+          end.querySelector('button').addEventListener('click', () => { v.currentTime = 0; play(); });
+          v.controls = false; box.append(end); end.querySelector('a').focus({ preventScroll: true });
+        });
+        v.addEventListener('play', () => { document.querySelectorAll('[data-vid] video').forEach((o) => { if (o !== v) o.pause(); }); });
+        box.append(v); link.hidden = true; link.style.display = 'none'; ga('video_start', name, 0);
+      }
+      if (end) { end.remove(); end = null; }
+      v.controls = true; v.play().catch(() => {}); v.focus({ preventScroll: true });
+    };
+    link.addEventListener('click', (e) => { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); play(); });
+  });
+  document.querySelectorAll('[data-loop]').forEach((box) => {
+    const v = document.createElement('video'), b = document.createElement('button'); let stopped = matchMedia('(prefers-reduced-motion: reduce)').matches, seen = false;
+    v.muted = true; v.loop = true; v.playsInline = true; v.preload = 'none'; v.setAttribute('aria-hidden', 'true'); v.style.opacity = 0; v.style.background = 'none';
+    v.addEventListener('playing', () => { v.style.opacity = 1; });
+    b.type = 'button'; b.className = 'vtog';
+    const icon = () => { b.setAttribute('aria-label', stopped ? 'Play animation' : 'Pause animation'); b.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="#000" d="' + (stopped ? 'M8 5l11 7-11 7z' : 'M7 5h4v14H7zM13 5h4v14h-4z') + '"></path></svg>'; };
+    const sync = () => { if (seen && !stopped) { if (!v.src) v.src = base + box.dataset.loop + small() + '.mp4'; v.play().catch(() => {}); } else v.pause(); };
+    b.addEventListener('click', () => { stopped = !stopped; icon(); sync(); });
+    icon(); box.append(v, b);
+    new IntersectionObserver((es) => { seen = es[0].isIntersecting; sync(); }, { threshold: 0.25 }).observe(box);
+  });
+})();
