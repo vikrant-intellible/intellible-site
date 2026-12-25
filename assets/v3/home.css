@@ -1,0 +1,51 @@
+/* Homepage only: five sections, one per screen, all sized from the visitor's own window.
+   Narrow or very short windows (phones, tablets, small panes) keep the normal page and normal scrolling. */
+.hero0 h1 span{display:inline}
+@media (max-width:560px){.hero0 h1{font-size:36px !important}}
+@media (min-width:1000px) and (min-height:600px){
+html{scroll-snap-type:y mandatory}
+body{--t:clamp(15px,min(1.16vw,2.08vh),25px);--gap:clamp(18px,3.6vh,48px)}
+#top,.p2,.p3,.p4,.p5{scroll-snap-align:start;scroll-snap-stop:always}
+#top>nav,.pgs section>div,.foot>div{max-width:max(1296px,min(80vw,2000px)) !important}
+#top{height:72px;box-sizing:border-box}
+.p1{height:calc(100vh - 72px);height:calc(100svh - 72px);box-sizing:border-box;padding:0 24px clamp(10px,2vh,26px) !important;overflow:hidden}
+.p2,.p3,.p4{height:100vh;height:100svh;box-sizing:border-box;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
+.p2>div,.p3>div,.p4>section>div{border-top:0 !important;padding:0 !important;gap:var(--gap) !important;width:100%}
+.pgs h2{font-size:calc(var(--t)*2.9) !important;max-width:none !important}
+
+/* 1. Title, buttons, the whole moving scene and its four steps */
+.p1>div{height:100%;display:flex;flex-direction:column}
+.p1 .hero0{flex:none;gap:clamp(8px,1.7vh,20px);padding:clamp(2px,1.6vh,30px) 0 clamp(14px,2.6vh,36px)}
+.p1 h1{font-size:min(3.9vw,6.1vh,78px);line-height:1.05;max-width:none}.p1 h1 span{display:block}
+.p1 .hero0 p{font-size:calc(var(--t)*1.06);line-height:1.5;max-width:none}.p1 .hbt{margin-top:0}.p1 .hbt .btn{min-height:calc(var(--t)*2.95);font-size:var(--t)}
+.p1 .scn{flex:1;min-height:0;display:flex;flex-direction:column}.p1 .stg{flex:1;min-height:0;aspect-ratio:auto}.p1 .stage{transition:none}
+.p1 .hps{flex:none;margin-top:clamp(10px,1.8vh,20px)}.p1 .hp{padding:clamp(8px,1.4vh,16px) 0 0}.p1 .hp b{font-size:calc(var(--t)*1.05);line-height:1.4}.p1 .hp span{font-size:calc(var(--t)*.93);line-height:1.4}.p1 .hpw a{font-size:calc(var(--t)*.94);min-height:40px}
+
+/* 2. The three problems */
+.p2>div>div{gap:clamp(14px,1.4vw,26px) !important;flex-wrap:nowrap !important}.p2 h2{font-size:calc(var(--t)*3.7) !important}
+.p2 .card{flex:1 1 0 !important;min-height:min(52vh,30vw);padding:calc(var(--t)*1.8) !important;gap:calc(var(--t)*.8) !important}
+.p2 .card>span{width:calc(var(--t)*3.4) !important;height:calc(var(--t)*3.4) !important;margin-bottom:auto}.p2 .card h3{font-size:calc(var(--t)*1.95) !important;margin-top:var(--gap) !important}.p2 .card p{font-size:calc(var(--t)*1.12) !important;line-height:1.5;min-height:4.5em}
+
+/* 3. Who's asking */
+.p3 .wp{min-height:min(62vh,calc(var(--t)*40))}.p3 .wt button{font-size:calc(var(--t)*1.85);min-height:calc(var(--t)*4.3)}.p3 .wx p{font-size:calc(var(--t)*1.08);line-height:1.5}.p3 .wx a{font-size:var(--t)}
+.p3 .wc p{font-size:var(--t);line-height:1.45}.p3 .wa strong{font-size:calc(var(--t)*1.5);line-height:1.25}.p3 .ws{gap:clamp(10px,1.6vh,20px);padding:0 calc(var(--t)*1.9)}.p3 .wc{padding:calc(var(--t)*.85) calc(var(--t)*1.25) calc(var(--t)*.85) var(--t)}
+
+/* 4. Tools, then price and security */
+.p4{gap:var(--gap)}.p4>section{padding:0 !important}.p4{padding:0 24px}
+.p4 .tl1,.p4 .tl2{flex:1 1 0 !important}.p4 div:has(>.tl1),.p4 div:has(>.tl2){flex-wrap:nowrap !important}.p4 .tl1{min-height:0 !important;height:clamp(96px,15.5vh,190px);font-size:calc(var(--t)*.9) !important}.p4 .tl1 img,.p4 .tl1 svg{width:clamp(38px,5.6vh,64px) !important;height:clamp(38px,5.6vh,64px) !important}
+.p4 .tl2{min-height:clamp(56px,8.6vh,100px) !important;padding:8px 18px !important;font-size:calc(var(--t)*.9) !important;line-height:1.35 !important}.p4 .tl2 span span{font-size:max(12px,calc(var(--t)*.76)) !important}
+.p4 .pr{min-height:0 !important;height:clamp(220px,37vh,460px);padding:calc(var(--t)*1.6) !important;gap:10px !important}.p4 .pr>span:last-child{font-size:calc(var(--t)*1.02);line-height:1.5}
+.p4 .pr .big+span{font-size:calc(var(--t)*1.25) !important}.p4 .pr>span:first-child{font-size:calc(var(--t)*.9) !important}.p4 .peek{font-size:var(--t) !important}.p4 .pr .big{font-size:min(9.4vh,calc(var(--t)*5)) !important}.p4 .pr .mid{font-size:calc(var(--t)*2.8) !important}
+
+/* 5. The booking card, with the footer under it */
+.p5 .foot>div>div:first-child{flex-wrap:nowrap !important}
+.p5{height:100vh;height:100svh;box-sizing:border-box;display:flex;flex-direction:column;overflow:hidden}
+.p5 .fade2{flex:1;min-height:0;display:flex}.p5 #book{flex:1;min-width:0}.p5 #book>div{height:100%;box-sizing:border-box;justify-content:center;padding:clamp(10px,2.4vh,40px) 0 !important;gap:0 !important}
+.p5 .planet{flex:none;width:min(34vh,360px) !important;height:min(34vh,360px) !important}.p5 .glass h2{font-size:calc(var(--t)*2.6) !important;max-width:14em !important}
+.p5 .bk0{margin-top:max(-15vh,-160px) !important;padding:clamp(18px,3.4vh,40px) 40px !important;gap:clamp(10px,1.7vh,18px) !important;max-width:calc(var(--t)*37) !important}.p5 .bk0 p{font-size:calc(var(--t)*1.02);line-height:1.5;max-width:none !important;text-wrap:balance}.p5 .bk0 .btn{font-size:var(--t) !important;min-height:calc(var(--t)*2.8) !important}
+.p5 #book [class*=float]:nth-child(1){top:12% !important}.p5 #book [class*=float]:nth-child(2){top:32% !important}.p5 #book [class*=float]:nth-child(3){top:70% !important}.p5 #book [class*=float]:nth-child(4){top:14% !important}.p5 #book [class*=float]:nth-child(5){top:10% !important}.p5 #book [class*=float]:nth-child(6){top:34% !important;left:82% !important}.p5 #book [class*=float]:nth-child(7){top:14% !important}.p5 #book [class*=float]:nth-child(8){top:66% !important}.p5 #book [class*=float]:nth-child(9){display:none}
+.p5 .foot{flex:none;padding:clamp(14px,2.6vh,40px) 24px clamp(12px,1.8vh,24px) !important}.p5 .foot>div{gap:clamp(12px,2vh,28px) !important}.p5 .foot>div>div:last-child{padding-top:clamp(10px,1.6vh,20px) !important}
+}
+/* Shorter screens: the four steps keep their links and drop the second line, so the scene gets the room */
+@media (min-width:1000px) and (min-height:600px) and (max-height:859px){.p1 .hp span{display:none}.p5 .foot [style*="gap: 12px"]{gap:6px !important}}
+@media (min-width:1000px) and (min-height:600px) and (max-height:699px){.p5 .planet{width:27vh !important;height:27vh !important}.p5 .bk0{padding-top:16px !important;padding-bottom:16px !important}.p5 .foot{padding-top:10px !important}.p5 .foot [style*="gap: 12px"]{gap:3px !important}.p5 .foot a,.p5 .foot button,.p5 .foot p{font-size:14px !important;line-height:21px}.p4{--gap:18px}.p3 .wc{min-height:76px;padding-top:6px;padding-bottom:6px}.p3 .ws{gap:9px}.p4 .tl2 img{max-width:44px}.p4 .pr{padding:18px 22px !important}.p4 .pr .big{font-size:52px !important}}

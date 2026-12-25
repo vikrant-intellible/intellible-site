@@ -59,16 +59,21 @@
     const w = [0, 1, 2, 3].map((i) => box.querySelector('.w' + i)), hp = $$('.hp', box), stage = box.querySelector('.stage'), cur = box.querySelector('.mcur');
     // [centre x, centre y, scale] of every window for each step, on a 1232 x 650 stage
     const P = [[[616, 322, 1.08], [222, 474, .58], [1022, 178, .58], [1068, 478, .55]], [[222, 178, .62], [616, 325, 1.08], [1024, 178, .58], [1070, 478, .55]], [[204, 176, .6], [214, 476, .56], [628, 325, 1.12], [1066, 440, .56]], [[212, 180, .6], [214, 478, .57], [1022, 330, .58], [616, 325, 1.12]]];
-    const lrs = $$('.lr', box), an = w[1].querySelector('.an'), cmp = w[1].querySelector('.cmp'), ty = w[1].querySelector('.ty0'), text = w[1].querySelector('.qt').textContent, vt = w[3].querySelector('.vt'); let step = -1, mob = null, typed = '', K = 1;
+    const lrs = $$('.lr', box), an = w[1].querySelector('.an'), cmp = w[1].querySelector('.cmp'), ty = w[1].querySelector('.ty0'), text = w[1].querySelector('.qt').textContent, vt = w[3].querySelector('.vt'); let step = -1, mob = null, typed = '', K = 1, VW = 1232, VH = 650;
+    // On a wide, short stage the windows spread sideways and the front one keeps nearly the full height, so it stays readable
+    const HT = [436, 470, 440, 486], pos = (i, j) => { const [x, y, s] = P[i][j]; return [VW / 2 + (x - 616) * VW / 1232, VH / 2 + (y - 325) * VH / 650, i === j ? Math.min(s, (VH - 26) / HT[j]) : s]; };
     const place = (i) => {
       w.forEach((e, j) => {
         cls(e, 'top', j === i); e.style.zIndex = j === i ? 8 : [3, 2, 4, 5][j] - (mob ? Math.abs(j - i) : 0);
         if (mob) e.style.transform = `translateX(${(j - i) * 104}%) scale(${j === i ? 1 : .92})`;
-        else { const [x, y, s] = P[i][j]; e.style.transform = `translate(${x}px,${y}px) translate(-50%,-50%) scale(${s})`; }
+        else { const [x, y, s] = pos(i, j); e.style.transform = `translate(${x}px,${y}px) translate(-50%,-50%) scale(${s})`; }
       });
     };
-    const size = () => { const m = innerWidth <= 900; K = stage.parentElement.clientWidth / 1232; stage.style.transform = m ? '' : `scale(${K})`; if (m !== mob) { mob = m; if (step >= 0) place(step); } };
-    const at = (x, y, o) => { cur.style.transform = `translate(${x}px,${y}px)`; cur.style.opacity = o; };
+    const size = () => { const m = innerWidth <= 900; const b = stage.parentElement, w0 = b.clientWidth, h0 = b.clientHeight || w0 * 650 / 1232, a = w0 / h0, was = VW + VH;
+      VH = Math.max(520, Math.min(650, 650 - (a - 1232 / 650) * 200)); K = Math.min(h0 / VH, w0 / 1232); VH = h0 / K; VW = w0 / K;
+      stage.style.width = m ? '' : VW + 'px'; stage.style.height = m ? '' : VH + 'px'; stage.style.transform = m ? '' : `scale(${K})`;
+      if (m !== mob || Math.abs(was - VW - VH) > 1) { mob = m; if (step >= 0) place(step); } };
+    const at = (x, y, o, j = 0) => { const [cx, cy, cs] = pos(j, j), [ox, oy, os] = P[j][j]; cur.style.transform = `translate(${cx + (x - ox) * cs / os}px,${cy + (y - oy) * cs / os}px)`; cur.style.opacity = o; };
     const draw = (t) => {
       let i = 3; while (i && t < T0[i]) i--; const u = t - T0[i];
       if (i !== step) { step = i; place(i); hp.forEach((b, j) => b.setAttribute('aria-pressed', String(j === i))); }
@@ -84,7 +89,7 @@
       lrs.forEach((r, j) => { const o = +r.dataset.o, ok = r.dataset.ok === '1', q = Math.max(0, Math.min(1, (c - .55) / .9)); r.style.transform = `translateY(${(c >= 1.7 ? o : j) * H}px)`; const e = r.querySelector('em'), s = c < 0 ? '–' : String(Math.round(+r.dataset.s * (1 - (1 - q) ** 3))); if (e.textContent !== s) e.textContent = s; cls(r, 'lit', ok && c >= 2.4 + o * .22); cls(r, 'first', o === 0); cls(r, 'hit', o === 0 && c > 4.35 && c < 4.55); });
       cls(w[3], 'live', d >= .5 && d < 4.3); [['b0', .7], ['b1', 1.9], ['b2', 3.2], ['b3', 4.4]].forEach(([k, z]) => cls(w[3], k, d >= z));
       const vs = d < 0 ? 'Ready when you are' : d < .7 ? 'Ringing…' : d < 4.3 ? 'On the call; 0:0' + (1 + Math.floor(d)) : 'Call ended'; if (vt.textContent !== vs) vt.textContent = vs;
-      if (i === 0 && u > .35 && u < 2.5) u < 1.2 ? at(560, 438, 1) : at(470, 374, 1); else if (i === 2 && u > 3.4 && u < 4.9) at(898, 226, 1); else at(i === 0 ? 900 : 1010, i === 0 ? 660 : 420, 0);
+      if (i === 0 && u > .35 && u < 2.5) u < 1.2 ? at(560, 438, 1) : at(470, 374, 1); else if (i === 2 && u > 3.4 && u < 4.9) at(898, 226, 1, 2); else at(i === 0 ? 900 : 1010, i === 0 ? 660 : 420, 0);
     };
     size(); new ResizeObserver(size).observe(stage.parentElement); draw(0);
     const c = clock(box, L, draw); box._edge = (t) => { let i = 3; while (i && t < T0[i]) i--; return T0[i] + D[i]; };
