@@ -8,18 +8,18 @@ body{--t:clamp(15px,min(1.16vw,2.08vh),25px);--gap:clamp(18px,3.6vh,48px)}
 #top,.p2,.p3,.p4,.p5{scroll-snap-align:start;scroll-snap-stop:always}
 #top>nav,.pgs section>div,.foot>div{max-width:max(1296px,min(80vw,2000px)) !important}
 #top{height:72px;box-sizing:border-box}
-.p1{height:calc(100vh - 72px);height:calc(100svh - 72px);box-sizing:border-box;padding:0 24px clamp(10px,2vh,26px) !important;overflow:hidden}
+.p1{height:calc(100vh - 72px);height:calc(100svh - 72px);box-sizing:border-box;padding:0 24px clamp(20px,4.6vh,60px) !important;overflow:hidden}
 .p2,.p3,.p4{height:100vh;height:100svh;box-sizing:border-box;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
 .p2>div,.p3>div,.p4>section>div{border-top:0 !important;padding:0 !important;gap:var(--gap) !important;width:100%}
 .pgs h2{font-size:calc(var(--t)*2.9) !important;max-width:none !important}
 
-/* 1. Title, buttons, the whole moving scene and its four steps */
+/* 1. Title, buttons and the whole moving scene, with room to breathe */
 .p1>div{height:100%;display:flex;flex-direction:column}
-.p1 .hero0{flex:none;gap:clamp(8px,1.7vh,20px);padding:clamp(2px,1.6vh,30px) 0 clamp(14px,2.6vh,36px)}
+.p1 .hero0{flex:none;gap:clamp(12px,2.9vh,34px);padding:clamp(10px,5vh,72px) 0 clamp(22px,5.6vh,72px)}
 .p1 h1{font-size:min(3.9vw,6.1vh,78px);line-height:1.05;max-width:none}.p1 h1 span{display:block}
 .p1 .hero0 p{font-size:calc(var(--t)*1.06);line-height:1.5;max-width:none}.p1 .hbt{margin-top:0}.p1 .hbt .btn{min-height:calc(var(--t)*2.95);font-size:var(--t)}
 .p1 .scn{flex:1;min-height:0;display:flex;flex-direction:column}.p1 .stg{flex:1;min-height:0;aspect-ratio:auto}.p1 .stage{transition:none}
-.p1 .hps{flex:none;margin-top:clamp(10px,1.8vh,20px)}.p1 .hp{padding:clamp(8px,1.4vh,16px) 0 0}.p1 .hp b{font-size:calc(var(--t)*1.05);line-height:1.4}.p1 .hp span{font-size:calc(var(--t)*.93);line-height:1.4}.p1 .hpw a{font-size:calc(var(--t)*.94);min-height:40px}
+.p1 .w:not(.top){filter:blur(1.4px);box-shadow:0 6px 20px rgba(80,35,15,.1)}.p1 .w:not(.top)::after{background:rgba(250,236,216,.64)}
 
 /* 2. The three problems */
 .p2>div>div{gap:clamp(14px,1.4vw,26px) !important;flex-wrap:nowrap !important}.p2 h2{font-size:calc(var(--t)*3.7) !important}
@@ -46,6 +46,5 @@ body{--t:clamp(15px,min(1.16vw,2.08vh),25px);--gap:clamp(18px,3.6vh,48px)}
 .p5 #book [class*=float]:nth-child(1){top:12% !important}.p5 #book [class*=float]:nth-child(2){top:32% !important}.p5 #book [class*=float]:nth-child(3){top:70% !important}.p5 #book [class*=float]:nth-child(4){top:14% !important}.p5 #book [class*=float]:nth-child(5){top:10% !important}.p5 #book [class*=float]:nth-child(6){top:34% !important;left:82% !important}.p5 #book [class*=float]:nth-child(7){top:14% !important}.p5 #book [class*=float]:nth-child(8){top:66% !important}.p5 #book [class*=float]:nth-child(9){display:none}
 .p5 .foot{flex:none;padding:clamp(14px,2.6vh,40px) 24px clamp(12px,1.8vh,24px) !important}.p5 .foot>div{gap:clamp(12px,2vh,28px) !important}.p5 .foot>div>div:last-child{padding-top:clamp(10px,1.6vh,20px) !important}
 }
-/* Shorter screens: the four steps keep their links and drop the second line, so the scene gets the room */
-@media (min-width:1000px) and (min-height:600px) and (max-height:859px){.p1 .hp span{display:none}.p5 .foot [style*="gap: 12px"]{gap:6px !important}}
+@media (min-width:1000px) and (min-height:600px) and (max-height:859px){.p5 .foot [style*="gap: 12px"]{gap:6px !important}}
 @media (min-width:1000px) and (min-height:600px) and (max-height:699px){.p5 .planet{width:27vh !important;height:27vh !important}.p5 .bk0{padding-top:16px !important;padding-bottom:16px !important}.p5 .foot{padding-top:10px !important}.p5 .foot [style*="gap: 12px"]{gap:3px !important}.p5 .foot a,.p5 .foot button,.p5 .foot p{font-size:14px !important;line-height:21px}.p4{--gap:18px}.p3 .wc{min-height:76px;padding-top:6px;padding-bottom:6px}.p3 .ws{gap:9px}.p4 .tl2 img{max-width:44px}.p4 .pr{padding:18px 22px !important}.p4 .pr .big{font-size:52px !important}}
